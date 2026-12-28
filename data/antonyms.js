@@ -10,7 +10,6 @@ employ dismiss
 hire dismiss
 diligent lazy
 diligence laziness
-diligently carelessly
 familiar unfamiliar
 proficient inept
 attract repel
@@ -42,7 +41,6 @@ authorized unauthorized
 legal illegal
 ban allow
 prohibit allow
-restrict expand
 legitimate illegitimate
 punishment reward
 negative positive
@@ -68,11 +66,9 @@ attentively inattentively
 reluctantly willingly
 upstairs downstairs
 conclusive inconclusive
-delete retain
 endless finite
 sincerity insincerity
 proponent opponent
-subordinate superior
 lax strict
 voluntarily involuntarily
 satisfied dissatisfied

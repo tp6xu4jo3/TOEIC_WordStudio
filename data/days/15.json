@@ -84,7 +84,7 @@
 {"en": "rental agreement", "zh": "租賃協議；租屋合約", "pos": "名詞片語", "type": "片語", "level": "800"},
 {"en": "rough", "zh": "粗糙的；粗略的；粗暴的", "pos": "形容詞", "type": "單字", "level": "800"},
 {"en": "royalty", "zh": "版稅；權利金；皇室", "pos": "名詞", "type": "單字", "level": "800"},
-{"en": "run in several directions", "zh": "向幾個方向延伸；分身乏術", "pos": "慣用語", "type": "片語", "level": "800"},
+{"en": "run in several directions", "zh": "向幾個方向延伸", "pos": "慣用語", "type": "片語", "level": "800"},
 {"en": "scare", "zh": "嚇唬；使驚恐；驚嚇；恐慌；虛驚", "pos": "動詞／名詞", "type": "單字", "level": "800"},
 {"en": "sign a contract", "zh": "簽訂合約；簽署協議", "pos": "動詞片語", "type": "片語", "level": "800"},
 {"en": "under a contract", "zh": "在合約期內；根據合約", "pos": "介系詞片語", "type": "片語", "level": "800"},
@@ -163,7 +163,7 @@
 {"en": "credit limit", "zh": "信用額度；信貸限額", "pos": "名詞片語", "type": "片語", "level": "900"},
 {"en": "down payment", "zh": "首付；預付款", "pos": "名詞片語", "type": "片語", "level": "900"},
 {"en": "embark", "zh": "登機；登船；開始", "pos": "動詞", "type": "單字", "level": "900"},
-{"en": "mediation", "zh": "調解；仲裁", "pos": "名詞", "type": "單字", "level": "900"},
+{"en": "mediation", "zh": "調解", "pos": "名詞", "type": "單字", "level": "900"},
 {"en": "moderator", "zh": "主持人；調解人", "pos": "名詞", "type": "單字", "level": "900"},
 {"en": "provision", "zh": "供應；條款；準備", "pos": "名詞", "type": "單字", "level": "900"},
 {"en": "rocky", "zh": "多岩石的；崎嶇的；不穩定的", "pos": "形容詞", "type": "單字", "level": "900"}

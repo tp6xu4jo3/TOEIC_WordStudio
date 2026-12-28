@@ -13,8 +13,8 @@
 ### 內容限制
 
 - Day 1–4 都有本站自編的英文例句，部分附中文翻譯。
-- Day 5–30 每天補充三組中英例句，共 78 組。其餘單字可按卡片上的 Lingoland 連結查詢。
-- 同義字、反義字、字族與文法題都是人工整理的有限資料，並非每個詞條都有。單字卡查無同義或反義資料時會標示「題庫尚無資料」。
+- Day 5–30 每個詞條都有本站自編的中英例句，並視詞條附上同義、反義、字族、片語與介系詞搭配。
+- 同義字、反義字、字族與文法題都是有限的整理資料，並非每個詞條都有；沒有把握的關係留空。單字卡查無同義或反義資料時會標示「題庫尚無資料」。
 - 沒有朗讀功能。
 
 ## 帳號與學習紀錄
@@ -40,6 +40,7 @@ assets/study.css           帳號與學習標記樣式
 assets/theme.css           深色／淺色主題
 data/words.js              Day 1–4 詞條
 data/days/05.json–30.json  Day 5–30 詞條
+data/details/05.txt–30.txt Day 5–30 例句與字詞關係
 data/examples.js           中英對照例句
 data/examples_extra.js     英文例句
 data/families.js           字族關係
@@ -48,6 +49,7 @@ data/antonyms.js           反義字
 data/grammar.js            搭配／文法題
 js/theme.js                主題切換
 js/catalog.js              載入 Day 5–30
+js/details.js              解析 Day 5–30 例句與字詞關係
 js/engine.js               字族整理與出題
 js/preferences.js          訪客難字標記
 js/account.js              帳號格式與密碼衍生
@@ -56,6 +58,7 @@ js/cards.js                單字卡
 js/app.js                  啟動流程、字典與刷題
 vendor/supabase.js         Supabase JavaScript SDK 2.121.0
 scripts/lingo.py           從本機來源頁產生 Day 5–30
+scripts/check_details.cjs  檢查例句與字詞關係、統計覆蓋率
 tests/                     自動測試
 ```
 
@@ -92,6 +95,7 @@ node --test tests/quiz.test.cjs
 ## 編輯資料
 
 - `data/examples_extra.tsv`：每行 `英文詞條<TAB>英文例句`，執行 `python scripts/build_examples.py` 重新產生 `examples_extra.js`。
+- `data/details/NN.txt`：Day 5–30 的例句與字詞關係，格式見 [data/details/README.md](data/details/README.md)，改完執行 `node scripts/check_details.cjs`。
 - `data/examples.js`：直接維護中英對照例句；與前者重複時優先採用。
 - Day 5–30 的來源與產生方式見 [DATA_NOTES.md](DATA_NOTES.md)。
 

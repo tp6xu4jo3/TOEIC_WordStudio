@@ -1,11 +1,12 @@
 /* 載入 data/days/05.json–30.json，併入 window.WORDSTUDIO_WORDS（保留同一個陣列參照）。
  * 用法：const failedDays = await window.loadCatalog();  // 例如 [7,19]；全部成功為 []
- * 不會 reject；單日失敗只略過該日。已載入的 DAY 不會重複加入，再呼叫一次只重試失敗的 DAY。 */
+ * 不會 reject；單日失敗只略過該日。已載入的 DAY 不會重複加入，再呼叫一次只重試失敗的 DAY。
+ * 同時載入 data/details/NN.txt 到 WordDetails；失敗的 DAY 列在 window.WORDSTUDIO_DETAILS_FAILED，不影響詞條本身。 */
 (function(global){
 'use strict';
 const FIRST=5,LAST=30,LIMIT=4,TIMEOUT=15000;
 // 以本檔位置推算資料夾，部署在 GitHub Pages 子路徑時也正確。
-const BASE=new URL('../data/days/',global.document.currentScript.src);
+const BASE=new URL('../data/days/',global.document.currentScript.src),DETAILS=new URL('../details/',BASE);
 // 中文與詞性可暫為空字串（資料待補），其餘欄位必須有內容。
 const REQUIRED=['en','type','level'];
 
@@ -24,13 +25,31 @@ function parse(day,data){
   return {row:index+1,day,en:text.en,zh:text.zh,type:text.type,pos:text.pos,level:text.level,unfamiliar:false,note:''};
  });
 }
-async function fetchDay(day){
+async function fetchFile(url,read){
  const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),TIMEOUT);
  try{
-  const response=await fetch(new URL(String(day).padStart(2,'0')+'.json',BASE),{signal:abort.signal});
+  const response=await fetch(url,{signal:abort.signal});
   if(!response.ok)throw new Error('HTTP '+response.status);
-  return parse(day,await response.json());
+  return await read(response);
  }finally{clearTimeout(timer);}
+}
+const pad=day=>String(day).padStart(2,'0');
+const fetchDay=day=>fetchFile(new URL(pad(day)+'.json',BASE),async r=>parse(day,await r.json()));
+const fetchDetails=day=>fetchFile(new URL(pad(day)+'.txt',DETAILS),async r=>global.WordDetails.parse(await r.text()));
+const detailed=new Set();
+async function loadDetails(){
+ const queue=[],loaded=new Map(),failed=[];
+ for(let day=FIRST;day<=LAST;day++)if(!detailed.has(day))queue.push(day);
+ async function worker(){
+  while(queue.length){
+   const day=queue.shift();
+   try{loaded.set(day,await fetchDetails(day));}
+   catch(error){failed.push(day);console.warn(`DAY ${day} 例句與字詞關係載入失敗：${error?.message||error}`);}
+  }
+ }
+ await Promise.all(Array.from({length:LIMIT},worker));
+ for(const [day,rows] of loaded){global.WordDetails.add(rows);detailed.add(day);}
+ global.WORDSTUDIO_DETAILS_FAILED=failed.sort((a,b)=>a-b);
 }
 async function load(){
  const words=global.WORDSTUDIO_WORDS||(global.WORDSTUDIO_WORDS=[]);
@@ -51,6 +70,6 @@ async function load(){
 }
 let running=null;
 global.loadCatalog=function loadCatalog(){
- return running||(running=load().finally(()=>{running=null;}));
+ return running||(running=Promise.all([load(),loadDetails()]).then(([failed])=>failed).finally(()=>{running=null;}));
 };
 })(window);

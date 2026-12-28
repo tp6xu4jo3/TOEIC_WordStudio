@@ -170,3 +170,53 @@ test('錯題優先，同義題只標一字也能連同題組完整練習',()=>{
  assert.ok(q.correctIndices.length>=2);
  assert.ok(q.options.some(o=>o.correct&&o.text===focus));
 });
+
+test('Day 5–30 每個詞條都有中英例句，字詞關係格式正確且互不矛盾',()=>{
+ const {check,DAYS}=require('../scripts/check_details.cjs'),sentences=new Map();
+ for(const day of DAYS){
+  const {rows,errors,missing}=check(day,sentences);
+  assert.deepEqual(errors,[],'DAY '+day);
+  assert.deepEqual(missing.map(w=>w.en),[],'DAY '+day+' 缺少例句');
+  assert.ok(rows.length>100);
+ }
+});
+test('補充資料解析：空欄保留、字族帶詞性、格式錯誤會指出行數',()=>{
+ require('../js/details.js');
+ const {parse,exampleFor}=globalThis.WordDetails;
+ const [row]=parse('comply|All staff must comply with the rules.|全體員工都必須遵守規定。|||compliance=n. 遵守|| comply with=遵守 \r\n');
+ assert.equal(row.syn.length,0);
+ assert.deepEqual(row.family,[{en:'compliance',pos:'名詞',zh:'遵守'}]);
+ assert.deepEqual(row.preps,[{en:'comply with',pos:'',zh:'遵守'}]);
+ assert.throws(()=>parse('comply|只有兩欄'),/第 1 行 comply/);
+ assert.throws(()=>parse('comply|A b c d e.|中文翻譯。|||compliance=遵守||'),/缺少詞性/);
+ assert.deepEqual(exampleFor('zzz',['Only English.']),['Only English.']);
+});
+test('例句比對只認詞形變化，不把字首相同的字當成同一字',()=>{
+ const {has}=require('../scripts/check_details.cjs');
+ for(const [term,text] of [['expert','She has ten years of experience.'],['current','Pay in local currency.'],['base','It is in the basement.'],['tend','A tender offer was made.'],['organ','They organized a tour.']])assert.equal(has(term,text),false,term);
+ for(const [term,text] of [['expert','Two experts agreed.'],['apply','He applied for the job.'],['stop','The bus stopped.'],['equip','A fully equipped gym.'],['make a decision','They are making a decision.'],['foresee','Nobody foresaw it.'],["cross one's arms",'He crossed his arms.'],['shelf','Fill the shelves.']])assert.equal(has(term,text),true,term);
+ assert.equal(has('early','Come earlier.','副詞'),true);assert.equal(has('early','Come earlier.','名詞'),false);
+});
+test('審核刪除的錯配關係不會再出現；詞條與補充資料同步',()=>{
+ require('../js/details.js');
+ const {parse,norm}=globalThis.WordDetails,rows=new Map(),bank=[];
+ for(let day=5;day<=30;day++){
+  const name=String(day).padStart(2,'0');
+  for(const row of parse(fs.readFileSync(path.join(root,'data','details',name+'.txt'),'utf8')))rows.set(norm(row.en),row);
+  bank.push(...JSON.parse(fs.readFileSync(path.join(root,'data','days',name+'.json'),'utf8')));
+ }
+ const page={window:{WORDSTUDIO_WORDS:[...words,...bank]}};
+ for(const file of ['data/antonyms.js','data/enrichment.js'])vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),page);
+ page.window.enrichCatalog();
+ for(const [a,b] of [['expand','restrict'],['carelessly','diligently'],['retain','delete'],['superior','subordinate'],['commence','terminate'],['indefinitely','temporarily'],['originally','finally']])for(const [x,y] of [[a,b],[b,a]]){
+  assert.ok(!page.window.antonymFor({en:x}).includes(y),x+' / '+y);
+  assert.ok(!rows.get(x)?.ant.some(i=>norm(i.en)===y),x+' / '+y);
+ }
+ for(const [field,a,b] of [['syn','withdrawal','removal'],['syn','sustainable','renewable'],['syn','ideally','perfectly'],['syn','mediation','intervention'],['family','tend','tender'],['family','suspend','suspense'],['family','ultimately','ultimatum'],['family','stream','streamline'],['family','base','basement'],['family','director','directory'],['family','submission','submissive'],['family','current','currency'],['family','oversight','oversee']])for(const [x,y] of [[a,b],[b,a]])
+  assert.ok(!rows.get(x)?.[field].some(i=>norm(i.en)===y),field+' '+x+' / '+y);
+ const zh=en=>bank.find(w=>w.en===en)?.zh;
+ assert.equal(zh('look over'),'審閱；瀏覽');assert.equal(zh('mediation'),'調解');assert.equal(zh('run in several directions'),'向幾個方向延伸');
+ assert.equal(zh('toxication'),undefined);assert.ok(zh('intoxication'));
+ assert.match(rows.get('intoxication').example[0],/\bintoxication\b/);
+ assert.ok(rows.get('forbid').phrases.some(i=>i.en==='forbid A to do'));
+});

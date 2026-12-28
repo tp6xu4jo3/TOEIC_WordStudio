@@ -220,3 +220,12 @@ html[data-theme="light"] #themeToggle .to-light,html:not([data-theme="light"]) #
 .fc-forgot:hover{background:var(--t-accent-soft);border-color:var(--bad)}
 .fc-remember{background:var(--t-ok-fill);border-color:var(--t-ok-fill);color:var(--t-on-ok)}
 .fc-remember:hover{background:var(--t-ok-hover)}
+
+/* 字典詞條的同反義、字族、片語與介系詞 */
+.tree-details{margin:10px 0 0;display:grid;gap:6px}
+.tree-details>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px}
+.tree-details dt{font-size:11px;line-height:1.7;color:var(--t-muted)}
+.tree-details dd{margin:0;display:flex;flex-wrap:wrap;gap:2px 16px;font-size:12px;line-height:1.65;color:var(--t-text2)}
+.tree-details dd span{min-width:0;overflow-wrap:anywhere}
+.tree-details b{font-weight:600;color:var(--ink)}
+.tree-details i{margin-left:5px;font-size:10px;font-style:normal;color:var(--t-muted)}

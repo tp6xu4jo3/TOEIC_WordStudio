@@ -1,0 +1,168 @@
+congestion|The new bridge should reduce congestion in the city center during rush hour.|新橋應該能減輕尖峰時段市中心的壅塞。|||congested=adj. 壅塞的;congest=v. 使壅塞|traffic congestion=交通壅塞;ease congestion=紓解壅塞|
+alleviate|The city added more night buses to alleviate crowding on the last trains.|市府加開夜間公車，以紓解末班列車的擁擠。|ease=減輕;relieve=緩解|aggravate=使惡化;worsen=使變糟|alleviation=n. 減輕；緩和|alleviate pain=減輕疼痛;alleviate concerns=消除疑慮|
+divert|Police had to divert traffic around the accident scene for three hours.|警方不得不讓車流繞過事故現場，長達三個小時。|redirect=使轉向；改道||diversion=n. 轉移；改道|divert attention=轉移注意力;divert funds=挪用資金|divert A from B=使A從B轉移開;divert A to B=將A轉移到B
+detour|Because the coastal road was flooded, our driver took a detour through the hills.|由於濱海公路淹水，我們的司機繞道走山路。||||take a detour=繞道;make a detour=繞路|
+fuel|Rising fuel prices have forced several airlines to increase their fares.|燃料價格上漲，迫使數家航空公司調高票價。||||fuel efficiency=燃油效率;fuel consumption=耗油量;fuel growth=帶動成長|
+malfunction|A malfunction in the ticket machine left dozens of passengers waiting at the gate.|售票機故障，害得數十名乘客在閘門前等候。|breakdown=故障||function=n./v. 功能；運作|equipment malfunction=設備故障|
+permit|You need a permit from the city to park a delivery truck here overnight.|貨車要在這裡停放過夜，必須先取得市府核發的許可證。|allow=允許;license=許可證；執照|prohibit=禁止;forbid=禁止|permission=n. 許可;permissible=adj. 可允許的|building permit=建築許可;parking permit=停車證;work permit=工作許可|
+transportation|The conference fee covers meals and transportation between the airport and the hotel.|會議費用包含餐點以及機場與飯店之間的交通。|||transport=v./n. 運送；運輸;transportable=adj. 可運送的|transportation costs=運輸成本;ground transportation=地面交通|
+opportunity|Working at the Singapore branch gave Mina an opportunity to lead her own team.|在新加坡分公司工作，讓米娜有機會帶領自己的團隊。|chance=機會||opportune=adj. 適時的;opportunist=n. 投機者|job opportunity=工作機會;seize an opportunity=把握機會|opportunity for=…的機會
+clearly|Please write your account number clearly at the top of the form.|請在表格最上方清楚寫上您的帳號。|plainly=清楚地;obviously=顯然|vaguely=含糊地|clear=adj. 清楚的;clarity=n. 清晰;clarify=v. 闡明|clearly defined=明確界定的;clearly visible=清晰可見的|
+ongoing|Our engineers are still collecting data for an ongoing study of battery life.|我們的工程師仍在為一項進行中的電池壽命研究蒐集資料。|continuing=持續的|||ongoing project=進行中的專案;ongoing support=持續的支援|
+detailed|The contractor sent us a detailed estimate listing the cost of every material.|承包商寄來一份詳細的估價單，列出每項材料的費用。|thorough=詳盡的;in-depth=深入的|brief=簡短的|detail=n./v. 細節；詳述|detailed information=詳細資訊;detailed instructions=詳細說明|
+alternative|If the red line is closed, the airport shuttle is a good alternative.|如果紅線停駛，機場接駁車是不錯的替代選擇。|substitute=替代的；替代品;option=選擇||alternatively=adv. 或者;alternate=v./adj. 交替；輪流的|alternative route=替代路線;have no alternative=別無選擇|alternative to=…的替代方案
+obtain|Visitors can obtain a security badge by showing photo identification at the front desk.|訪客在櫃檯出示附照片的證件，即可領取識別證。|acquire=取得;get=得到|lose=失去|obtainable=adj. 可取得的|obtain permission=取得許可;obtain a copy=取得一份副本|obtain A from B=從B取得A
+designated|Smoking is allowed only in the designated area behind the cafeteria.|只有在員工餐廳後方的指定區域才可以抽菸。|assigned=指定的||designate=v. 指定;designation=n. 指定；稱號|designated area=指定區域;designated driver=指定駕駛（不喝酒負責開車的人）|
+intersection|Turn left at the next intersection, and you will see the bank on your right.|在下個路口左轉，就會看到銀行在你的右手邊。|junction=交叉口;crossroads=十字路口||intersect=v. 相交|busy intersection=繁忙的路口|
+equip|The company plans to equip every delivery van with a rear camera.|公司計劃為每輛送貨車配備倒車鏡頭。|furnish=配備||equipment=n. 設備|fully equipped=設備齊全的|equip A with B=為A配備B;be equipped with=配備有
+commute|Many employees commute to the capital from smaller towns nearby.|許多員工從鄰近的小鎮通勤到首都上班。|||commuter=n. 通勤者|daily commute=每日通勤;long commute=長途通勤|commute to=通勤到;commute from=從…通勤
+downtown|The firm is moving its headquarters downtown to be closer to its clients.|這家公司要把總部遷到市中心，以便更靠近客戶。||uptown=住宅區（遠離市中心）||downtown area=市中心地區;go downtown=去市中心|
+automotive|Mr. Okada has supplied parts to the automotive industry for thirty years.|岡田先生供應汽車產業零件已有三十年。|||automobile=n. 汽車|automotive industry=汽車產業;automotive parts=汽車零件|
+closure|Residents were notified of the road closure two weeks before construction began.|居民在動工前兩週就接獲道路封閉的通知。|shutdown=關閉；停業|opening=開啟；開幕|close=v./adj. 關閉；接近的;closed=adj. 關閉的|road closure=道路封閉;plant closure=工廠關閉|
+vehicle|All vehicles left in the lot after midnight will be removed at the owner's expense.|午夜過後仍停在停車場的車輛都會被移走，費用由車主負擔。|||vehicular=adj. 車輛的|motor vehicle=機動車輛;electric vehicle=電動車;company vehicle=公司車|
+platform|The express train to Osaka will depart from platform four in ten minutes.|開往大阪的特快車將於十分鐘後從第四月台發車。||||train platform=火車月台;online platform=線上平台|
+official|An official announcement about the merger is expected on Friday afternoon.|合併案的正式公告預計在週五下午發布。|formal=正式的|unofficial=非官方的|officially=adv. 正式地;office=n. 辦公室；公職|government official=政府官員;official statement=官方聲明|
+transit|Two of the cartons were damaged in transit, so we are requesting a refund.|有兩箱貨在運送途中受損，因此我們要求退款。||||in transit=運送途中;public transit=大眾運輸;transit pass=交通定期票|
+fare|Children under six can ride the ferry without paying a fare.|六歲以下的兒童搭乘渡輪不必付船資。||||bus fare=公車票價;round-trip fare=來回票價;fare increase=票價調漲|
+expense|Keep all your receipts so that we can reimburse each travel expense promptly.|請保留所有收據，以便我們盡快核發每筆差旅費。|cost=費用;expenditure=支出|income=收入;revenue=收益|expensive=adj. 昂貴的;expend=v. 花費|travel expenses=差旅費;expense report=費用報告;at one's own expense=自費|
+trust|Clients trust Ms. Romero because she always explains the risks honestly.|客戶信任羅梅洛女士，因為她總是誠實說明風險。|confidence=信任;believe=相信|distrust=不信任;mistrust=不信任|trustworthy=adj. 值得信賴的;trustee=n. 受託人|build trust=建立信任;earn one's trust=贏得某人的信任|trust in=對…的信任
+head|Dr. Lin was appointed head of the research department last spring.|林博士去年春天獲派為研究部門主管。|leader=領導者;lead=領導||heading=n. 標題；方向|department head=部門主管;head office=總公司|head for=前往
+drive|It takes about forty minutes to drive from the factory to the port.|從工廠開車到港口大約需要四十分鐘。|||driver=n. 駕駛人;driveway=n. 私人車道|test drive=試駕;sales drive=促銷活動|drive to=開車前往
+fine|Drivers who park in the bus lane may have to pay a heavy fine.|在公車專用道停車的駕駛人可能得繳交高額罰款。|penalty=罰款||finely=adv. 精細地;fineness=n. 精細；純度|pay a fine=繳罰款;fine print=附屬細則（小字條款）;parking fine=停車罰款|fine for=因…而罰款
+pass|Show your boarding pass to the attendant before you enter the lounge.|進入貴賓室前，請向服務人員出示登機證。|hand=傳遞|fail=不及格|passage=n. 通過；通道|boarding pass=登機證;pass a test=通過考試;monthly pass=月票|pass through=穿過
+securely|Make sure the boxes are fastened securely before the truck leaves.|卡車出發前，請確認箱子都已牢牢固定。|firmly=牢固地;safely=安全地|loosely=鬆鬆地|secure=adj./v. 牢固的；使安全;security=n. 安全；保全|securely fastened=牢牢繫好的;securely locked=確實上鎖的|
+prominently|The safety rules must be displayed prominently near every exit.|安全守則必須張貼在每個出口附近的醒目位置。|conspicuously=顯眼地|inconspicuously=不顯眼地|prominent=adj. 顯著的；重要的;prominence=n. 顯著；重要|prominently displayed=展示在醒目處的|
+reserved|These front-row seats are reserved for the award winners and their families.|前排這些座位是保留給得獎者及其家屬的。|reticent=寡言的|outgoing=外向的|reserve=v./n. 預訂；保留;reservation=n. 預訂；保留意見|reserved seat=預留座位;all rights reserved=版權所有|reserved for=保留給
+average|On average, our support staff answer sixty calls a day.|我們的客服人員平均每天接聽六十通電話。|mean=平均值;ordinary=普通的|exceptional=出眾的||on average=平均而言;average age=平均年齡;above average=高於平均|average of=…的平均值
+collision|Nobody was hurt in the collision between the taxi and the delivery van.|計程車與送貨車相撞，無人受傷。|crash=碰撞；撞車||collide=v. 碰撞|head-on collision=迎面對撞|collision with=與…相撞;collision between=…之間的碰撞
+tow|A mechanic came to tow our broken-down van to the nearest garage.|一名技師前來，把我們拋錨的廂型車拖到最近的修車廠。|pull=拖；拉|||tow truck=拖吊車;tow a car=拖車|tow A to B=把A拖到B
+reverse|The board decided to reverse its decision after hearing from shareholders.|董事會聽取股東意見後，決定撤銷原本的決議。|overturn=推翻；撤銷;opposite=相反的；相反|uphold=維持（原判）|reversal=n. 逆轉;reversible=adj. 可逆的；雙面可穿的|reverse a decision=撤銷決定;in reverse order=以相反順序;reverse side=背面|
+obstruct|Please do not leave carts where they could obstruct the emergency exit.|請勿把推車留在可能堵住緊急出口的地方。|block=阻塞;hinder=妨礙|clear=清除（障礙）|obstruction=n. 阻礙；障礙物;obstructive=adj. 阻礙的|obstruct traffic=阻礙交通;obstruct the view=擋住視線|
+bus stop|There is a bus stop right in front of our office building.|我們辦公大樓正前方就有一個公車站。|||||
+busy street|The café has outdoor tables facing a busy street lined with shops.|這家咖啡館設有戶外座位，面向商店林立的熱鬧街道。|||||
+cab|Let's share a cab to the convention center instead of waiting for the shuttle.|我們別等接駁車了，一起搭計程車去會議中心吧。|taxi=計程車|||take a cab=搭計程車;hail a cab=招計程車;cab driver=計程車司機|
+car rental|The car rental counter is located next to the baggage claim area.|租車櫃檯就在行李提領處旁邊。||||car rental agency=租車公司|
+crosswalk|A woman pushing a stroller is waiting at the crosswalk.|一名推著嬰兒車的女子正在斑馬線前等候。|||||
+free parking|Hotel guests receive free parking for the entire length of their stay.|飯店房客住宿期間皆可免費停車。|||||
+gas station|We should fill the tank at the next gas station before entering the desert.|進入沙漠之前，我們應該在下一個加油站把油加滿。|||||
+get off|You need to get off at City Hall and walk two blocks north.|你要在市政府站下車，然後往北走兩個街區。||get on=上車||get off the bus=下公車;get off work=下班|
+hang|Two workers are about to hang a large banner above the entrance.|兩名工人正準備把大型橫幅掛到入口上方。|suspend=懸掛||hanger=n. 衣架|hang a picture=掛畫;hang up=掛斷電話；掛起來|hang on=掛在…上;hang from=從…垂掛下來
+heavy traffic|The keynote speaker arrived late because of heavy traffic on the expressway.|由於快速道路車流量大，主講人遲到了。||light traffic=車流量小|||
+highway|Take the coastal highway if you would like to enjoy the scenery.|如果想欣賞風景，就走濱海公路吧。|||||
+on foot|The museum is close enough to the hotel to reach on foot.|博物館離飯店很近，走路就能到。||||go on foot=步行前往|
+park|Employees are asked to park behind the building during the renovation.|整修期間，請員工把車停在大樓後方。|||parking=n. 停車|national park=國家公園;amusement park=遊樂園|
+path|The gardener laid flat stones along the path to the greenhouse.|園丁在通往溫室的小徑上鋪了平坦的石板。|trail=小徑;track=小路||pathway=n. 小徑；途徑|career path=職涯發展路徑;bicycle path=自行車道|path to=通往…的路
+subway station|Our new store is directly above the subway station, so it attracts many commuters.|我們的新店就在地鐵站正上方，因此吸引了不少通勤族。|||||
+tour bus|The tour bus will leave without anyone who is not back by three.|三點前沒有回來的人，觀光巴士是不會等的。|||||
+traffic light|The traffic light turned green, but the car ahead of us did not move.|紅綠燈已經轉綠，我們前面的車卻沒有動。|traffic signal=交通號誌||||
+wall|A map of the company's branches is mounted on the wall.|牆上掛著一張公司分店分布圖。||||brick wall=磚牆;on the wall=在牆上|
+wash the car|My brother earned some pocket money by offering to wash the car every weekend.|我弟弟主動提議每週末洗車，賺了些零用錢。|||||
+wheel|One wheel on this suitcase is loose, so it is hard to pull.|這個行李箱有個輪子鬆了，所以很難拉。|||wheelchair=n. 輪椅;wheelbarrow=n. 手推車|front wheel=前輪;behind the wheel=開車；在駕駛座上|
+access to|Only senior accountants have access to the payroll files.|只有資深會計人員有權存取薪資檔案。||||have access to=可以使用；有權進入;gain access to=取得…的使用權;easy access to=便於前往|
+cite|The report cites three recent surveys as evidence of growing demand.|報告引用了三項近期調查，證明需求正在成長。|quote=引用;mention=提及||citation=n. 引文；引用|cite an example=舉例;cite a source=引述來源|cite A as B=舉出A作為B
+hood|The mechanic lifted the hood and found a leak in the hose.|技師掀開引擎蓋，發現軟管有漏。|||hooded=adj. 連帽的|under the hood=在引擎蓋下|
+inside|Because of the rain, the reception was held inside the main hall.|由於下雨，歡迎會改在大廳內舉行。|interior=內部；內部的;indoors=在室內|outside=外面；在外面|insider=n. 內部人士|inside out=裡外翻轉；徹底地;inside information=內線消息|
+route|Our drivers use an app to find the fastest route to each customer.|我們的司機用應用程式找出前往每位客戶的最快路線。|way=路線|||scenic route=風景路線;bus route=公車路線;en route=在途中|route to=前往…的路線;route from=從…出發的路線
+sharp|The meeting starts at nine o'clock sharp, so please do not be late.|會議九點整開始，請勿遲到。|steep=急劇的;keen=銳利的|blunt=鈍的;dull=鈍的;gradual=逐漸的|sharply=adv. 急劇地;sharpen=v. 削尖；磨利;sharpness=n. 銳利|sharp increase=急劇增加;sharp knife=鋒利的刀子|
+solve|The technician managed to solve the network problem within an hour.|技術人員在一小時內就解決了網路問題。|resolve=解決;work out=解決；想出||solution=n. 解決方法;solvable=adj. 可解決的|solve a problem=解決問題;solve a mystery=解開謎團|
+stand|Several customers were standing in line before the bakery opened.|麵包店還沒開門，就有好幾位顧客在排隊了。|stall=攤位;position=立場|sit=坐||newspaper stand=報攤;stand in line=排隊;music stand=樂譜架|stand for=代表;stand by=待命；支持
+across the street|The pharmacy across the street stays open until midnight.|對街的藥局營業到午夜。|||||
+around the corner|With the holiday season just around the corner, the store is hiring extra clerks.|年終假期即將到來，這家店正在增聘店員。||||just around the corner=即將來臨；就在附近|
+be closed to traffic|Main Street will be closed to traffic during Saturday's parade.|週六遊行期間，主街將禁止車輛通行。||be open to traffic=開放通行|||
+be held up in traffic|I'm sorry I'm late; I was held up in traffic near the stadium.|抱歉我遲到了，我在體育場附近遇上塞車。|be stuck in traffic=塞在車陣中||||
+be lined with|The avenue is lined with tall palm trees on both sides.|這條大道兩旁種滿了高大的棕櫚樹。||||be lined with trees=兩旁樹木林立|
+broadcast|The chairman's speech will be broadcast live on the company website.|董事長的演講將在公司網站上現場直播。|air=播出;program=節目||broadcaster=n. 廣播公司；播報員;broadcasting=n. 廣播業|live broadcast=現場直播;radio broadcast=電台廣播|
+bypass|Truck drivers use the new bypass to avoid the narrow streets of the old town.|卡車司機利用新建的外環道路，避開老城區的狹窄街道。|avoid=避開|||heart bypass=心臟繞道手術;bypass the city=繞過市區|
+carpool|Four of us in the accounting department carpool to save money on gas.|我們會計部有四個人共乘，以節省油錢。||||carpool lane=共乘車道|carpool with=與…共乘
+come to a standstill|Production came to a standstill when the power went out.|停電時，生產完全停擺。|grind to a halt=逐漸停頓下來||||
+commuter|During the strike, thousands of commuters had to find another way to work.|罷工期間，數以千計的通勤者得另尋上班的交通方式。|||commute=v./n. 通勤|commuter train=通勤列車|
+cross the street|Look both ways before you cross the street, especially at night.|過馬路前要看清左右來車，晚上尤其要留意。|||||
+direct traffic|An officer stood in the rain to direct traffic after the lights failed.|號誌燈故障後，一名警察站在雨中指揮交通。|||||
+driver's license|To rent a scooter, you must present a valid driver's license.|租用機車時，必須出示有效的駕照。||||renew a driver's license=更換駕照|
+driveway|The moving truck is blocking the driveway, so I can't get my car out.|搬家卡車擋住了車道，我沒辦法把車開出來。|||||
+driving direction|Click the link in the invitation for driving directions to the vineyard.|請點選邀請函中的連結，查看前往酒莊的行車路線。|||||
+footrest|Each seat in business class comes with an adjustable footrest.|商務艙的每個座位都附有可調整的腳踏板。|||||
+get a ride|Could I get a ride to the station with you after the workshop?|研習會結束後，我可以搭你的便車去車站嗎？||||get a ride home=搭便車回家|get a ride with=搭…的便車
+get lost|It is easy to get lost in this huge warehouse without a map.|這間倉庫很大，沒有地圖很容易迷路。|lose one's way=迷路||||
+get to|What is the quickest way to get to the trade fair from here?|從這裡到商展會場，最快的方式是什麼？|arrive at=抵達;reach=到達|||get to work=去上班；開始工作;get to know=逐漸認識|
+give A a ride|Kevin offered to give our visitors a ride to the airport.|凱文主動表示願意載我們的訪客去機場。|give A a lift=載某人一程||||
+have a flat tire|We had a flat tire on the way to the client's office.|我們在前往客戶辦公室的路上爆胎了。|||||
+headlight|Turn on your headlights when you drive through the tunnel.|行駛在隧道內時，請打開車頭燈。|||||
+land at the dock|The ferry is scheduled to land at the dock shortly after noon.|渡輪預定在中午過後不久靠上碼頭。|||||
+lane|The left lane is closed while crews repair the guardrail.|施工人員修理護欄期間，左側車道封閉。||||bus lane=公車專用道;change lanes=變換車道;fast lane=快車道|
+lean over the railing|Passengers are warned not to lean over the railing while the ship is moving.|船隻航行時，提醒乘客切勿將身體探出欄杆。|||||
+license plate number|Write your license plate number on the registration card at check-in.|辦理入住時，請在登記卡上填寫您的車牌號碼。|||||
+lock the key in the car|I called a locksmith because I had locked the key in the car.|我把鑰匙鎖在車裡，只好打電話找鎖匠。|||||
+make a stop|The train makes a stop in every small town along the river.|這班火車沿著河岸，在每個小鎮都會停靠。|||||
+make a transfer|You will have to make a transfer at Central Station to reach the zoo.|要去動物園，你得在中央車站轉車。|||||
+march|The band will march down Fifth Avenue at the start of the festival.|慶典開始時，樂隊將沿著第五大道行進。|parade=遊行|||march in step=齊步前進|march through=列隊穿過
+mileage|This used sedan has low mileage and has been well maintained.|這輛二手轎車里程數低，而且保養得很好。|||mile=n. 英里|gas mileage=每加侖行駛里程；油耗;low mileage=低里程數|
+navigation|The car's navigation system suggested a shorter way around the lake.|車上的導航系統建議了一條較短的環湖路線。|||navigate=v. 導航;navigator=n. 領航員|navigation system=導航系統|
+one-way ticket|She bought a one-way ticket to Vancouver because her return date was uncertain.|因為回程日期還不確定，她買了一張飛往溫哥華的單程票。||round-trip ticket=來回票|||
+parking garage|The parking garage under the mall has space for eight hundred cars.|購物中心地下停車場可容納八百輛車。|||||
+pathway|Lanterns lit the pathway leading from the lobby to the garden restaurant.|燈籠照亮了從大廳通往庭園餐廳的小徑。|path=小徑；路徑||||pathway to=通往…的途徑
+push one's way through|The reporter pushed her way through the crowd to question the mayor.|記者擠過人群，向市長提問。|||||
+ride away|The courier handed over the envelope and rode away on his motorcycle.|快遞員交出信封後，就騎著機車離開了。|||||
+road sign|Heavy snow had covered the road sign, so we missed our exit.|大雪蓋住了路標，結果我們錯過了出口。|||||
+roadwork|Expect delays on Route 9 this week because of roadwork.|由於道路施工，本週九號公路可能會有延誤。|||||
+shortcut|The taxi driver knew a shortcut that saved us fifteen minutes.|計程車司機知道一條捷徑，幫我們省下了十五分鐘。||||take a shortcut=抄近路;keyboard shortcut=鍵盤快速鍵|shortcut to=通往…的捷徑
+stop at a light|While we were stopped at a light, a cyclist knocked on our window.|我們停下來等紅燈時，一名自行車騎士敲了我們的車窗。|||||
+stop for fuel|We will stop for fuel once before we reach the border.|抵達邊境之前，我們會停車加一次油。|||||
+storage compartment|Heavy items should go in the storage compartment beneath the coach.|較重的物品應放在遊覽車下方的行李置物艙。|||||
+street sign|The street sign was so faded that we could hardly read it.|那塊路牌褪色得很嚴重，我們幾乎看不清上面的字。|||||
+toll price|The toll price goes up on weekends and national holidays.|週末和國定假日的過路費會調高。|||||
+traffic jam|A stalled truck caused a five-kilometer traffic jam this morning.|今天早上一輛拋錨的卡車造成了五公里長的塞車。||||get stuck in a traffic jam=塞在車陣中|
+walk through|The trainer will walk through each step of the new software with you.|講師會帶您逐一了解新軟體的每個操作步驟。|||||
+walking distance|The apartment is within walking distance of schools, shops, and a clinic.|這間公寓步行即可到達學校、商店和診所。||||within walking distance=在步行可達的距離內|
+walkway|A covered walkway connects the terminal to the parking area.|一條有頂蓋的走道連接航廈與停車區。||||covered walkway=有遮蔽的走道;moving walkway=電動步道|
+windshield|A small stone struck the windshield and left a long crack.|一顆小石頭打到擋風玻璃，留下一道長長的裂痕。||||windshield wiper=雨刷|
+creation|The project led to the creation of two hundred jobs in the region.|這項計畫為該地區創造了兩百個工作機會。|establishment=建立|destruction=毀滅|create=v. 創造;creative=adj. 有創意的;creator=n. 創作者|job creation=創造就業|creation of=…的創造
+motivate|A clear bonus system can motivate salespeople to reach higher targets.|明確的獎金制度能激勵業務人員達成更高的目標。|inspire=激勵;encourage=鼓勵|discourage=使洩氣;demotivate=使失去動力|motivation=n. 動機；動力;motivated=adj. 積極的;motivational=adj. 激勵人心的|motivate employees=激勵員工|
+normal|Train service should return to normal by tomorrow morning.|火車服務應該會在明天早上前恢復正常。|usual=通常的;ordinary=普通的|abnormal=異常的;unusual=不尋常的|normally=adv. 通常;normalize=v. 使正常化|return to normal=恢復正常;normal business hours=正常營業時間|
+still|We are still waiting for the supplier to confirm the delivery date.|我們仍在等供應商確認交貨日期。|motionless=靜止不動的|moving=移動中的|stillness=n. 靜止；寂靜|stand still=站著不動;still life=靜物畫|
+traffic signal|Engineers adjusted the traffic signal to give pedestrians more time.|工程師調整了交通號誌，讓行人有更多時間通過。|traffic light=紅綠燈||||
+valuable|Feedback from first-time users has been extremely valuable to our designers.|首次使用者的意見對我們的設計師來說極為寶貴。|precious=珍貴的;useful=有用的|worthless=沒有價值的|value=n./v. 價值；重視;valuables=n. 貴重物品;invaluable=adj. 極寶貴的|valuable information=寶貴的資訊;valuable experience=寶貴的經驗|valuable to=對…有價值
+volunteer|More than fifty employees volunteered to help clean the beach.|五十多名員工自願協助淨灘。|||voluntary=adj. 自願的;voluntarily=adv. 自願地|volunteer work=志工工作|volunteer for=自願做…;volunteer at=在…當志工
+at full speed|The packaging line has been running at full speed since Monday.|包裝生產線從週一起就一直全速運轉。|||||
+clear A from B|Workers cleared fallen branches from the road after the storm.|暴風雨過後，工人把倒落的樹枝從路上清走。|||||
+collide|Two forklifts nearly collided at the corner of the warehouse.|兩輛堆高機差點在倉庫轉角相撞。|crash=撞上||collision=n. 碰撞||collide with=與…相撞
+congested|The harbor is so congested that ships must wait days to unload.|港口十分壅塞，船隻得等上好幾天才能卸貨。|crowded=擁擠的;jammed=堵塞的|uncrowded=不擁擠的|congestion=n. 壅塞;congest=v. 使壅塞|congested road=壅塞的道路|congested with=因…而壅塞
+encounter|If you encounter any difficulty logging in, call the help desk.|如果登入時遇到任何困難，請致電服務台。|run into=遇到;face=面臨|||encounter a problem=遇到問題;chance encounter=偶遇|encounter with=與…的相遇
+move forward|Now that the permits are approved, we can move forward with construction.|許可證既然已經核准，我們就可以著手施工了。|proceed=繼續進行|move backward=後退|||move forward with=推進…
+principal|The principal reason for the delay was a shortage of steel.|延誤的主要原因是鋼材短缺。|main=主要的;chief=首要的|minor=次要的|principally=adv. 主要地|principal reason=主要原因;school principal=學校校長;principal and interest=本金與利息|
+public transportation|The agency encourages visitors to use public transportation instead of driving.|該機構鼓勵遊客多搭乘大眾運輸工具，少開車。|public transit=大眾運輸|||take public transportation=搭乘大眾運輸|
+standing room|The product launch was so popular that there was only standing room left.|產品發表會大受歡迎，現場只剩下站位。||||standing room only=只剩站位|
+steering wheel|Keep both hands on the steering wheel while driving in strong winds.|在強風中開車時，雙手都要握住方向盤。|||||
+traffic congestion|Flexible working hours have helped reduce traffic congestion near the business park.|彈性工時有助於減少商業園區附近的交通壅塞。||||ease traffic congestion=紓解交通壅塞|
+be towed away|Any car parked in front of the fire hydrant will be towed away.|任何停在消防栓前的車輛都會被拖走。|||||
+bicycle rack|A new bicycle rack has been installed beside the staff entrance.|員工出入口旁新設了一座自行車停車架。|||||
+carriage|Tourists enjoyed a carriage ride through the historic district.|觀光客搭乘馬車遊覽了歷史街區。||||horse-drawn carriage=馬車|
+fuel-efficient|Replacing old trucks with fuel-efficient models cut our costs by ten percent.|把舊卡車換成省油車款後，我們的成本降低了一成。|economical=省油的；經濟的|||fuel-efficient car=省油的車子|
+navigate|The redesigned website is much easier for older customers to navigate.|重新設計的網站，年長顧客瀏覽起來容易多了。|steer=駕駛；操縱||navigation=n. 導航；航行;navigator=n. 領航員;navigable=adj. 可航行的|navigate a website=瀏覽網站|navigate through=穿越…
+overnight express|We sent the signed contract by overnight express, so it should arrive tomorrow.|我們已用隔夜快遞寄出簽好的合約，所以明天應該會到。|||||
+pass by|Several people passed by the window display without noticing the sale sign.|好幾個人經過櫥窗，都沒注意到特賣的牌子。|go past=經過||||
+passer-by|A passer-by helped the elderly man pick up his groceries.|一名路人幫老先生把掉落的雜貨撿起來。|||||
+pave|The county will pave the gravel road leading to the new school.|縣政府將把通往新學校的碎石路鋪成柏油路。|surface=鋪設路面||pavement=n. 鋪過的路面；人行道;paved=adj. 鋪設好的|pave the way for=為…鋪路|pave A with B=用B鋪設A
+pedestrian|The bridge has a separate lane for pedestrians and cyclists.|這座橋設有行人與自行車專用道。|walker=步行者;dull=乏味的|exciting=令人興奮的||pedestrian crossing=行人穿越道;pedestrian zone=行人徒步區|
+pull into|A silver van pulled into the loading area just as we were leaving.|我們正要離開時，一輛銀色廂型車駛入了卸貨區。||pull out of=駛出||pull into the station=進站|
+sidewalk|A row of potted plants decorates the sidewalk outside the florist's shop.|花店外的人行道上擺了一排盆栽作裝飾。|pavement=人行道（英式）||||
+specialist|We hired a tax specialist to review our overseas accounts.|我們聘請了一位稅務專家來審查海外帳目。|expert=專家|generalist=通才|special=adj. 特別的;specialize=v. 專精;specialty=n. 專長；特產|marketing specialist=行銷專員;eye specialist=眼科醫師|specialist in=…方面的專家
+spoke|One broken spoke can make the whole wheel wobble.|只要一根輪輻斷了，整個輪子就可能晃動。|||||
+streetcar|An old-fashioned streetcar carries tourists up the hill to the cathedral.|一輛復古的路面電車載著觀光客上山前往大教堂。|tram=路面電車（英式）;trolley=路面電車||||
+towing service|Our insurance includes a free towing service within fifty kilometers.|我們的保險包含五十公里內的免費拖吊服務。|||||
+wagon|The children pulled a wagon full of pumpkins across the farm.|孩子們拉著一輛裝滿南瓜的小拖車穿過農場。|cart=手推車；馬車||||
+bear|The tenant agreed to bear the cost of repainting the office.|承租人同意承擔辦公室重新粉刷的費用。|endure=忍受;tolerate=忍受||bearable=adj. 可忍受的;bearer=n. 持有人；搬運者|bear the cost=承擔費用;bear in mind=牢記在心;bear a resemblance to=與…相似|
+emphatic|The director was emphatic that the deadline would not be extended.|主任堅決表示截止日期不會延長。|forceful=強而有力的|hesitant=猶豫的|emphasis=n. 強調;emphasize=v. 強調;emphatically=adv. 強調地；斷然地|emphatic denial=斷然否認|emphatic about=對…態度堅決
+hastily|The hastily written notice contained the wrong date and several spelling errors.|這份倉促寫成的通知不但日期有誤，還有好幾個錯字。|hurriedly=匆忙地|carefully=仔細地;leisurely=從容地|hasty=adj. 匆忙的;haste=n. 匆忙;hasten=v. 趕緊；加速|hastily arranged=倉促安排的|
+inconveniently|The maintenance work was inconveniently scheduled for the busiest day of the month.|維修工程很不湊巧地排在當月最忙碌的一天。||conveniently=方便地|inconvenient=adj. 不方便的;inconvenience=n./v. 不便；造成不便|inconveniently located=地點不便的|
+necessitate|The sudden rise in orders may necessitate hiring temporary staff.|訂單突然增加，可能必須聘請臨時人員。|require=需要||necessary=adj. 必要的;necessity=n. 必要；必需品;necessarily=adv. 必然地|necessitate a change=使改變成為必要|
+opposition|The plan to build a second runway met strong opposition from local residents.|興建第二條跑道的計畫遭到當地居民強烈反對。|resistance=抵抗；反對|support=支持;approval=贊成|oppose=v. 反對;opposed=adj. 反對的;opponent=n. 反對者；對手|strong opposition=強烈反對;opposition party=反對黨|opposition to=對…的反對
+ridership|Ridership on the airport line doubled after the fares were lowered.|票價調降後，機場線的搭乘人次增加了一倍。|||rider=n. 乘客；騎士;ride=v./n. 搭乘；騎乘|increase ridership=提高搭乘人次|
+surround|Tall glass towers surround the small park in the financial district.|高聳的玻璃帷幕大樓環繞著金融區裡的小公園。|encircle=環繞||surrounding=adj. 周圍的;surroundings=n. 環境||be surrounded by=被…環繞
+compact car|A compact car is easier to park and cheaper to insure.|小型車比較好停，保險費也比較便宜。|||||
+conform to|All electrical products must conform to the safety standards of the importing country.|所有電器產品都必須符合進口國的安全標準。|comply with=遵守;adhere to=遵守|deviate from=偏離||conform to regulations=遵守規定;conform to standards=符合標準|
+drawbridge|Cars lined up while the drawbridge was raised for a sailing boat.|活動橋升起讓帆船通過時，汽車在一旁排起長龍。|||||
+give off|These candles give off a pleasant lavender scent when they burn.|這些蠟燭燃燒時會散發宜人的薰衣草香。|emit=散發；排放|absorb=吸收||give off heat=散發熱能;give off a smell=散發氣味|
+gratuity|A fifteen percent gratuity is added to the bill for groups of eight or more.|八人以上的團體，帳單會加收百分之十五的小費。|tip=小費|||gratuity included=已含小費|
+ramp|Workers rolled the piano down the ramp from the back of the truck.|工人把鋼琴從卡車後方沿著坡道推下來。|slope=斜坡|||wheelchair ramp=輪椅坡道;loading ramp=裝卸貨坡道|
+refurbish|The owners plan to refurbish the hotel lobby before the summer season.|業主計劃在夏季旺季前翻新飯店大廳。|renovate=翻新;remodel=改裝||refurbishment=n. 翻新；整修;refurbished=adj. 翻新的|refurbish a building=翻修建築物|

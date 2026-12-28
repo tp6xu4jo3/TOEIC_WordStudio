@@ -99,6 +99,7 @@ people on foot = 名詞片語 行人；步行的人
 people of all ages = 名詞片語 各年齡層的人
 obviously qualified = 形容詞片語 顯然有資格的
 # Day 5-9
+look over = 動詞片語 審閱；瀏覽
 sophisticated = 形容詞 精緻的；高雅的；複雜的
 feedback = 名詞 回饋；意見
 inform = 動詞 告知；通知
@@ -318,6 +319,8 @@ touch down = 動詞片語 著陸；降落
 impound = 動詞 扣押；沒收
 quarantine desk = 名詞片語 檢疫台
 # Day 15-19
+mediation = 名詞 調解
+run in several directions = 慣用語 向幾個方向延伸
 term = 名詞 條款；期限；術語
 originally = 副詞 最初；原本
 expire = 動詞 到期；期滿
@@ -579,6 +582,7 @@ provincial = 形容詞 省的；地方的；狹隘的
 hurdle = 名詞 障礙；難關 | 動詞 跨越；克服
 upbeat = 形容詞 樂觀的；愉快的
 # Day 25-30
+intoxication = 名詞 酒醉；中毒
 congestion = 名詞 壅塞；堵塞
 congested = 形容詞 壅塞的；擁擠的
 ongoing = 形容詞 進行中的；持續的
@@ -738,7 +742,7 @@ def parse_fix(table):
 
 FIX = parse_fix(FIX_TABLE)
 FIX_USED = set()
-EN_FIX = {"Film Festival": "film festival"}
+EN_FIX = {"Film Festival": "film festival", "toxication": "intoxication"}
 
 SIMPLIFIED = set("们这个来时为国会说对学过还没东车长门问间见贝页风飞马鱼鸟龙"
                  "发经给结统维续线组织细终绝级纪约练绩绿缩网罗职联认识论设证评"

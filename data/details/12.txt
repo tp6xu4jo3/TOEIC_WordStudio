@@ -1,0 +1,167 @@
+equipment|All kitchen equipment is cleaned and inspected at the end of each day.|所有廚房設備每天收工前都會清潔並檢查。|gear=裝備;apparatus=器材||equip=v. 配備|office equipment=辦公設備;a piece of equipment=一件設備|equipment for=用於…的設備
+automate|The bakery automated its packaging line and doubled its daily output.|這家烘焙廠將包裝線自動化，每日產量增加了一倍。|||automation=n. 自動化;automatic=adj. 自動的;automatically=adv. 自動地|automate a process=使流程自動化;an automated system=自動化系統|
+specification|The bolts were rejected because they did not meet our specifications.|這批螺栓不符合我們的規格，因此遭到退貨。|||specify=v. 具體指明;specific=adj. 特定的;specifically=adv. 明確地|technical specifications=技術規格;meet specifications=符合規格|specification for=…的規格
+properly|If the door is not closed properly, the machine will not start.|門若沒有關好，機器就不會啟動。|correctly=正確地;appropriately=適當地|improperly=不當地|proper=adj. 適當的|work properly=正常運作|
+safety|For your safety, please wear goggles in the cutting area.|為了您的安全，在切割區請配戴護目鏡。|security=安全|danger=危險|safe=adj. 安全的;safely=adv. 安全地|safety regulations=安全規定;safety gear=安全裝備|
+precaution|As a precaution, the gas is shut off during thunderstorms.|為了以防萬一，雷雨期間會關閉瓦斯。|safeguard=防護措施||precautionary=adj. 預防的|take precautions=採取預防措施;safety precautions=安全防範措施|precaution against=防範…的措施
+operate|Only trained employees are allowed to operate the forklift.|只有受過訓練的員工才能操作堆高機。|run=運轉；經營;work=操作||operation=n. 操作；營運;operator=n. 操作員;operational=adj. 運作中的|operate a machine=操作機器;operate at a loss=虧損經營|
+processing|The processing of raw milk begins within hours of its arrival.|生乳送達後，幾小時內就會開始加工。|||process=n./v. 流程；處理;processor=n. 處理器|food processing=食品加工;data processing=資料處理|
+capacity|The new tank has a capacity of eight thousand liters.|新的儲槽容量為八千公升。|volume=容積;ability=能力|incapacity=無能力|capacious=adj. 寬敞的|storage capacity=儲存容量;be filled to capacity=滿載；客滿|capacity for=…的能力;in one's capacity as=以…的身分
+assemble|It takes four workers to assemble one of these tractors.|組裝一台這種拖拉機需要四名工人。|put together=組裝;gather=聚集|disassemble=拆解;take apart=拆開|assembly=n. 組裝；集會;assembler=n. 裝配工|assemble a team=組成團隊|
+utilize|The new layout utilizes the space under the conveyor belt.|新的配置善用了輸送帶下方的空間。|use=使用;make use of=利用||utilization=n. 利用;utility=n. 效用；公用事業|utilize resources=利用資源|
+place|Place the finished parts in the blue bin by the door.|請將完成的零件放進門邊的藍色箱子。|put=放置;location=地點|remove=移走|placement=n. 放置；安置|take place=發生；舉行;place an order=下訂單|in place of=代替;in place=就緒
+fill|This machine fills six hundred bottles with juice every minute.|這台機器每分鐘可將果汁裝入六百個瓶子。|load=裝載|empty=清空|filling=n. 填充物；餡料;filler=n. 填料|fill a position=填補職缺;fill an order=處理訂單；依訂單供貨|fill with=用…裝滿;fill out=填寫;fill in for=暫代
+manufacturing|Manufacturing accounts for almost half of the jobs in this county.|製造業占了本郡將近一半的就業機會。|production=生產||manufacture=v./n. 製造;manufacturer=n. 製造商|the manufacturing industry=製造業;a manufacturing plant=製造工廠|
+renovate|The owners renovated the old mill and turned it into a hotel.|業主翻修了那座老磨坊，將它改建成飯店。|refurbish=翻新;remodel=改建||renovation=n. 翻修|a newly renovated lobby=剛翻修的大廳|
+decision|The decision to close the plant was made after months of discussion.|關閉工廠的決定是經過數月討論後才做出的。|resolution=決議；決心|indecision=猶豫不決|decide=v. 決定;decisive=adj. 決定性的；果斷的;decisively=adv. 果斷地|make a decision=做決定;reach a decision=達成決定|decision on=關於…的決定
+material|This building material keeps heat out in summer.|這種建材在夏天能隔熱。|substance=物質||materially=adv. 實質上；物質上|building materials=建材;promotional materials=宣傳資料|material for=…的材料
+success|The success of the test run surprised even the engineers.|試運轉大獲成功，連工程師都感到意外。|triumph=成功；勝利|failure=失敗|succeed=v. 成功;successful=adj. 成功的;successfully=adv. 成功地|a great success=非常成功;the key to success=成功的關鍵|success in=在…方面的成功
+attribute|Management attributes the drop in accidents to better training.|管理階層將事故減少歸功於訓練的改善。|quality=特質;ascribe=歸因於||attribution=n. 歸因;attributable=adj. 可歸因的|a key attribute=關鍵特質|attribute to=歸因於
+efficiency|Rearranging the workstations improved efficiency by twenty percent.|重新安排工作站後，效率提升了百分之二十。||inefficiency=效率低落|efficient=adj. 有效率的;efficiently=adv. 有效率地|improve efficiency=提高效率|
+limit|The elevator's weight limit is one thousand kilograms.|這部電梯的載重上限是一千公斤。|restriction=限制;restrict=限制||limitation=n. 限制;limited=adj. 有限的;limitless=adj. 無限的|a speed limit=速限;a time limit=時限|limit to=限制在；…的限度
+tailored|We offer tailored maintenance plans for factories of any size.|我們為各種規模的工廠提供量身規劃的保養方案。|customized=客製化的;fitted=合身的||tailor=n./v. 裁縫；量身訂做|a tailored suit=合身的西裝|tailored to=針對…量身打造的
+component|One faulty component stopped the entire bottling line.|一個故障的零件就讓整條裝瓶生產線停擺。|part=零件;element=組成要素|||a key component=關鍵組成部分;electronic components=電子零件|component of=…的組成部分
+capable|The new robot arm is capable of lifting a small car.|新的機械手臂能舉起一輛小型車。|able=有能力的;competent=能勝任的|incapable=沒有能力的|capability=n. 能力;capably=adv. 能幹地|a capable assistant=能幹的助理|capable of=能夠
+economize|The mill economized on electricity by running machines at night.|這家工廠利用夜間運轉機器來節省電費。|cut back=縮減（開支）;save=節省|waste=浪費|economy=n. 經濟；節約;economical=adj. 節約的;economically=adv. 節省地||economize on=節省
+flexible|Flexible rubber pipes can bend around corners without breaking.|有彈性的橡膠管能繞過轉角彎折而不斷裂。|elastic=有彈性的;adaptable=能適應的|inflexible=不能彎曲的；不知變通的;rigid=僵硬的；死板的|flexibility=n. 彈性;flexibly=adv. 靈活地;flex=v. 彎曲|flexible working hours=彈性工時|flexible about=對…有彈性
+comparable|The two motors are comparable in power, but one is much quieter.|這兩顆馬達的動力相當，但其中一顆安靜許多。|similar=相似的;equivalent=相當的|incomparable=無可比擬的|compare=v. 比較;comparison=n. 比較;comparably=adv. 相當地|a comparable product=同類產品|comparable to=與…相當;comparable with=可與…相比
+produce|This orchard produces enough apples to supply twenty supermarkets.|這座果園產出的蘋果足以供應二十家超市。|manufacture=製造;generate=產生|consume=消耗|producer=n. 生產者;product=n. 產品;production=n. 生產|fresh produce=新鮮農產品;produce results=產生成果|
+respectively|Plants A and B make 300 and 500 bicycles a day, respectively.|A廠和B廠每天分別生產300輛和500輛自行車。|||respective=adj. 各自的||
+device|A small device on the wall measures the humidity in the warehouse.|牆上的小裝置用來測量倉庫內的濕度。|gadget=小裝置;apparatus=儀器||devise=v. 設計；想出|a mobile device=行動裝置;a safety device=安全裝置|device for=用來…的裝置
+trim|Gardeners trim the hedges around the factory every spring.|園丁每年春天都會修剪工廠四周的樹籬。|clip=修剪;cut back=削減||trimming=n. 修剪；裝飾|trim costs=削減成本|trim with=以…鑲邊
+launch|The company will launch its first electric scooter in Milan.|該公司將在米蘭推出首款電動機車。|introduce=推出;release=發行|discontinue=停產||a product launch=產品發表會;launch a campaign=發起活動|
+separately|Batteries are sold separately, so check the box before you leave.|電池需另外購買，離開前請先確認包裝盒內容。|individually=個別地;independently=獨立地|together=一起;jointly=共同地|separate=adj./v. 分開的；分開;separation=n. 分離|be sold separately=單獨販售|separately from=與…分開
+expiration|Check the expiration date before mixing the chemicals.|混合化學藥劑前，請先確認有效期限。|expiry=到期||expire=v. 到期;expired=adj. 過期的|an expiration date=到期日|expiration of=…的到期
+maneuver|He maneuvered the forklift through a narrow gap between the shelves.|他操控堆高機穿過貨架間狹窄的縫隙。|steer=駕駛；引導;navigate=穿行||maneuverable=adj. 易操控的;maneuverability=n. 操控性|a clever maneuver=巧妙的策略|maneuver into=巧妙移入
+coming|New safety rules will take effect in the coming weeks.|新的安全規定將在未來幾週內生效。|upcoming=即將到來的;approaching=即將來臨的|past=過去的|come=v. 來|the coming year=來年|
+damaged|Please photograph any damaged boxes before signing for the shipment.|簽收貨物前，請先將受損的箱子拍照存證。|broken=破損的|intact=完好無損的;undamaged=未受損的|damage=n./v. 損害;damaging=adj. 有害的|damaged goods=受損商品|damaged by=因…而受損
+prevent|Rubber mats prevent workers from slipping on the wet floor.|橡膠墊可防止工人在濕滑的地板上滑倒。|stop=阻止;avert=避免|allow=允許|prevention=n. 預防;preventive=adj. 預防性的;preventable=adj. 可預防的|prevent accidents=預防事故|prevent from=阻止…做
+power|The storm cut off power to the assembly plant for six hours.|暴風雨導致組裝廠停電六小時。|strength=力量;authority=權力||powerful=adj. 強大的;powerless=adj. 無力的;powerfully=adv. 強力地|a power outage=停電;a power plant=發電廠|power over=對…的權力;in power=執政；掌權
+chemical|Store each chemical in a labeled container away from sunlight.|每種化學藥品都應存放在貼有標籤的容器中，並避免日照。|||chemically=adv. 化學上;chemist=n. 化學家;chemistry=n. 化學|a chemical reaction=化學反應;hazardous chemicals=危險化學品|
+clothing line|The tennis star launched her own clothing line last summer.|這位網球明星去年夏天推出了自己的服裝系列。|fashion line=時裝系列|||launch a clothing line=推出服裝系列|
+craft|Visitors can watch potters practice their craft in the village.|遊客可以在村裡觀看陶藝師傅施展手藝。|skill=技藝||craftsman=n. 工匠;craftsmanship=n. 工藝|arts and crafts=工藝美術;a craft fair=手工藝市集|craft from=用…精製而成
+crop|Farmers here grow rice as their main crop.|這裡的農民以稻米為主要作物。|harvest=收成|||a cash crop=經濟作物;harvest a crop=收割作物|crop up=突然出現
+curved|The curved screen gives players a wider view of the game.|曲面螢幕讓玩家在遊戲中享有更寬廣的視野。|bent=彎曲的|straight=筆直的|curve=n./v. 曲線；彎曲|a curved line=曲線|
+cyclist|A cyclist was checking his tires beside the bridge.|一名自行車騎士正在橋邊檢查輪胎。|bicyclist=騎自行車的人||cycle=v./n. 騎自行車；循環;cycling=n. 自行車運動||
+firewood|He stacked the firewood behind the cabin to dry.|他把柴火堆在小木屋後面晾乾。||||gather firewood=撿柴|
+iron|The gate is made of iron and weighs over two hundred kilograms.|這扇大門是鐵製的，重達兩百多公斤。|press=熨燙||ironing=n. 熨燙|iron a shirt=燙襯衫;an iron gate=鐵門|iron out=解決（問題）；燙平
+machinery|Loose sleeves are dangerous near moving machinery.|在運轉中的機器附近，寬鬆的袖子很危險。|equipment=設備||machine=n. 機器;machinist=n. 機械工|heavy machinery=重型機械;farm machinery=農業機械|
+not at all|The noise from the workshop does not bother me at all.|工廠傳來的噪音一點也不會打擾到我。|not in the least=一點也不||||
+not far from|The repair center is not far from the main train station.|維修中心離火車總站不遠。|close to=靠近|far from=離…很遠||not far from here=離這裡不遠|
+plant|The plant employs nine hundred people and runs around the clock.|這座工廠僱用九百名員工，全天候運轉。|factory=工廠||plantation=n. 大型農園;planter=n. 花盆；種植者|a plant manager=廠長;plant a tree=種樹|
+publication company|He sent his novel to a publication company in Boston.|他把自己的小說寄給波士頓的一家出版社。|publishing company=出版公司;publisher=出版社||||
+scratch|The movers left a long scratch on the dining table.|搬家工人在餐桌上留下了一道長長的刮痕。|scrape=刮痕；刮擦||scratchy=adj. 刺癢的;scratched=adj. 刮傷的|start from scratch=從頭開始|
+tool belt|The carpenter keeps a hammer and tape measure in his tool belt.|那名木匠的工具腰帶裡放著鐵鎚和捲尺。||||wear a tool belt=繫著工具腰帶|
+watering can|A woman is filling a watering can at the garden tap.|一名女子正在花園的水龍頭旁為澆水壺裝水。|||||
+a number of|A number of customers have reported problems with the new valve.|有好幾位顧客反映新閥門有問題。|several=幾個;some=一些|||a large number of=大量的|
+be composed of|The alloy is composed of copper, tin and a little zinc.|這種合金由銅、錫和少許鋅組成。|consist of=由…組成;be made up of=由…組成|||be composed entirely of=完全由…組成|
+be filled with|The crates were filled with straw to protect the pottery.|木箱裡塞滿稻草，以保護陶器。|be full of=充滿||||
+be made up of|The inspection team is made up of six engineers and a chemist.|檢查小組由六名工程師和一名化學家組成。|consist of=由…組成;be composed of=由…組成||||
+facility|The company opened a storage facility close to the harbor.|該公司在港口附近啟用了一座倉儲設施。||||sports facilities=運動設施;a production facility=生產廠房|facility for=供…使用的設施
+fasten|Fasten your seat belt before the truck starts moving.|卡車開動前請繫好安全帶。|secure=固定;buckle=扣上|unfasten=解開;loosen=鬆開|fastener=n. 扣件|fasten a seat belt=繫安全帶|fasten to=固定在
+incredible|It is incredible that one machine can paint sixty cars an hour.|一台機器一小時竟能為六十輛車烤漆，真是不可思議。|unbelievable=難以置信的;amazing=驚人的|credible=可信的|incredibly=adv. 難以置信地；極其|an incredible story=令人難以置信的故事|
+modification|A slight modification to the blade made the fan much quieter.|扇葉稍作修改後，風扇安靜多了。|alteration=變更;adjustment=調整||modify=v. 修改;modified=adj. 改良的；修改過的|make modifications=進行修改|modification to=對…的修改
+rank|Our Osaka factory ranks first in the company for energy savings.|我們的大阪廠在節能方面居全公司之冠。|rate=評定;grade=等級||ranking=n. 排名|a high rank=高階|rank among=名列;rank as=被評為
+raw material|The rising cost of raw materials has pushed up furniture prices.|原料成本上漲，帶動了家具價格上揚。||finished product=成品||a shortage of raw materials=原料短缺|raw material for=…的原料
+shortage|A shortage of skilled welders delayed work on the ship.|由於缺乏熟練的焊工，造船工程因而延誤。|lack=缺乏;scarcity=稀少|surplus=過剩;abundance=充足|short=adj. 短缺的|a labor shortage=勞力短缺;a water shortage=缺水|shortage of=…的短缺
+underground|The cables run underground to protect them from bad weather.|電纜埋設於地下，以免受惡劣天氣影響。|subterranean=地下的|aboveground=地面上的||an underground parking lot=地下停車場|
+assembly|Final assembly of the aircraft takes place in Seattle.|飛機的最後組裝在西雅圖進行。|construction=建造;gathering=集會|disassembly=拆卸|assemble=v. 組裝；集合;assembler=n. 裝配工|an assembly line=裝配線;assembly instructions=組裝說明|
+fasten the strap|Fasten the strap under your chin before riding the scooter.|騎機車前，請先扣好下巴的安全帽帶。||loosen the strap=鬆開帶子|||
+give a hand|Could you give me a hand with this heavy toolbox?|可以幫我搬一下這個很重的工具箱嗎？|help out=幫忙|||give someone a hand=幫某人的忙|
+go out of production|The popular film camera went out of production in 2005.|這款熱門的底片相機已於2005年停產。|be discontinued=停產|go into production=投產|||
+in a moment|The technician will be with you in a moment.|技術人員馬上就過來為您服務。|shortly=不久;soon=很快||||
+maintenance cost|Solar lamps have a low maintenance cost compared with gas lamps.|與瓦斯燈相比，太陽能燈的維護成本很低。|upkeep cost=保養費用|||reduce maintenance costs=降低維護成本|
+make-up|She spent an hour putting on make-up before the photo shoot.|拍照前，她花了一個小時化妝。|cosmetics=化妝品|||put on make-up=化妝;wear make-up=化著妝|
+much to one's surprise|Much to our surprise, the old engine started on the first try.|令我們大吃一驚的是，那台舊引擎竟然一次就發動了。|to one's astonishment=令某人驚訝的是||||
+not only A but also B|The new process is not only faster but also safer for workers.|新製程不僅更快，對工人來說也更安全。|||||
+pack away|After the exhibition, the staff packed away the lights and cables.|展覽結束後，工作人員把燈具和電線都收了起來。|put away=收好|unpack=取出（打包物）||pack away the tools=把工具收好|
+remarkably|The forty-year-old press still works remarkably well.|這台有四十年歷史的壓床至今仍運作得非常好。|extraordinarily=非常地;surprisingly=出奇地||remark=n./v. 評論;remarkable=adj. 非凡的|remarkably similar=極為相似|
+scale model|The shipyard keeps a scale model of every vessel it has built.|這家造船廠為每艘建造過的船都保留了一個比例模型。|miniature=縮小模型||||scale model of=…的比例模型
+squeaking sound|The conveyor belt makes a squeaking sound whenever it slows down.|輸送帶每次減速時都會發出吱吱聲。|squeak=吱吱聲||||
+wearable|This wearable device warns miners when the air becomes unsafe.|當空氣品質出現危險時，這種穿戴式裝置會向礦工發出警告。|||wear=v./n. 穿戴；磨損|wearable technology=穿戴式科技|
+workbench|His workbench was covered with screws and half-finished clocks.|他的工作台上擺滿了螺絲和半成品時鐘。|||||
+adapted|The adapted version of the tool can be used by left-handed workers.|這款工具的改良版可供左撇子工人使用。|modified=改造過的||adapt=v. 適應；改編;adaptation=n. 適應；改編;adaptable=adj. 適應力強的|a specially adapted vehicle=特別改裝的車輛|adapted from=改編自;adapted for=為…改造的
+automatically|The saw shuts off automatically if it touches skin.|鋸子一碰到皮膚就會自動關閉。||manually=手動地|automatic=adj. 自動的;automate=v. 使自動化;automation=n. 自動化|automatically renew=自動續約|
+carelessly|Someone had carelessly left a wrench inside the machine.|有人粗心地把扳手留在機器裡。|negligently=疏忽地|carefully=小心地|careless=adj. 粗心的;carelessness=n. 粗心|drive carelessly=開車不小心|
+combustible|Sawdust is highly combustible, so smoking is banned in the mill.|鋸木屑極易燃燒，因此鋸木廠內禁止吸菸。|flammable=易燃的|noncombustible=不可燃的|combustion=n. 燃燒|combustible materials=可燃物|
+evidently|The lock was broken; evidently, someone had entered the storeroom.|鎖被破壞了，顯然有人進過儲藏室。|apparently=顯然;obviously=明顯地||evident=adj. 明顯的;evidence=n. 證據||
+fitted|The nurse wore a fitted jacket with two front pockets.|那位護理師穿著一件有兩個前口袋的合身外套。|form-fitting=貼身的|loose=寬鬆的|fit=v./adj. 合身；適合的;fitting=n./adj. 試穿；恰當的|a fitted kitchen=系統廚房;a fitted sheet=床包|fitted with=配備有
+priced|The reasonably priced drill sold out in three days.|這款價格合理的電鑽三天就賣完了。|||price=n./v. 價格；定價;pricing=n. 定價|reasonably priced=價格合理的|priced at=定價為
+reform|Tax reform helped small manufacturers buy newer equipment.|稅制改革幫助小型製造商購置較新的設備。|improvement=改進;improve=改善||reformer=n. 改革者;reformation=n. 改革|economic reform=經濟改革;education reform=教育改革|reform of=…的改革
+representation|Workers demanded greater representation on the safety committee.|勞工要求在安全委員會中有更多代表。|depiction=描繪|misrepresentation=不實陳述|represent=v. 代表;representative=n./adj. 代表；有代表性的|legal representation=法律代理|representation of=…的描繪；…的代表
+technically|Technically, the warranty has expired, but we will fix it for free.|嚴格來說保固已經到期，但我們會免費維修。|strictly speaking=嚴格來說||technical=adj. 技術的;technique=n. 技術;technician=n. 技術人員|technically possible=技術上可行|
+technician|A technician replaced the cracked glass on the control panel.|技術人員更換了控制面板上破裂的玻璃。|||technical=adj. 技術的;technique=n. 技術;technically=adv. 技術上|a lab technician=實驗室技術員;a repair technician=維修技師|
+adversely|Dust can adversely affect the accuracy of these instruments.|灰塵可能會對這些儀器的準確度造成不良影響。|negatively=負面地;unfavorably=不利地|favorably=有利地;positively=正面地|adverse=adj. 不利的;adversity=n. 逆境|adversely affect=對…產生不利影響|
+agricultural|The firm exports agricultural machinery to forty countries.|這家公司將農業機械外銷到四十個國家。|||agriculture=n. 農業;agriculturally=adv. 農業上|agricultural products=農產品;agricultural land=農地|
+artificial|The drink contains no artificial colors or flavors.|這款飲料不含人工色素或香料。|man-made=人造的;synthetic=合成的|natural=天然的|artificially=adv. 人工地;artificiality=n. 不自然|artificial intelligence=人工智慧;artificial flavoring=人工香料|
+be irrelevant to|The color of the pipe is irrelevant to how well it works.|管子的顏色和它好不好用無關。|be unrelated to=與…無關|be relevant to=與…相關||be completely irrelevant to=與…完全無關|
+crude|The first version was a crude wooden box with a single wheel.|第一個版本只是個粗糙的木箱，裝了一個輪子。|rough=粗糙的;raw=未加工的|refined=精煉的；文雅的;sophisticated=精密的|crudely=adv. 粗略地;crudeness=n. 粗糙|a crude estimate=粗略估計|
+crude oil|Crude oil is carried by pipeline to the refinery on the coast.|原油經由管線輸送到沿海的煉油廠。|petroleum=石油|||crude oil prices=原油價格|
+custom-made|The restaurant ordered custom-made ovens to fit its small kitchen.|這家餐廳訂製了烤箱，以配合狹小的廚房。|made-to-order=訂做的;tailor-made=量身訂製的|mass-produced=大量生產的;ready-made=現成的||custom-made furniture=訂製家具|
+downsize|The printer maker downsized from 800 employees to 300.|這家印表機製造商將員工人數從800人縮減至300人。|cut back=縮減|expand=擴大|downsizing=n. 裁員；精簡|downsize the workforce=縮減人力|
+gadget|This handy gadget peels and slices an apple in seconds.|這個方便的小工具幾秒鐘就能把蘋果削皮切片。|device=裝置;gizmo=小玩意||gadgetry=n. 小器具（總稱）|a kitchen gadget=廚房小工具;electronic gadgets=電子小產品|
+gem|The cutter examined the gem under a powerful lamp.|切割師在強光燈下檢視那顆寶石。|jewel=寶石;precious stone=寶石||gemstone=n. 寶石|a hidden gem=鮮為人知的好地方；遺珠|gem of=極好的
+generator|When the lights went out, the hospital's generator started immediately.|電燈一熄滅，醫院的發電機便立刻啟動。|||generate=v. 產生；發電;generation=n. 產生；世代|a backup generator=備用發電機|
+grease|Put a little grease on the wheels so they turn smoothly.|在輪子上塗點潤滑油，轉動起來會更順暢。|lubricant=潤滑劑;lubricate=潤滑||greasy=adj. 油膩的|a grease stain=油漬|
+identically|All the bottles must be shaped identically to fit the machine.|所有瓶子的形狀都必須一模一樣，才能放進機器。||differently=不同地|identical=adj. 完全相同的|be identically dressed=穿著一模一樣|identically to=與…完全相同地
+in the event of|In the event of fire, leave the building by the nearest stairs.|如遇火災，請由最近的樓梯離開大樓。|in case of=萬一|||in the event of an emergency=發生緊急情況時|
+in the process of|We are in the process of moving our assembly line to Vietnam.|我們正在將裝配線遷往越南。|in the course of=在…過程中||||
+individually tailored|Each patient receives an individually tailored exercise plan.|每位患者都會得到一份個人專屬的運動計畫。|personalized=個人化的;customized=客製化的||||
+integration|The integration of the two computer systems took nearly a year.|兩套電腦系統的整合花了將近一年。|unification=統一|separation=分離;segregation=隔離|integrate=v. 整合;integrated=adj. 整合的|economic integration=經濟整合|integration of=…的整合;integration into=融入
+line worker|A line worker noticed that the caps were not sealing tightly.|一名生產線員工發現瓶蓋沒有密封。|assembly line worker=裝配線工人||||
+made to order|These leather boots are made to order and take six weeks.|這些皮靴是接單訂做的，需要六週時間。|custom-made=訂製的|ready-made=現成的|||
+make an arrangement|We made an arrangement with a local farm to collect our food waste.|我們和當地一座農場講好，由他們來收取我們的廚餘。||||make an arrangement for=為…做安排|make an arrangement with=與…達成協議
+make an exception|The museum made an exception and let the blind visitor touch the statue.|博物館破例讓那位視障訪客觸摸雕像。|bend the rules=通融|||make an exception for=為…破例|
+make public|The results of the safety inspection will be made public tomorrow.|安全檢查的結果將於明天公布。|disclose=公開;announce=宣布|keep secret=保密||make the report public=公開報告|
+market awareness|Free samples are an easy way to raise market awareness.|發送免費樣品是提升市場知名度的簡單方法。||||increase market awareness=提高市場認知度|market awareness of=市場對…的認知
+neatly|Tools hang neatly on the wall in order of size.|工具依大小順序整齊地掛在牆上。|tidily=整齊地|messily=凌亂地|neat=adj. 整齊的;neatness=n. 整齊|neatly folded=摺疊整齊的|
+on call|An electrician is on call at the plant twenty-four hours a day.|工廠有一名電工二十四小時待命。|||||
+on the edge of|The company was on the edge of bankruptcy before the new contract.|簽下新合約之前，這家公司已瀕臨破產。|on the verge of=瀕臨;on the brink of=瀕臨||||
+on the spot|The buyer liked the sample so much that she ordered on the spot.|那位採購非常喜歡樣品，當場就下了訂單。|immediately=立刻;then and there=當場|||put someone on the spot=使某人為難|
+outlast|These steel shelves will outlast any wooden ones you buy.|這些鋼架會比你買的任何木架都耐用。|outlive=比…活得久||||outlast by=比…多持續
+output|Daily output rose to nine thousand units after the upgrade.|設備升級後，日產量提升到九千件。|production=產量;yield=產出|input=輸入；投入||increase output=增加產量;industrial output=工業產量|output of=…的產量
+put in place|Strict rules were put in place after the chemical spill.|化學品外洩事件後，公司制定了嚴格的規定。|implement=實施;establish=建立|||put measures in place=落實措施|
+query|If you have a query about your order, contact our support team.|如對訂單有疑問，請聯絡我們的客服團隊。|question=問題;inquiry=詢問|answer=回答|||query about=關於…的疑問
+ready-made|Ready-made curtains cost far less than those sewn to measure.|現成的窗簾比量身縫製的便宜得多。|prefabricated=預製的;off-the-shelf=現成的|custom-made=訂製的||a ready-made meal=即食餐點|
+reassemble|He took the clock apart but could not reassemble it.|他把時鐘拆開，卻裝不回去了。|put back together=重新組裝|disassemble=拆解|reassembly=n. 重新組裝;assemble=v. 組裝||
+refine|We refined the recipe after listening to our taste testers.|聽取試吃員的意見後，我們改良了配方。|improve=改善;purify=精煉；淨化||refinement=n. 改良；精煉;refinery=n. 煉油廠;refined=adj. 精煉的；優雅的|refine oil=煉油;refine a design=改良設計|
+reproduction|The painting in the lobby is a reproduction, not the original.|大廳裡的那幅畫是複製品，不是真跡。|copy=複製品;replica=複製品|original=原作|reproduce=v. 複製；繁殖;reproductive=adj. 生殖的|sound reproduction=聲音重現|reproduction of=…的複製品
+sector|The service sector created most of the new jobs last year.|去年的新增職缺大多來自服務業。|field=領域;segment=部分||sectoral=adj. 部門的|the private sector=民營部門;the public sector=公共部門|
+settle on|After testing nine fabrics, they settled on a cotton blend.|測試過九種布料後，他們決定採用棉混紡。|decide on=決定;choose=選擇|||settle on a price=談定價格|
+sort out|The supervisor stayed late to sort out the scheduling problem.|主管留到很晚，處理排班上的問題。|resolve=解決;straighten out=理清|||sort out a problem=解決問題|
+synthetic|Synthetic rubber is used in most of today's car tires.|現今的汽車輪胎大多使用合成橡膠。|artificial=人造的;man-made=人造的|natural=天然的|synthesize=v. 合成;synthesis=n. 合成;synthetically=adv. 以合成方式|synthetic fibers=合成纖維|
+tailor-made|The course is tailor-made for supervisors in food factories.|這門課程是專為食品工廠主管設計的。|custom-made=訂製的;customized=客製化的|ready-made=現成的||a tailor-made solution=量身打造的解決方案|tailor-made for=專為…設計的
+upon|Upon arrival, all visitors must report to the security office.|訪客抵達後，一律須先到警衛室報到。|on=在…上；一…就||||upon request=一經要求;based upon=根據;depend upon=取決於；依靠
+wear and tear|The warranty does not cover normal wear and tear.|保固範圍不包括正常使用所造成的磨損。||||normal wear and tear=正常磨損|
+come apart|The cheap chair came apart after only a month.|那張廉價椅子才用一個月就散了。|fall apart=散開；解體|hold together=維持完整||come apart at the seams=從接縫處裂開；崩潰|
+flow chart|The flow chart on the wall shows each step of production.|牆上的流程圖說明了每個生產步驟。|flow diagram=流程圖|||draw a flow chart=畫流程圖|
+production quota|The night shift met its production quota two hours early.|夜班提早兩小時達成了生產配額。||||meet a production quota=達成生產配額|
+tie-up|An accident caused a traffic tie-up outside the factory gates.|一場事故造成工廠大門外交通堵塞。|standstill=停滯;holdup=延誤|||a traffic tie-up=交通堵塞|
+void|Opening the case yourself will void the warranty.|自行打開外殼將使保固失效。|invalid=無效的;invalidate=使無效|valid=有效的;validate=使生效|voidable=adj. 可撤銷的|null and void=（法律上）無效的|void of=缺乏；沒有
+discontinue|The manufacturer discontinued the red model because few people bought it.|由於買的人很少，製造商停產了紅色款。|stop=停止;cease=停止|continue=繼續|discontinuation=n. 停止;discontinued=adj. 停產的|discontinue a product=停產某產品|
+halt|Production came to a halt when the main motor burned out.|主馬達燒壞後，生產就停擺了。|stop=停止;cease=停止|resume=恢復;start=開始|halting=adj. 斷斷續續的|bring something to a halt=使某事停止;come to a halt=停下來|
+occurrence|Power failures are a common occurrence during the rainy season.|雨季期間停電是常有的事。|incident=事件;event=事件||occur=v. 發生;recurrence=n. 再次發生|a rare occurrence=罕見的事;a daily occurrence=每天都發生的事|occurrence of=…的發生
+operating|Our operating costs fell when we switched to LED lighting.|改用LED照明後，我們的營運成本下降了。|running=運轉的;working=運作中的||operate=v. 操作；經營;operation=n. 營運;operator=n. 操作員|operating costs=營運成本;an operating system=作業系統|
+predicted|The predicted delay never happened, and the parts came on time.|預期中的延誤並未發生，零件準時送達。|forecast=預測的;expected=預期的|unforeseen=未預見的|predict=v. 預測;prediction=n. 預測;predictable=adj. 可預測的|the predicted outcome=預期結果|
+welding|Sparks from the welding burned a small hole in his sleeve.|焊接噴出的火花在他的袖子上燒了一個小洞。|||weld=v. 焊接;welder=n. 焊工|a welding torch=焊槍;welding equipment=焊接設備|
+arable|Only a tenth of the country's land is arable.|該國只有十分之一的土地可供耕種。|cultivable=可耕種的|barren=貧瘠的||arable land=可耕地;arable farming=農作物種植業|
+broadly|The two proposals are broadly similar, although their costs differ.|這兩份提案大致相似，不過費用有所差異。|generally=大體上;widely=廣泛地|narrowly=狹隘地|broad=adj. 寬廣的；廣泛的;broaden=v. 拓寬;breadth=n. 寬度|broadly speaking=大體而言|
+continuity|Keeping the same supervisor ensures continuity between the two projects.|由同一位主管負責，可確保兩個專案之間的連貫性。|consistency=一貫性|discontinuity=不連續;disruption=中斷|continue=v. 繼續;continuous=adj. 連續的;continual=adj. 不斷的|business continuity=業務持續運作|continuity between=…之間的連貫性;continuity of=…的連續性
+disassemble|The crane was disassembled and shipped to the site in eight trucks.|起重機拆解後，由八輛卡車運往工地。|take apart=拆開;dismantle=拆除|assemble=組裝|disassembly=n. 拆卸|disassemble a machine=拆解機器|
+excavation|The excavation for the new subway station uncovered ancient coins.|新捷運站的開挖工程挖出了古代錢幣。|digging=挖掘||excavate=v. 挖掘;excavator=n. 挖土機|an excavation site=挖掘現場|excavation of=…的挖掘
+fabricate|He was fired for fabricating the results of quality tests.|他因捏造品質檢測結果而遭到開除。|make up=捏造;manufacture=製造||fabrication=n. 捏造；製造;fabricator=n. 製造者|fabricate evidence=捏造證據|fabricate from=用…製造
+involuntarily|She involuntarily stepped back when the machine roared to life.|機器轟隆一聲啟動時，她不由自主地往後退。|unintentionally=無意地;instinctively=本能地|voluntarily=自願地;deliberately=故意地|involuntary=adj. 不由自主的|shiver involuntarily=不由自主地發抖|
+liquidity|The firm sold two buildings to improve its liquidity.|該公司賣掉兩棟大樓，以改善資金流動性。|||liquid=n./adj. 液體；流動的;liquidate=v. 清算；變現;liquidation=n. 清算|a liquidity crisis=流動性危機|
+nimble|The watchmaker's nimble fingers replaced the tiny spring in seconds.|鐘錶師傅靈巧的手指幾秒內就換好了那根小彈簧。|agile=敏捷的;quick=敏捷的|clumsy=笨拙的|nimbly=adv. 敏捷地;nimbleness=n. 敏捷|nimble fingers=靈巧的手指|
+obfuscate|The report uses technical terms to obfuscate the real cause of the accident.|這份報告用專業術語來模糊事故的真正原因。|obscure=使模糊;cloud=使模糊|clarify=澄清|obfuscation=n. 混淆|obfuscate the truth=混淆真相|
+pertinent|Please bring all pertinent documents to the factory inspection.|請攜帶所有相關文件參加工廠檢查。|relevant=相關的;applicable=適用的|irrelevant=不相關的|pertinence=n. 相關性;pertinently=adv. 切題地|pertinent information=相關資訊|pertinent to=與…相關
+perturbed|The foreman was perturbed by the strange smell near the boiler.|鍋爐附近的怪味讓領班感到不安。|disturbed=不安的;worried=擔心的|unperturbed=鎮定自若的;calm=平靜的|perturb=v. 使不安;perturbation=n. 不安||perturbed by=因…而感到不安
+pragmatic|Taking a pragmatic approach, we repaired the old machine instead of replacing it.|我們採取務實的做法，修理舊機器而不換新。|practical=務實的;realistic=實際的|idealistic=理想主義的;impractical=不切實際的|pragmatism=n. 務實主義;pragmatist=n. 務實的人;pragmatically=adv. 務實地|a pragmatic approach=務實的做法|pragmatic about=對…抱持務實態度
+precede|A short safety briefing precedes every tour of the plant.|每次工廠參觀前，都會先進行簡短的安全說明。|come before=在…之前|follow=在…之後;succeed=接在…之後|precedence=n. 優先;precedent=n. 先例;preceding=adj. 前面的||be preceded by=之前有
+prevail|Common sense prevailed, and both sides signed the agreement.|理智終究占了上風，雙方簽署了協議。|triumph=獲勝;win=獲勝|lose=落敗|prevailing=adj. 盛行的；普遍的;prevalent=adj. 普遍的;prevalence=n. 普遍|prevailing winds=盛行風|prevail over=勝過;prevail upon=說服
+procurement|The procurement of spare parts is handled by our Berlin office.|備用零件的採購由我們的柏林辦事處負責。|acquisition=取得;purchasing=採購||procure=v. 取得；採購|the procurement department=採購部;government procurement=政府採購|procurement of=…的採購
+provoke|The plan to cut overtime pay provoked anger among the workers.|刪減加班費的計畫引發了工人的怒火。|trigger=引發;irritate=激怒|soothe=安撫|provocation=n. 挑釁;provocative=adj. 挑釁的；引發爭論的;provocatively=adv. 挑釁地|provoke a reaction=引起反應|provoke into=激怒…使其做
+recede|Once the flood waters receded, cleaning crews entered the factory.|洪水退去後，清潔人員便進入工廠。|retreat=後退;subside=消退|advance=前進||a receding hairline=後退的髮際線|recede from=從…退去
+tolerance|This species of rice has a high tolerance for salty soil.|這個稻米品種對鹽分高的土壤耐受性很強。|endurance=忍耐力;forbearance=寬容|intolerance=不容忍|tolerate=v. 容忍;tolerant=adj. 寬容的;tolerable=adj. 可容忍的|zero tolerance=零容忍|tolerance for=對…的容忍度;tolerance of=對…的寬容
+unfailingly|The receptionist is unfailingly polite, even to angry callers.|這位接待人員總是彬彬有禮，即使面對生氣的來電者也一樣。|invariably=總是;always=總是||unfailing=adj. 始終不變的|unfailingly polite=始終有禮|
+unmet|The survey revealed several unmet needs among elderly drivers.|這項調查揭露了年長駕駛人幾項未獲滿足的需求。|unfulfilled=未實現的;unsatisfied=未滿足的|fulfilled=已實現的||unmet demand=未滿足的需求;unmet expectations=落空的期望|

@@ -1,0 +1,164 @@
+delinquent|The bank sends a reminder letter to customers whose accounts are delinquent.|銀行會寄催繳信給帳款拖欠的客戶。|overdue=逾期的||delinquency=n. 拖欠；違法行為|delinquent account=拖欠帳戶;juvenile delinquent=少年犯|delinquent in=拖欠；怠忽
+overdue|Your library books are two weeks overdue, so a small fine applies.|您借的書已逾期兩週，因此要繳一小筆罰款。|late=遲的;past due=逾期未付的|||overdue payment=逾期款項;overdue bill=逾期帳單;long overdue=早該進行的|
+regrettably|Regrettably, we cannot accept returns on items bought during the clearance sale.|很遺憾，清倉特賣期間購買的商品恕不接受退貨。|unfortunately=遺憾地；不幸地|fortunately=幸運地|regret=v./n. 遺憾；後悔;regrettable=adj. 令人遺憾的;regretful=adj. 感到遺憾的||
+balance|You can check the balance of your savings account on our mobile app.|您可以用我們的手機應用程式查詢儲蓄帳戶的餘額。|equilibrium=平衡|imbalance=不平衡|balanced=adj. 均衡的|account balance=帳戶餘額;outstanding balance=未付餘額;work-life balance=工作與生活的平衡|balance between=…之間的平衡
+deposit|The landlord will return your deposit once the apartment has been inspected.|公寓檢查完畢後，房東就會退還您的押金。|put in=存入|withdraw=提領|depositor=n. 存款人|security deposit=押金;deposit a check=存入支票;make a deposit=存款|deposit into=存入
+investigation|An investigation into the warehouse fire found that old wiring was to blame.|倉庫火災的調查發現，禍首是老舊的電線。|inquiry=調查;probe=調查||investigate=v. 調查;investigator=n. 調查員;investigative=adj. 調查的|under investigation=調查中;conduct an investigation=進行調查|investigation into=對…的調查
+account|To open an account, please bring two forms of identification.|開立帳戶時，請攜帶兩種身分證明文件。|explanation=說明||accountant=n. 會計師;accounting=n. 會計;accountable=adj. 應負責的|open an account=開戶;take into account=將…納入考量|account for=說明；占（比例）
+statement|According to this month's statement, you were charged twice for the same purchase.|根據這個月的對帳單，同一筆消費向您收了兩次錢。|declaration=聲明||state=v. 陳述;understatement=n. 輕描淡寫|bank statement=銀行對帳單;issue a statement=發表聲明;financial statement=財務報表|
+amount|Enter the amount you wish to transfer and press the green button.|請輸入您要轉帳的金額，然後按下綠色按鈕。|quantity=數量;sum=金額|||total amount=總金額;a large amount of=大量的|amount to=總計達；等於
+withdrawal|Customers may make a cash withdrawal at any of our machines without a fee.|客戶可在我們任何一台提款機免費提領現金。||deposit=存款|withdraw=v. 提領；撤回|cash withdrawal=提領現金;withdrawal limit=提款限額|withdrawal from=從…撤出
+previously|Ms. Tanaka previously worked as an auditor for a large insurance company.|田中女士之前在一家大型保險公司擔任稽核人員。|formerly=以前;before=以前|subsequently=隨後|previous=adj. 先前的|previously owned=二手的;previously announced=先前公布的|
+due|The first payment on the new copier is due on the tenth of March.|新影印機的第一期款項在三月十日到期。|payable=應付的|||due date=到期日;membership dues=會費|due to=由於;due on=在…到期
+expect|We expect the new branch to become profitable within two years.|我們預期新分行在兩年內就會開始獲利。|anticipate=預期||expectation=n. 期望；預期;expected=adj. 預期的;expectancy=n. 預期|as expected=如預期;than expected=比預期|expect A of B=對B抱有A的期望
+certificate|Participants who finish all six sessions will receive a certificate of completion.|上完全部六堂課的學員將獲頒結業證書。|||certify=v. 證明；認證;certification=n. 認證;certified=adj. 經認證的|birth certificate=出生證明;gift certificate=禮券;certificate of deposit=定期存單|
+document|Please sign the last page of the document and return it by fax.|請在文件最後一頁簽名，並以傳真回傳。|paper=文件;record=記錄||documentation=n. 證明文件；文件紀錄;documentary=n. 紀錄片|legal document=法律文件;sign a document=簽署文件|
+bill|The electricity bill was higher than usual because of the heat wave.|因為熱浪來襲，電費帳單比平常高。|invoice=發票；帳單;charge=收費||billing=n. 開立帳單|pay a bill=付帳單;utility bill=水電費帳單;pass a bill=通過法案|bill A for B=就B向A收費
+study|A recent study shows that short breaks improve workers' concentration.|最近一項研究顯示，短暫休息有助於提升員工的專注力。|research=研究||student=n. 學生;studious=adj. 好學的|case study=個案研究;conduct a study=進行研究|study for=為（考試）讀書
+summary|The first page gives a summary of the main findings for busy readers.|第一頁為忙碌的讀者提供主要發現的摘要。|outline=概要;synopsis=概要||summarize=v. 總結|executive summary=執行摘要;in summary=總之|summary of=…的摘要
+lower|The central bank decided to lower interest rates to encourage borrowing.|中央銀行決定調降利率，以鼓勵民眾借貸。|reduce=降低;cut=削減|raise=提高;increase=增加;upper=上部的|low=adj./adv. 低的；低|lower the price=降價;lower costs=降低成本|
+transaction|Each transaction is recorded automatically, so you can review your spending anytime.|每筆交易都會自動記錄，您可以隨時檢視自己的消費。|deal=交易||transact=v. 交易；處理（業務）|business transaction=商業交易;complete a transaction=完成交易|
+identification|You must show photo identification when you pick up the tickets.|取票時必須出示附照片的身分證明文件。|||identify=v. 辨識;identity=n. 身分;identifiable=adj. 可辨識的|photo identification=附照片的證件;identification card=身分證；識別證;proof of identification=身分證明|
+dissatisfaction|Long waiting times are the main cause of customer dissatisfaction.|等候時間過長是顧客不滿的主因。|discontent=不滿;displeasure=不悅|satisfaction=滿意|dissatisfied=adj. 不滿的;dissatisfy=v. 使不滿|express dissatisfaction=表達不滿;customer dissatisfaction=顧客不滿|dissatisfaction with=對…的不滿
+in common|The two founders have a lot in common, including a love of sailing.|兩位創辦人有許多共同點，其中之一就是熱愛帆船。||||have in common=有共同點|in common with=與…一樣
+interest|This account pays two percent interest on balances over ten thousand dollars.|這個帳戶餘額超過一萬元的部分可享百分之二的利息。|attract=吸引|bore=使厭煩|interested=adj. 感興趣的;interesting=adj. 有趣的|interest rate=利率;conflict of interest=利益衝突;pay interest=支付利息|interest in=對…的興趣
+reject|The loan officer may reject an application if any information is missing.|如果資料有缺漏，貸款專員可能會駁回申請。|turn down=拒絕;decline=婉拒|accept=接受;approve=核准|rejection=n. 拒絕|reject an offer=拒絕提議;reject a proposal=否決提案|
+relation|The study found a close relation between employee training and lower turnover.|研究發現，員工訓練與較低的離職率之間有密切關係。|connection=關聯;relationship=關係||relate=v. 使有關聯;related=adj. 相關的;relative=n./adj. 親戚；相對的|public relations=公共關係;customer relations=顧客關係;diplomatic relations=外交關係|relation between=…之間的關係;in relation to=關於
+tentatively|The awards banquet is tentatively scheduled for the last Friday in June.|頒獎晚宴暫定於六月最後一個星期五舉行。|provisionally=暫時地|definitely=確定地|tentative=adj. 暫定的；猶豫的|tentatively scheduled=暫定時間的;tentatively agree=初步同意|
+alternatively|You can mail the form to us; alternatively, drop it off at any branch.|您可以把表格寄給我們，或者直接交到任何一家分行。|||alternative=adj./n. 替代的；替代方案;alternate=v./adj. 輪流；交替的||
+attentive|The hotel staff were so attentive that we never had to ask for anything.|飯店員工十分周到，我們從來不需要開口要求什麼。|considerate=體貼的;observant=留心的|inattentive=不專心的|attention=n. 注意;attentively=adv. 專心地;attend=v. 出席；照料|attentive service=周到的服務;attentive audience=專注的聽眾|attentive to=對…留心
+convert|Travelers can convert dollars into euros at the counter near Gate 12.|旅客可在十二號登機門附近的櫃檯將美元兌換成歐元。|exchange=兌換;transform=轉變||conversion=n. 轉換；兌換;converter=n. 轉換器;convertible=adj./n. 可轉換的；敞篷車||convert A into B=把A轉換成B
+heavily|The airline invested heavily in new aircraft last year.|那家航空公司去年斥巨資購置新飛機。|greatly=大大地|lightly=輕微地|heavy=adj. 重的;heaviness=n. 沉重|rain heavily=下大雨;heavily discounted=大幅折扣的|rely heavily on=極度依賴
+loan|The couple applied for a small business loan to open a bakery.|這對夫妻申請了小型企業貸款，準備開一家麵包店。|lend=借出|borrow=借入||student loan=學生貸款;approve a loan=核准貸款;loan application=貸款申請|loan A to B=把A借給B
+unexpected|An unexpected repair used up most of our maintenance budget.|一筆意料之外的維修費幾乎用光了我們的維護預算。|unforeseen=未預見到的;surprising=令人驚訝的|expected=預期的|unexpectedly=adv. 出乎意料地;expect=v. 預期|unexpected delay=意外的延誤;unexpected result=意外的結果|
+cash|This food stall accepts only cash, so stop at an ATM first.|這個小吃攤只收現金，你先去提款機領錢吧。|||cashier=n. 收銀員|pay in cash=付現;cash a check=兌現支票;cash register=收銀機|
+mortgage|They took twenty years to pay back the mortgage on their house.|他們花了二十年才還清房貸。|home loan=房屋貸款|||mortgage payment=房貸繳款;mortgage rate=房貸利率;pay off a mortgage=還清房貸|mortgage on=以…作抵押的貸款
+payable|Please make your check payable to Greenfield Dental Clinic.|支票抬頭請寫「格林菲爾德牙醫診所」。|due=到期應付的|receivable=應收的|pay=v./n. 支付；薪資;payment=n. 付款;payee=n. 收款人||payable to=應付給…;payable in=以…支付
+personal|Do not use the company credit card for personal purchases.|請勿使用公司信用卡購買私人物品。|private=私人的;individual=個人的|public=公眾的|personally=adv. 親自；就個人而言;person=n. 人;personality=n. 個性|personal information=個人資料;personal belongings=個人物品;personal check=個人支票|
+at the earliest|The replacement parts will arrive on Thursday at the earliest.|替換零件最快要到週四才會送達。||at the latest=最遲||at the earliest opportunity=儘早|
+at the same time|Two customers called at the same time, so I put one on hold.|有兩位客戶同時來電，我只好請其中一位稍候。|simultaneously=同時地||||
+at this point|At this point, we do not know which candidate will be selected.|目前我們還不知道哪位應徵者會獲選。|currently=目前|||at this point in time=在此時此刻|
+automatic payment|Setting up an automatic payment helps you avoid late fees.|設定自動扣款可以幫您避免滯納金。|||||
+banker|A retired banker volunteers to teach teenagers how to manage money.|一位退休銀行家志願教青少年如何理財。|||bank=n./v. 銀行；把（錢）存入銀行;banking=n. 銀行業|investment banker=投資銀行家|
+banking|Online banking allows customers to pay bills without leaving home.|網路銀行讓客戶不必出門就能繳帳單。|||bank=n./v. 銀行；把（錢）存入銀行;banker=n. 銀行家|online banking=網路銀行;mobile banking=行動銀行|
+be used to|After five years in Norway, Carla is used to long, dark winters.|在挪威住了五年，卡拉已經習慣漫長而陰暗的冬天。|be accustomed to=習慣於||||
+by the end of the year|We hope to open three more stores by the end of the year.|我們希望在年底前再開三家分店。|||||
+by this time|By this time tomorrow, our guests from Brazil will have landed.|明天這個時候，我們的巴西客人應該已經抵達了。||||by this time next year=明年此時|
+clerk|A clerk at the information desk gave us a floor plan.|服務台的一名職員給了我們一張樓層平面圖。|||clerical=adj. 文書的|sales clerk=店員;bank clerk=銀行行員;file clerk=檔案管理員|
+cozy|The inn has a cozy lounge with a fireplace and soft armchairs.|這家旅店有間溫馨的休息室，裡面有壁爐和柔軟的扶手椅。|snug=溫暖舒適的;comfortable=舒適的|uncomfortable=不舒適的|cozily=adv. 舒適地;coziness=n. 舒適|cozy atmosphere=溫馨的氣氛|
+credit card number|Never give your credit card number to someone who calls you unexpectedly.|切勿把信用卡號告訴突然來電的陌生人。|||||
+float|Small boats float beside the wooden pier, waiting for passengers.|小船漂浮在木造碼頭旁，等候乘客上船。|drift=漂流|sink=下沉|floating=adj. 漂浮的；浮動的||float on=漂浮在…上
+for a short time|The website will be unavailable for a short time while we upgrade the server.|我們升級伺服器時，網站會暫停服務一小段時間。|briefly=短暫地|for a long time=長時間|||
+gesture|Sending flowers to the retiring manager was a thoughtful gesture.|送花給即將退休的經理，是一番貼心的心意。|signal=示意；手勢||gesticulate=v. 做手勢|hand gesture=手勢;gesture of goodwill=善意的表示|gesture to=向…示意
+hand|Could you hand me the stapler on the top shelf, please?|可以請你把架子最上層的釘書機遞給我嗎？|pass=遞給||handful=n. 一把；少數;handy=adj. 方便的|give someone a hand=幫某人的忙;on the other hand=另一方面;shake hands=握手|hand in=繳交;hand out=分發
+next to|The printer next to the copy room is out of paper.|影印室旁邊的那台印表機沒紙了。|beside=在…旁邊;adjacent to=緊鄰…|far from=離…很遠||next to nothing=幾乎沒有|
+password|Employees must change their password every ninety days for security reasons.|基於安全考量，員工每九十天必須更換一次密碼。|passcode=密碼|||reset a password=重設密碼;enter a password=輸入密碼|
+coin|The vending machine rejected my coin because it was badly bent.|那枚硬幣彎得太厲害，自動販賣機不收。|invent=創造（新詞）||coinage=n. 硬幣；新創詞|coin a phrase=創造新詞語;commemorative coin=紀念幣|
+evening news|Our CEO was interviewed on the evening news about the factory expansion.|我們的執行長就擴廠一事接受了晚間新聞的訪問。|||||
+generously|Local businesses donated generously to the hospital's new children's wing.|當地企業慷慨捐款，支持醫院新建兒童大樓。|liberally=大方地|stingily=吝嗇地|generous=adj. 慷慨的;generosity=n. 慷慨|donate generously=慷慨捐贈|
+in addition|The room rate is reasonable; in addition, breakfast is included.|房價合理，此外還附早餐。|additionally=此外;moreover=此外;besides=此外||||
+in addition to|In addition to a salary, sales representatives earn a monthly commission.|除了底薪之外，業務代表每個月還能領佣金。|besides=除…之外還;as well as=以及||||
+in short|In short, the campaign cost too much and brought in too few customers.|簡而言之，這次宣傳活動花費太高，帶來的顧客卻太少。|in brief=簡而言之;to sum up=總而言之||||
+thankful|We are thankful for the support our neighbors gave us after the flood.|我們很感謝鄰居在水災後給予的幫助。|grateful=感激的;appreciative=感謝的|ungrateful=不知感恩的|thank=v. 感謝;thankfully=adv. 幸好；感激地;thanks=n. 感謝||thankful for=對…心存感激;thankful to=感謝（某人）
+unnecessary|Turning off unused lights is an easy way to cut unnecessary costs.|隨手關掉不用的燈，是減少不必要開支的簡單方法。|needless=不必要的|necessary=必要的;essential=必要的|unnecessarily=adv. 不必要地;necessity=n. 必要性|unnecessary expense=不必要的開支;unnecessary delay=不必要的延誤|
+useful|The appendix contains useful phrases for writing business letters.|附錄收錄了撰寫商業書信的實用語句。|helpful=有幫助的;handy=便利的|useless=沒有用的|use=v./n. 使用；用途;usefulness=n. 有用；實用性;usefully=adv. 有用地|useful information=有用的資訊;prove useful=證明有用|useful for=對…有用
+alternate|The two receptionists alternate between the morning and evening shifts.|兩位接待人員輪流上早班和晚班。|take turns=輪流;substitute=替補的；替補者||alternately=adv. 輪流地;alternative=n./adj. 替代方案；替代的;alternation=n. 交替|alternate route=替代路線|alternate between=在…之間交替;alternate with=與…輪流
+awfully|It was awfully kind of you to stay late and help us pack.|你留到這麼晚幫我們打包，人真是太好了。|extremely=極其;terribly=非常；很糟地||awful=adj. 糟糕的|awfully good=非常好|
+bank loan|The company financed its new warehouse with a bank loan.|這家公司以銀行貸款籌措了新倉庫的資金。||||apply for a bank loan=申請銀行貸款;repay a bank loan=償還銀行貸款|
+bank teller|The bank teller counted the bills twice before handing them to me.|銀行櫃員把鈔票數了兩遍才交給我。|||||
+be amazed at|Visitors are amazed at how quickly the robots sort the parcels.|訪客對機器人分揀包裹的速度驚嘆不已。|be astonished at=對…感到驚訝||||
+be caught in|We were caught in a sudden shower on our way back from lunch.|我們吃完午餐回來的路上遇上一場突如其來的陣雨。||||be caught in the rain=淋到雨;be caught in traffic=遇上塞車|
+be spread out|Maps and brochures were spread out on the table for the tour group.|桌上攤開了地圖和小冊子，供旅行團取閱。|be scattered=散布||||
+every other day|The office plants need to be watered every other day in summer.|夏天時，辦公室的植物每隔一天就要澆一次水。|||||
+flawed|The survey was flawed because only ten customers were questioned.|這份調查有缺陷，因為只訪問了十位顧客。|defective=有缺陷的;imperfect=不完美的|flawless=完美無瑕的;perfect=完美的|flaw=n. 缺陷|flawed argument=有漏洞的論點;deeply flawed=有嚴重缺陷的|
+foreign currency|Travelers carrying large amounts of foreign currency must declare it at customs.|攜帶大量外幣的旅客必須向海關申報。||local currency=當地貨幣||exchange foreign currency=兌換外幣|
+gaze into|A little boy gazed into the aquarium, fascinated by the colorful fish.|小男孩凝視著水族箱，被色彩繽紛的魚深深吸引。|stare into=凝視|||gaze into the distance=凝望遠方|
+get a loan|It is difficult to get a loan without a steady income.|沒有穩定的收入就很難申請到貸款。|take out a loan=辦理貸款|||get a loan from the bank=向銀行貸款|
+give out|Volunteers will give out free samples at the entrance of the supermarket.|志工將在超市入口處發送免費試用品。|distribute=分發;hand out=分發|collect=收集||give out flyers=發傳單|
+glance at|The presenter kept glancing at the clock during her talk.|講者在演說過程中頻頻瞄向時鐘。|look briefly at=瞥一眼|stare at=盯著看|||
+go wrong with|If something goes wrong with the projector, call the technical team.|如果投影機出了什麼問題，請打電話給技術團隊。|||||
+hang out|On weekends, many students hang out at the riverside cafés.|週末時，許多學生會到河畔的咖啡館消磨時間。|||||hang out with=和…一起玩
+have someone around|We're having some colleagues around for dinner this Saturday.|這個星期六我們要請幾位同事來家裡吃晚餐。|||||
+if possible|If possible, I would like a seat near the window.|可以的話，我想要靠窗的座位。|||||
+if you insist|"Let me pay for lunch." "Well, if you insist, but next time is on me."|「午餐讓我請吧。」「好吧，既然你堅持，但下次換我請。」|||||
+I'll bet|I'll bet the hotel is fully booked during the film festival.|我敢說影展期間那家飯店一定客滿。|I'm sure=我肯定||||
+locally|The restaurant buys most of its vegetables locally to keep them fresh.|這家餐廳的蔬菜大多在當地採購，以確保新鮮。||globally=全球地|local=adj. 當地的;locality=n. 地區|locally grown=當地種植的;locally produced=當地生產的|
+pay off|All those late nights paid off when we won the contract.|我們拿下合約時，那些熬夜加班的日子都值得了。|succeed=成功|||pay off a debt=還清債務|
+perhaps|Perhaps we should postpone the picnic until the weather improves.|也許我們該把野餐延到天氣好轉再辦。|maybe=也許;possibly=可能||||
+put in|The landlord agreed to put in a new air conditioner before we move in.|房東答應在我們搬進去之前裝一台新冷氣。|install=安裝;insert=放入|take out=取出||put in overtime=加班;put in a request=提出請求|
+savings|He used his savings to start an online bookstore.|他用自己的積蓄開了一家網路書店。|||save=v. 儲蓄；節省;saver=n. 儲蓄者|savings account=儲蓄帳戶;life savings=畢生積蓄;cost savings=成本節省|
+short-term deposit|A short-term deposit suits clients who will need their money within six months.|短期存款適合六個月內需要用錢的客戶。||long-term deposit=長期存款|||
+the following day|Orders placed after 5 p.m. are shipped the following day.|下午五點後的訂單將於隔天出貨。|the next day=隔天|the previous day=前一天|||
+until the first of the next month|The discount is valid until the first of the next month.|這項折扣的有效期限到下個月一號為止。|||||
+across from|The post office is across from the city library.|郵局就在市立圖書館對面。|opposite=在…對面||||
+alarming|Housing prices in the capital are rising at an alarming rate.|首都的房價正以令人憂心的速度上漲。|worrying=令人擔憂的;disturbing=令人不安的|reassuring=令人安心的|alarm=n./v. 警報；使驚慌;alarmed=adj. 感到驚慌的;alarmingly=adv. 令人擔憂地|alarming rate=驚人的速度|
+anymore|The store does not sell printed maps anymore.|這家店已經不賣紙本地圖了。||||not anymore=不再|
+at a time|Only two people at a time may use this elevator.|這部電梯一次只能容納兩個人搭乘。||||one at a time=一次一個;for hours at a time=一次連續好幾個小時|
+courteously|The flight attendant answered every question courteously, even after a long night.|即使熬了一整夜，那位空服員仍客氣地回答每個問題。|politely=禮貌地;respectfully=恭敬地|rudely=無禮地|courteous=adj. 有禮貌的;courtesy=n. 禮貌|treat someone courteously=以禮待人|
+indeed|The reviews were right; the seafood here is indeed excellent.|評論說得沒錯，這裡的海鮮確實很棒。|really=真正地;truly=的確||||
+otherwise|Book your seats early; otherwise, you may have to stand.|請及早訂位，否則你可能得用站的。|or else=否則|||unless otherwise noted=除非另有註明;otherwise known as=又稱為|
+owing to|The outdoor concert was canceled owing to strong winds.|由於風勢強勁，戶外音樂會取消了。|because of=因為;due to=由於||||
+partial|We can offer only a partial refund because the box has been opened.|由於包裝盒已經拆開，我們只能退還部分款項。|incomplete=不完全的;biased=偏袒的|complete=完全的;impartial=公正的|partially=adv. 部分地;part=n. 部分;partiality=n. 偏袒；偏愛|partial payment=部分付款;partial refund=部分退款|partial to=偏愛…
+pay out|The insurance company paid out over two million dollars after the earthquake.|地震過後，保險公司理賠了超過兩百萬美元。|disburse=支付||||pay out to=付給…
+receptive|Management was receptive to our suggestion about flexible hours.|管理階層樂於接受我們對彈性工時的建議。|open-minded=心胸開放的|unreceptive=不願接受的|receive=v. 收到；接受;receptiveness=n. 接受度|receptive audience=反應熱烈的聽眾|receptive to=樂於接受…
+simplify|The new software will simplify the process of approving expense reports.|新軟體將簡化費用報告的核准流程。|streamline=使簡化|complicate=使複雜|simple=adj. 簡單的;simplification=n. 簡化;simplicity=n. 簡單|simplify a process=簡化流程|
+someday|Olivia hopes to run her own design studio someday.|奧莉薇亞希望有一天能經營自己的設計工作室。|one day=有一天||||
+turn down|He turned down the job offer because it required too much travel.|他婉拒了那份工作，因為需要太常出差。|reject=拒絕;decline=婉拒|accept=接受;turn up=調大||turn down an offer=拒絕提議;turn down the volume=調低音量|
+twofold|The purpose of this visit is twofold: to inspect the plant and to meet the staff.|此行有兩個目的：視察工廠，以及會見員工。|double=兩倍的|||twofold increase=增加為兩倍|
+accounts payable|Send the supplier's invoice to accounts payable for processing.|請把供應商的發票送交應付帳款部門處理。||accounts receivable=應收帳款||accounts payable department=應付帳款部門|
+bank account|Your salary will be paid into your bank account on the fifth of each month.|薪資會在每個月五號匯入您的銀行帳戶。||||open a bank account=開立銀行帳戶|
+be highly regarded|Professor Weber is highly regarded in the field of urban planning.|韋伯教授在都市規劃領域備受推崇。|be well respected=備受敬重||||be highly regarded for=因…而備受推崇
+be of particular interest to|The afternoon workshop will be of particular interest to first-time exporters.|下午的研習會應該會讓初次從事出口的業者特別感興趣。|||||
+billing information|Please update your billing information before the subscription renews.|請在訂閱續約前更新您的帳單資訊。|||||
+credit|The refund will be credited to your card within five business days.|退款會在五個工作天內退回您的信用卡。|||creditor=n. 債權人;creditworthy=adj. 信用良好的|credit card=信用卡;credit rating=信用評等;on credit=賒帳|credit A with B=把B歸功於A
+creditor|The company reached an agreement with its creditors to delay repayment.|這家公司與債權人達成協議，延後還款。|lender=貸方|debtor=債務人|credit=n./v. 信用；記入貸方||
+currency|The airport exchange counter handles more than thirty currencies.|機場的外幣兌換櫃檯經手三十多種貨幣。|money=金錢|||local currency=當地貨幣;currency exchange=外幣兌換;gain currency=逐漸流行|
+debit card|When you pay by debit card, the money leaves your account immediately.|用金融卡付款時，款項會立刻從你的帳戶扣除。|||||
+debt|The airline sold several planes to reduce its debt.|那家航空公司賣掉數架飛機以減少負債。|liability=負債||debtor=n. 債務人;indebted=adj. 負債的；感激的|in debt=負債;pay off a debt=還清債務;bad debt=呆帳|
+expiration date|Check the expiration date on your passport before you book a flight.|訂機票之前，先查看護照的有效期限。|expiry date=到期日（英式）||||
+financial history|The lender will review your financial history before approving the loan.|貸款機構在核准貸款前會審查您過往的財務紀錄。|||||
+for the sake of|For the sake of safety, visitors must wear helmets inside the plant.|為了安全起見，訪客在廠區內必須戴安全帽。||||for the sake of convenience=為求方便|
+forge|Someone tried to forge the manager's signature on a purchase order.|有人企圖在採購單上偽造經理的簽名。|counterfeit=偽造;falsify=偽造；竄改||forgery=n. 偽造；贗品;forger=n. 偽造者|forge a signature=偽造簽名;forge a partnership=建立夥伴關係|
+forgery|Experts proved that the painting sold at auction was a forgery.|專家證實拍賣會上售出的那幅畫是贗品。|fake=假貨;counterfeit=仿冒品|original=真跡；原作|forge=v. 偽造;forger=n. 偽造者||
+forthcoming|Details of the forthcoming merger will be shared with staff next week.|即將進行的合併案細節，將於下週向員工說明。|upcoming=即將到來的|past=過去的||forthcoming event=即將舉行的活動;forthcoming book=即將出版的書|forthcoming about=對…坦誠
+midtown|Our midtown office is a five-minute walk from the theater district.|我們位於中城的辦公室，步行五分鐘就能到劇院區。|||||
+owe|We still owe the printing company six hundred dollars for the brochures.|我們還欠印刷公司六百美元的小冊子費用。|||owing=adj. 欠著的；未付的|owe an apology=該道歉|owe A to B=把A歸功於B
+pin|Please pin your name badge to your jacket before entering the hall.|進入會場前，請將名牌別在外套上。|fasten=固定|unpin=拆下別針||safety pin=安全別針|pin A to B=把A別在B上
+pop up|A warning message popped up when I tried to open the attachment.|我想打開附件時，跳出了一則警告訊息。|appear suddenly=突然出現||||
+public holiday|Banks and government offices are closed because today is a public holiday.|今天是國定假日，銀行和政府機關都不營業。|national holiday=國定假日||||
+reluctant|Some investors are reluctant to put money into such a young company.|有些投資人不太願意把錢投入這麼年輕的公司。|unwilling=不願意的;hesitant=猶豫的|willing=願意的;eager=渴望的|reluctance=n. 不情願;reluctantly=adv. 不情願地|be reluctant to do=不願意做…|
+requisition|Submit a requisition to the purchasing office if you need new equipment.|如果需要新設備，請向採購室提出請購單。|request=請求；申請|||purchase requisition=請購單;requisition form=申請單|requisition for=…的申請
+scrutinize|Auditors will scrutinize every payment made during the last quarter.|稽核人員將仔細審查上一季的每一筆付款。|examine=仔細檢查;inspect=檢查|overlook=忽略|scrutiny=n. 仔細審查|scrutinize a contract=仔細審閱合約|
+sustain|It will be hard to sustain such rapid growth in a weak economy.|在疲弱的經濟環境中，很難維持這麼快速的成長。|maintain=維持;support=支撐|discontinue=中止|sustainable=adj. 永續的；可持續的;sustainability=n. 永續性;sustained=adj. 持續的|sustain growth=維持成長;sustain damage=遭受損害|
+be held up|The shipment was held up at customs because a form was missing.|因為缺了一份表格，那批貨在海關被耽擱了。|be delayed=被延誤|||be held up at customs=卡在海關|
+crash|Save your work often in case the computer crashes.|請經常存檔，以防電腦當機。|collision=碰撞;collide=碰撞|||car crash=車禍;crash course=速成班;stock market crash=股市崩盤|crash into=撞上
+make a withdrawal|You need your card and passbook to make a withdrawal at the counter.|臨櫃提款時，需要攜帶提款卡和存摺。|withdraw money=提款|make a deposit=存款|||make a withdrawal from=從…提款
+on loan|The sculpture in the lobby is on loan from the national museum.|大廳裡的那座雕塑是向國立博物館借來的。|||||on loan from=向…借來的;on loan to=出借給…
+overdrawn|My account was overdrawn after the rent and insurance were both charged.|房租和保險費都扣款後，我的帳戶就透支了。|||overdraw=v. 透支;overdraft=n. 透支（額）|overdrawn account=透支帳戶|
+take out a loan|The family took out a loan to pay for the roof repairs.|這家人貸款支付屋頂的修繕費用。|get a loan=取得貸款|pay off a loan=還清貸款|||
+take out insurance on|The gallery took out insurance on every painting in the exhibition.|畫廊為展覽中的每一幅畫都投了保險。|insure=為…投保|||take out insurance on a house=為房屋投保|
+accrue|Interest will accrue daily until the full amount is repaid.|在全額還清之前，利息將逐日累計。|accumulate=累積;build up=逐漸增加||accrual=n. 累積；應計項目;accrued=adj. 累積的；應計的|accrue interest=累計利息|accrue to=歸於（某人）
+credible|The committee did not find the witness's explanation credible.|委員會認為那名證人的說法並不可信。|believable=可信的;reliable=可靠的|incredible=難以置信的;unreliable=不可靠的|credibility=n. 可信度;credibly=adv. 可信地|credible source=可靠的消息來源;credible evidence=可信的證據|
+curb|The airline introduced new rules to curb spending on business travel.|那家航空公司訂出新規定，以控制差旅支出。|restrain=抑制;limit=限制|encourage=助長||curb inflation=抑制通膨;curb spending=抑制開支|curb on=對…的限制
+redemption|Bring the voucher to any store for redemption before the end of May.|請在五月底前持兌換券到任一門市兌換。|||redeem=v. 兌換；贖回;redeemable=adj. 可兌換的|coupon redemption=優惠券兌換|redemption of=…的兌換；贖回
+remit|Customers should remit payment within thirty days of the invoice date.|客戶應於發票日起三十天內匯款。|send=寄送;pay=支付||remittance=n. 匯款|remit payment=匯付款項|remit A to B=把A匯給B
+secured|A secured loan usually carries a lower interest rate than an unsecured one.|有擔保貸款的利率通常比無擔保貸款低。|guaranteed=有擔保的|unsecured=無擔保的|secure=v./adj. 使安全；安全的;security=n. 安全；擔保品;securely=adv. 牢固地|secured loan=擔保貸款;secured creditor=有擔保債權人|secured by=以…作擔保
+belatedly|The firm belatedly admitted that customer data had been stolen.|該公司遲遲才承認客戶資料遭竊。|late=晚地;tardily=遲緩地|promptly=迅速地;early=提早地|belated=adj. 遲來的|belatedly realize=遲遲才意識到|
+bounce|If you do not have enough money in the bank, your check will bounce.|如果銀行存款不足，你的支票就會跳票。|rebound=反彈||bouncy=adj. 有彈性的|bounced check=空頭支票|bounce back=恢復；反彈;bounce off=從…彈開
+cluster|A cluster of small cafés has grown up around the university.|大學周邊逐漸形成了一個小型咖啡館聚落。|group=群；聚集;bunch=簇；串|scatter=分散||a cluster of=一群；一簇;industrial cluster=產業聚落|cluster around=聚集在…周圍
+collateral|She used her apartment as collateral to borrow money for the restaurant.|她以公寓作抵押，借錢開餐廳。|security=擔保品||collateralize=v. 以…作擔保|collateral damage=附帶損害;put up as collateral=拿…作抵押|collateral for=…的抵押品
+confiscate|Airport security may confiscate any sharp objects found in carry-on bags.|機場安檢人員可沒收隨身行李中的任何尖銳物品。|seize=沒收；扣押|return=歸還|confiscation=n. 沒收|confiscate property=沒收財產|confiscate A from B=從B那裡沒收A
+contender|Three architects are serious contenders for the city hall project.|有三位建築師是市政廳案的有力競爭者。|competitor=競爭者;rival=對手||contend=v. 競爭；主張;contention=n. 爭論；競爭|strong contender=有力的競爭者|contender for=…的競爭者
+counterfeit|Cashiers are trained to recognize counterfeit bills by their texture.|收銀員受過訓練，能憑觸感辨識偽鈔。|fake=假的；假貨;forge=偽造|genuine=真的;authentic=真正的|counterfeiter=n. 偽造者|counterfeit money=偽鈔;counterfeit goods=仿冒品|
+credit money to one's account|The bank credited the money to our account by mistake.|銀行誤將那筆錢存入了我們的帳戶。|||||
+deposit slip|Fill out a deposit slip and hand it to the teller with your cash.|請填寫存款單，連同現金一起交給櫃員。||withdrawal slip=提款單||fill out a deposit slip=填寫存款單|
+deterrent|Security cameras at the entrance act as a deterrent to thieves.|入口處的監視器對竊賊有嚇阻作用。|disincentive=抑制因素|incentive=誘因|deter=v. 嚇阻；使打消念頭;deterrence=n. 威懾|deterrent effect=嚇阻效果|deterrent to=對…的嚇阻
+direct deposit|Most of our staff receive their wages by direct deposit.|我們大部分員工的薪資都是直接轉帳入戶。||||set up direct deposit=設定薪資直接入帳|
+draw a check|The treasurer drew a check for the full amount of the donation.|財務長依捐款的全額開了一張支票。|write a check=開支票||||
+fortnight|The housekeeping supplies are delivered once a fortnight.|清潔用品每兩週送來一次。|two weeks=兩週||fortnightly=adj./adv. 每兩週一次的；每兩週一次|once a fortnight=每兩週一次|
+on standby|An extra crew is on standby in case the storm causes power failures.|一組備援人員正在待命，以防暴風雨造成停電。||||put on standby=使待命|
+spurious|The insurer refused to pay because the claim was clearly spurious.|由於那筆理賠申請顯然是捏造的，保險公司拒絕給付。|false=虛假的;bogus=假冒的|genuine=真實的;authentic=真正的|spuriously=adv. 虛假地|spurious claim=不實的主張|
+trust company|A trust company manages the family's property on behalf of the children.|由信託公司代表子女管理這個家族的財產。|||||
+trustee|The museum's trustees voted to extend the opening hours.|博物館的理事投票通過延長開放時間。|||trust=n./v. 信託；信任|board of trustees=理事會;act as a trustee=擔任受託人|trustee of=…的受託人；理事
+wire money to|I need to wire money to our supplier in Thailand before noon.|我得在中午前匯款給泰國的供應商。|||||
+wire transfer|Payment can be made by check or by wire transfer.|付款可採支票或電匯方式。|bank transfer=銀行轉帳|||by wire transfer=以電匯方式;international wire transfer=國際電匯|

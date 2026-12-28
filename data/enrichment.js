@@ -15,7 +15,7 @@ implement|We will implement the new expense policy next month.|我們將於下�
 feedback|Your feedback will help us improve our training program.|您的意見回饋將有助於我們改進培訓課程。
 collection|The designer will present her spring collection in Milan.|這位設計師將在米蘭發表她的春季系列。
 upcoming|Details of the upcoming trade show are posted online.|即將舉行的貿易展詳情已公布在網路上。
-subscription|Your magazine subscription will end on June 30.|您的雜誌訂閱將於六月三十日到期。
+subscription|Your magazine subscription will expire on June 30.|您的雜誌訂閱將於六月三十日到期。
 survey|More than 500 customers completed the online survey.|超過五百位顧客填寫了線上問卷調查。
 postpone|Heavy rain forced the organizers to postpone the outdoor concert.|大雨迫使主辦單位將戶外音樂會延期。
 additional|Please contact our office if you need additional information.|如需更多資訊，請與本公司聯繫。
@@ -57,7 +57,7 @@ revenue|The company’s annual revenue exceeded ten million dollars.|公司的�
 estimate|The contractor will estimate the cost of the repairs.|承包商會估算維修費用。
 audit|An outside firm will audit the company’s accounts in March.|一家外部事務所將於三月查核公司帳目。
 budget|The department must stay within its annual budget.|該部門的支出必須控制在年度預算之內。
-reimburse|The company will reimburse employees for travel costs.|公司會核銷並償付員工的差旅費。
+reimburse|The company will reimburse employees for travel expenses.|公司會償還員工代墊的差旅費。
 announce|The CEO will announce the relocation plan at noon.|執行長將於中午宣布搬遷計畫。
 merge|The two banks plan to merge by the end of the year.|這兩家銀行計劃在年底前合併。
 expansion|The firm borrowed money to finance its overseas expansion.|這家公司借款資助其海外擴張。
@@ -72,7 +72,7 @@ promote|The company decided to promote Ms. Chen to regional manager.|公司決�
 evaluate|Supervisors evaluate each employee’s performance once a year.|主管每年評估一次每位員工的績效。
 congestion|The new bridge should reduce traffic congestion downtown.|新橋應可減少市中心的交通壅塞。
 commute|Many employees commute to work by train.|許多員工搭火車通勤上班。
-alternative|Drivers should use an alternative route during the road work.|道路施工期間，駕駛人應改走替代路線。
+alternative|Drivers should use an alternative route during the roadwork.|道路施工期間，駕駛人應改走替代道路。
 delinquent|The bank sent a notice about the delinquent account.|銀行針對這個逾期未繳的帳戶寄出了通知。
 deposit|A deposit of 20 percent is required to hold the room.|需支付兩成訂金才能保留房間。
 transaction|A record of each transaction appears on your monthly statement.|每筆交易紀錄都會顯示在您的每月對帳單上。
@@ -232,7 +232,6 @@ complicated simple
 satisfaction dissatisfaction
 convenience inconvenience
 impose waive
-commence terminate
 considerably slightly
 substantially slightly
 significantly slightly

@@ -1,0 +1,168 @@
+fatigue|Long shifts without breaks can lead to fatigue and careless mistakes.|長時間輪班又沒有休息，可能導致疲勞和粗心出錯。|exhaustion=精疲力竭;tiredness=疲倦|energy=活力|fatigued=adj. 疲憊的|muscle fatigue=肌肉疲勞|
+check-up|The company pays for an annual check-up for every employee.|公司為每位員工支付年度健康檢查的費用。||||a regular check-up=定期健檢;a dental check-up=牙齒檢查|
+symptom|If your symptoms get worse, call the clinic right away.|如果症狀惡化，請立刻打電話給診所。|sign=徵兆||symptomatic=adj. 有症狀的|flu symptoms=流感症狀|symptom of=…的症狀
+physician|Ask your physician before starting any new exercise program.|開始任何新的運動計畫之前，請先詢問醫師。|doctor=醫師|||a family physician=家庭醫師|
+diagnosis|The lab results confirmed the doctor's initial diagnosis.|化驗結果證實了醫師最初的診斷。|||diagnose=v. 診斷;diagnostic=adj. 診斷的|make a diagnosis=做出診斷|diagnosis of=診斷為
+prescribe|The dermatologist prescribed a cream for the rash on my arm.|皮膚科醫師開了一款藥膏治療我手臂上的疹子。|||prescription=n. 處方;prescriptive=adj. 規定的|prescribe medicine=開藥|prescribe for=為…開（藥）
+recovery|We all wish Ms. Tanaka a speedy recovery after her operation.|我們都祝田中女士術後早日康復。|recuperation=康復|relapse=復發|recover=v. 康復；恢復;recoverable=adj. 可恢復的|a full recovery=完全康復;economic recovery=經濟復甦|recovery from=從…恢復
+recognize|I didn't recognize my old boss with his new beard.|我以前的老闆留了鬍子，我都認不出來了。|identify=識別;acknowledge=承認||recognition=n. 認出；認可;recognizable=adj. 可辨認的|recognize one's efforts=肯定某人的努力|be recognized for=因…受到肯定
+join|Would you like to join us for dinner after the trade show?|商展結束後，你要不要和我們一起吃晚餐？|connect=連接|leave=離開;separate=分開|joint=adj./n. 聯合的；關節|join a club=加入社團;join forces=合力|join in=參與
+comprehensive|The guidebook offers comprehensive information on local hospitals.|這本指南提供當地醫院的完整資訊。|thorough=徹底的;complete=完整的|limited=有限的|comprehensively=adv. 全面地;comprehensiveness=n. 全面性|a comprehensive study=全面的研究;comprehensive insurance=綜合保險|
+participate|Over three hundred runners participated in the charity race.|超過三百名跑者參加了這場慈善路跑。|take part=參加||participation=n. 參與;participant=n. 參加者;participatory=adj. 參與式的|participate actively=積極參與|participate in=參加
+recommend|My dentist recommended a softer toothbrush.|牙醫建議我改用刷毛較軟的牙刷。|suggest=建議;advise=建議||recommendation=n. 推薦；建議|highly recommend=大力推薦|recommend for=推薦…擔任；推薦…用於
+necessary|It is not necessary to book in advance on weekdays.|平日不必事先預約。|essential=必要的;required=必需的|unnecessary=不必要的|necessity=n. 必要；必需品;necessarily=adv. 必然地;necessitate=v. 使成為必要|if necessary=如有必要;take the necessary steps=採取必要措施|necessary for=對…是必要的
+ability|She has the ability to explain medical terms in plain language.|她能用淺顯易懂的話解釋醫學術語。|capability=能力|inability=無能力|able=adj. 能夠的;ably=adv. 能幹地;enable=v. 使能夠|to the best of one's ability=盡某人所能|
+operation|The operation on his knee lasted less than an hour.|他的膝蓋手術不到一個小時就完成了。|surgery=手術;functioning=運作||operate=v. 操作；動手術;operational=adj. 運作的;operator=n. 操作員|perform an operation=動手術;hours of operation=營業時間|in operation=運作中
+cleanliness|Inspectors gave the kitchen a high score for cleanliness.|稽查人員在清潔方面給了這間廚房高分。|hygiene=衛生|dirtiness=骯髒|clean=adj./v. 乾淨的；清理;cleanly=adv. 乾淨俐落地||
+duration|Please keep your seat belt fastened for the duration of the flight.|飛行期間請全程繫好安全帶。|length=時間長度|||of short duration=為時短暫的|for the duration of=在…的整段期間
+examination|A careful examination of the X-ray showed a tiny crack in the bone.|仔細檢查X光片後，發現骨頭有一道細小的裂痕。|inspection=檢查;test=測驗||examine=v. 檢查;examiner=n. 主考官;examinee=n. 應試者|a medical examination=健康檢查|under examination=審查中
+eliminate|The new filter eliminates almost all bacteria from the water.|新濾芯能去除水中幾乎所有的細菌。|remove=去除;get rid of=擺脫|add=增加|elimination=n. 消除；淘汰|eliminate waste=消除浪費|eliminate from=從…中排除
+easily|The bandage can be removed easily with warm water.|用溫水就能輕鬆取下繃帶。|effortlessly=毫不費力地;readily=容易地|with difficulty=費力地|easy=adj. 容易的;ease=n./v. 容易；減輕|easily accessible=容易到達的；容易取得的|
+dental|Does your health plan include dental care?|你的健康保險有包含牙科治療嗎？|||dentist=n. 牙醫;dentistry=n. 牙醫學|dental care=牙齒保健;dental floss=牙線|
+dietary|Please tell the caterer about any dietary restrictions by Wednesday.|如有任何飲食限制，請在星期三前告知外燴業者。|||diet=n./v. 飲食；節食;dietitian=n. 營養師|dietary restrictions=飲食限制;dietary supplements=膳食補充品|
+related|Back pain is often related to poor posture at work.|背痛往往與工作時姿勢不良有關。|connected=有關聯的;associated=相關的|unrelated=無關的|relate=v. 使有關聯;relation=n. 關係;relative=n./adj. 親戚；相對的|a related issue=相關問題|related to=與…有關
+transmit|Mosquitoes can transmit serious diseases to humans.|蚊子會把嚴重的疾病傳染給人類。|pass on=傳染；傳遞;send=傳送|receive=接收|transmission=n. 傳播；傳輸;transmitter=n. 發射器|transmit data=傳輸資料|transmit to=傳給
+periodically|Nurses periodically check the temperature of the storage refrigerator.|護理師會定期查看儲藏冰箱的溫度。|at regular intervals=定期地;from time to time=不時||period=n. 期間;periodic=adj. 定期的;periodical=n. 期刊|be updated periodically=定期更新|
+reaction|She had a mild reaction to the new medicine.|她對新藥出現了輕微的反應。|response=反應||react=v. 反應;reactive=adj. 被動反應的;reactor=n. 反應爐|an allergic reaction=過敏反應;a chain reaction=連鎖反應|reaction to=對…的反應
+simple|A simple blood test can detect the condition early.|只要簡單抽血檢查，就能及早發現這種疾病。|easy=容易的;plain=樸素的|complicated=複雜的|simply=adv. 簡單地；僅僅;simplify=v. 簡化;simplicity=n. 簡單|a simple solution=簡單的解決辦法|
+coverage|Our travel policy provides coverage for lost luggage and medical bills.|我們的旅遊保單涵蓋行李遺失和醫療費用。|||cover=v./n. 涵蓋；承保；封面|insurance coverage=保險範圍;media coverage=媒體報導|coverage for=對…的保障
+exposure|Limit your exposure to direct sunlight between noon and three.|中午到下午三點之間，請減少日光直射的時間。||protection=保護|expose=v. 使暴露；揭露|media exposure=媒體曝光|exposure to=暴露於；接觸
+pharmaceutical|He works as a sales representative for a pharmaceutical company.|他在一家製藥公司擔任業務代表。|||pharmacy=n. 藥局;pharmacist=n. 藥師|the pharmaceutical industry=製藥業|
+premium|Nonsmokers usually pay a lower premium for life insurance.|不吸菸的人投保壽險，保費通常較低。||||an insurance premium=保險費;premium quality=優質|at a premium=稀缺而價高
+relieve|This tea is said to relieve a sore throat.|據說這種茶可以舒緩喉嚨痛。|ease=緩解;alleviate=減輕|worsen=使惡化|relief=n. 緩解；寬慰;relieved=adj. 鬆了一口氣的|relieve stress=紓解壓力|relieve of=解除…的職務；減輕…的負擔
+combination|A combination of rest and light exercise helped her back heal.|休息搭配輕度運動，讓她的背部逐漸痊癒。|mixture=混合||combine=v. 結合;combined=adj. 聯合的|a winning combination=成功的組合|in combination with=與…結合
+conscious|Although injured, the driver was conscious when the ambulance arrived.|駕駛雖然受傷，但救護車抵達時意識清醒。|aware=意識到的;awake=清醒的|unconscious=失去意識的|consciously=adv. 有意識地;consciousness=n. 意識|a conscious decision=深思熟慮的決定|conscious of=意識到
+deprivation|Sleep deprivation affects memory as well as mood.|睡眠不足不僅影響情緒，也會影響記憶力。|lack=缺乏||deprive=v. 剝奪;deprived=adj. 貧困的|sleep deprivation=睡眠不足|deprivation of=…的缺乏；剝奪
+health|Regular walks have done wonders for my father's health.|規律散步讓我父親的健康大有起色。||illness=疾病|healthy=adj. 健康的;healthful=adj. 有益健康的;healthily=adv. 健康地|public health=公共衛生;health insurance=健康保險|in good health=身體健康
+induce|Some cold medicines induce sleep, so do not drive after taking them.|有些感冒藥會讓人昏昏欲睡，所以服用後請勿開車。|bring about=引起;persuade=說服|prevent=防止|inducement=n. 誘因;induction=n. 誘發；就職|induce vomiting=催吐|
+insurance|Do you have insurance that covers treatment overseas?|你有涵蓋海外醫療的保險嗎？|||insure=v. 為…投保;insurer=n. 保險公司|take out insurance=投保;an insurance policy=保單|insurance against=針對…的保險
+nutrition|The school hired an expert in nutrition to redesign its lunch menu.|學校聘請了營養專家重新設計午餐菜單。|nourishment=營養|malnutrition=營養不良|nutritious=adj. 有營養的;nutritional=adj. 營養的;nutritionist=n. 營養師|good nutrition=良好的營養|
+prevention|Hand washing plays a key role in the prevention of colds.|洗手是預防感冒的關鍵。|||prevent=v. 預防;preventive=adj. 預防性的;preventable=adj. 可預防的|fire prevention=火災預防;disease prevention=疾病預防|prevention of=…的預防
+susceptible|Young children are more susceptible to ear infections than adults.|幼兒比成人更容易耳朵感染。|vulnerable=易受傷害的;prone=易於…的|resistant=有抵抗力的;immune=免疫的|susceptibility=n. 易感性||susceptible to=易受…影響
+allergic|I'm allergic to peanuts, so could you check the ingredients?|我對花生過敏，可以幫我確認一下成分嗎？|||allergy=n. 過敏;allergen=n. 過敏原|an allergic reaction=過敏反應|allergic to=對…過敏
+blind|The library offers audiobooks for blind readers.|圖書館為視障讀者提供有聲書。|sightless=失明的|sighted=看得見的|blindness=n. 失明;blindly=adv. 盲目地|turn a blind eye=視而不見;a blind spot=盲點|blind to=對…視而不見
+cavity|The dentist filled a small cavity in my back tooth.|牙醫幫我補了後牙的一個小蛀洞。||||fill a cavity=補蛀牙|
+cold|Half the office is out with a cold this week.|這星期辦公室有一半的人因感冒請假。|chilly=寒冷的|hot=熱的|coldness=n. 寒冷；冷淡;coldly=adv. 冷淡地|catch a cold=感冒;the common cold=一般感冒|
+cosmetic|The damage to the car was only cosmetic, so it still runs well.|這輛車只是外觀受損，所以性能依然良好。|superficial=表面的||cosmetically=adv. 在外觀上|cosmetic surgery=整形手術;cosmetic products=化妝品|
+feel sick|Several passengers felt sick when the sea became rough.|海象變差時，好幾名乘客覺得噁心想吐。|feel ill=覺得不舒服|feel well=覺得身體很好|||
+fitness|Employees can use the fitness center for free before work.|員工上班前可以免費使用健身中心。|||fit=adj./v. 健康的；適合|physical fitness=體適能|fitness for=對…的適合度
+gym|He goes to the gym three times a week to stay in shape.|他每週上健身房三次來保持身材。|fitness center=健身中心||gymnastics=n. 體操;gymnast=n. 體操選手|work out at the gym=在健身房運動|
+have an injection|My son was brave when he had an injection at the clinic.|我兒子在診所打針時很勇敢。|get a shot=打針||||
+medical facility|The nearest medical facility is forty minutes from the campsite.|最近的醫療院所離營地有四十分鐘的路程。|||||
+raincoat|She folded her wet raincoat and put it in a plastic bag.|她把濕雨衣摺好，放進塑膠袋裡。|||||
+surgery|Mr. Bell will need two weeks off after surgery on his shoulder.|貝爾先生肩膀動完手術後需要休息兩週。|operation=手術||surgeon=n. 外科醫師;surgical=adj. 外科的;surgically=adv. 以手術方式|undergo surgery=接受手術;plastic surgery=整形手術|surgery on=對…進行的手術
+toothache|A terrible toothache kept me awake all night.|劇烈的牙痛讓我整夜睡不著。||||have a toothache=牙痛|
+treat|Doctors treated the skier for a broken wrist.|醫師為那名滑雪者治療骨折的手腕。|||treatment=n. 治療；對待;treatable=adj. 可治療的|treat a patient=治療病患|treat to=招待…享用；請客;treat for=治療…的（病）
+vision|Reading in poor light won't permanently harm your vision.|在昏暗的光線下閱讀，並不會永久損害視力。|eyesight=視力;sight=視力||visual=adj. 視覺的;visible=adj. 看得見的;visionary=adj./n. 有遠見的；有遠見的人|blurred vision=視線模糊|vision for=對…的願景
+workout|After a hard workout, drink plenty of water.|激烈運動過後，要多喝水。|exercise=運動|||a workout routine=固定健身菜單|
+beat|Our team beat last year's champions by a single point.|我們隊以一分之差擊敗了去年的冠軍。|defeat=擊敗|lose to=輸給|unbeaten=adj. 未嘗敗績的;unbeatable=adj. 無敵的|beat the deadline=趕在期限前完成|
+blink|A red light blinks when the battery is running low.|電池電量不足時，紅燈會閃爍。|flash=閃爍;wink=眨眼|||in the blink of an eye=一眨眼的工夫|blink at=對…眨眼
+cure|Researchers are still searching for a cure for the common cold.|研究人員仍在尋找能治癒感冒的方法。|remedy=療法;heal=治癒||curable=adj. 可治癒的;incurable=adj. 無法治癒的|find a cure=找到療法|cure for=…的治療方法;cure of=治好…的（病）
+disease|The disease spreads mainly through contaminated food.|這種疾病主要透過受污染的食物傳播。|illness=疾病;sickness=疾病|health=健康|diseased=adj. 患病的|a rare disease=罕見疾病|
+healing|Keeping the cut clean will speed up healing.|保持傷口清潔能加速癒合。|recovery=復原||heal=v. 治癒；癒合;healer=n. 治療師|the healing process=癒合過程|
+internal|The scan showed no signs of internal bleeding.|掃描結果沒有顯示內出血的跡象。|inner=內部的;domestic=國內的|external=外部的|internally=adv. 內部地;internalize=v. 使內化|internal organs=內臟;an internal memo=內部備忘錄|internal to=…內部的
+lung|Swimming is an excellent way to strengthen your lungs.|游泳是強化肺部的絕佳方式。||||lung cancer=肺癌;lung capacity=肺活量|
+organ|The heart is the organ that pumps blood through the body.|心臟是將血液輸送到全身的器官。|||organic=adj. 有機的；器官的|an organ donor=器官捐贈者;organ transplant=器官移植|
+remedy|Ginger tea is a popular home remedy for an upset stomach.|薑茶是治療腸胃不適的常見居家療法。|cure=療法;rectify=糾正||remedial=adj. 補救的;remediable=adj. 可補救的|a home remedy=居家療法;remedy the situation=補救局面|remedy for=…的療法
+stomach ache|I had a stomach ache after eating three slices of cheesecake.|我吃了三片起司蛋糕後肚子痛。|bellyache=肚子痛||||
+well-being|Flexible hours have improved the well-being of our staff.|彈性工時改善了我們員工的身心健康。|welfare=福祉||||
+aging|Japan's aging population has created demand for home care services.|日本人口老化，帶動了居家照護服務的需求。|elderly=年老的|youthful=年輕的|age=n./v. 年齡；變老;aged=adj. 年老的|an aging population=人口老化;the aging process=老化過程|
+ankle sprain|An ankle sprain kept the tennis star out of the tournament.|腳踝扭傷讓這位網球明星無法參賽。|||||
+back injury|Lift with your legs, not your waist, to avoid a back injury.|搬東西時用腿出力，不要用腰，以免背部受傷。|||||
+be on a special diet|My uncle is on a special diet and cannot eat much salt.|我舅舅正在進行特殊飲食，不能吃太多鹽。|||||
+blood pressure|The nurse took my blood pressure before the doctor came in.|醫師進來之前，護理師先幫我量了血壓。||||high blood pressure=高血壓;take one's blood pressure=量血壓|
+blood supply|Sitting for hours can reduce the blood supply to your legs.|久坐好幾個小時會減少腿部的血液供應。|||||blood supply to=供應…的血液
+buzzing|The café was buzzing with students on the last day of exams.|考試最後一天，咖啡館裡擠滿了學生，熱鬧非凡。|bustling=熱鬧的;lively=熱鬧的|quiet=安靜的|buzz=n./v. 嗡嗡聲；發出嗡嗡聲;buzzer=n. 蜂鳴器|a buzzing sound=嗡嗡聲|buzzing with=充滿…而熱鬧
+doctor's appointment|I need to leave early today for a doctor's appointment.|我今天要看醫生，得提早離開。||||make a doctor's appointment=預約看診|
+emergency room|They rushed the injured cyclist to the emergency room.|他們緊急將受傷的單車騎士送往急診室。|||||
+get some exercise|I take the stairs instead of the elevator to get some exercise.|我不搭電梯改走樓梯，順便運動一下。|work out=運動；健身||||
+heart ailment|Because of a heart ailment, he had to give up long-distance flights.|由於患有心臟疾病，他不得不放棄長途飛行。|heart condition=心臟疾病||||
+heart attack|Quick action by a coworker saved her life after a heart attack.|她心臟病發作時，一位同事迅速反應救了她一命。||||have a heart attack=心臟病發作|
+heart disease|Smoking greatly increases the risk of heart disease.|吸菸會大幅提高罹患心臟病的風險。|||||
+injection|The patient felt better minutes after the injection.|病患打針後幾分鐘就覺得好多了。|shot=打針||inject=v. 注射；注入|give an injection=打針；注射|injection of=…的注入
+insomnia|Insomnia is common among people who work night shifts.|失眠在夜班工作者之間很常見。|sleeplessness=失眠||insomniac=n. 失眠者|suffer from insomnia=受失眠所苦|
+lean back|Lean back in the chair and open your mouth, please.|請往後靠在椅子上，把嘴巴張開。||lean forward=向前傾|||lean back in=向後靠在（椅子）上
+lose weight|He lost weight simply by cutting out sugary drinks.|他只是戒掉含糖飲料，體重就減輕了。|slim down=瘦身|gain weight=變胖;put on weight=變胖|||
+maternity ward|Visitors to the maternity ward must wash their hands first.|進入產科病房的訪客必須先洗手。|||||
+patient's record|Only authorized staff may open a patient's record.|只有獲得授權的人員才能開啟病患的病歷。|||||
+physical examination|All new pilots must pass a physical examination before training.|所有新進機師在受訓前都必須通過體檢。|physical=體檢;medical checkup=健康檢查||||
+physical therapy|After six weeks of physical therapy, she could walk without a cane.|經過六週的物理治療，她不用拐杖也能走路了。|physiotherapy=物理治療||||
+resist|A healthy diet helps the body resist illness.|健康的飲食有助於身體抵抗疾病。|withstand=抵擋;oppose=反抗|yield=屈服;surrender=投降|resistance=n. 抵抗；抵抗力;resistant=adj. 有抵抗力的;irresistible=adj. 無法抗拒的|resist the temptation=抗拒誘惑|
+sneeze|Cover your mouth and nose when you sneeze.|打噴嚏時請遮住口鼻。|||||
+surgical instrument|Every surgical instrument is counted before and after the procedure.|每件手術器械在手術前後都要清點。|||||
+tablet|Take one tablet with water after each meal.|每餐飯後配水服用一錠。|pill=藥丸|||a sleeping tablet=安眠藥;a tablet computer=平板電腦|
+take effect|The painkiller should take effect in about thirty minutes.|止痛藥大約三十分鐘後就會生效。|kick in=開始生效|wear off=逐漸失效|||
+take medication|Are you currently taking medication for any medical condition?|您目前有因任何疾病而服藥嗎？|||||take medication for=為治療…而服藥
+take some medicine|You should take some medicine and lie down for a while.|你應該吃點藥，躺下來休息一會兒。|||||
+terminal|The shuttle stops at both terminals of the airport.|接駁車在機場的兩座航廈都會停靠。|||termination=n. 終止;terminally=adv. 末期地|a bus terminal=公車總站;a terminal illness=末期疾病|
+vaccination|Some countries require proof of vaccination upon entry.|有些國家要求入境時出示疫苗接種證明。|immunization=預防接種;inoculation=接種||vaccinate=v. 為…接種疫苗;vaccine=n. 疫苗|a vaccination certificate=疫苗接種證明|vaccination against=預防…的接種
+watch over|A night nurse watches over the patients in this ward.|有一位夜班護理師負責照看這間病房的病患。|look after=照顧;keep an eye on=留意|neglect=疏於照顧|||
+consequently|The clinic was short of staff; consequently, waiting times doubled.|診所人手不足，因此候診時間變成兩倍。|therefore=因此;as a result=結果||consequence=n. 結果;consequent=adj. 隨之發生的||
+harmful|Too much screen time may be harmful to young children's eyes.|看螢幕的時間過長，可能會傷害幼童的眼睛。|damaging=有害的;detrimental=有害的|harmless=無害的;beneficial=有益的|harm=n./v. 傷害;harmfully=adv. 有害地|harmful effects=有害影響|harmful to=對…有害
+maximize|Rearranging the shelves will maximize the space in the pharmacy.|重新排列層架能讓藥局的空間獲得最大的利用。||minimize=減到最少|maximum=n./adj. 最大值；最大的;maximal=adj. 最大的;maximization=n. 最大化|maximize profits=使利潤最大化|
+medicinal|These herbs have been grown for medicinal purposes since ancient times.|自古以來，人們就種植這些香草作為藥用。|therapeutic=有療效的;healing=有療效的||medicine=n. 藥物；醫學;medication=n. 藥物;medicate=v. 用藥治療|medicinal herbs=藥草;medicinal properties=藥效|
+patiently|Dozens of people waited patiently outside the vaccination center.|數十人在疫苗接種站外耐心等候。||impatiently=不耐煩地|patient=adj./n. 有耐心的；病患;patience=n. 耐心|wait patiently=耐心等候|
+recover|It took him almost a month to recover from the flu.|他花了將近一個月，流感才痊癒。|get better=好轉;regain=恢復|deteriorate=惡化|recovery=n. 康復；恢復;recoverable=adj. 可恢復的|recover losses=彌補損失|recover from=從…中康復
+resemble|The new tablets closely resemble candy, so keep them away from children.|這款新藥錠看起來很像糖果，所以請勿讓兒童拿到。|look like=看起來像|differ from=與…不同|resemblance=n. 相似|closely resemble=非常像|
+ultimately|Ultimately, the decision about surgery is up to the patient.|歸根結底，是否動手術要由病患自己決定。|eventually=最終;in the end=最後|initially=起初|ultimate=adj. 最終的|be ultimately responsible=負最終責任|
+urgently|The hospital urgently needs donors with type O blood.|醫院急需O型血的捐血者。|desperately=迫切地;immediately=立刻||urgent=adj. 緊急的;urgency=n. 緊急;urge=v./n. 催促；衝動|be urgently needed=迫切需要|
+visualize|Athletes often visualize the race before they step onto the track.|運動員上場前，常會先在腦中想像比賽的過程。|imagine=想像;picture=想像||visual=adj. 視覺的;visualization=n. 想像；視覺化;visually=adv. 視覺上|visualize success=想像成功的畫面|
+antibiotic|Finish the entire course of antibiotics, even if you feel better.|即使覺得好多了，也要把整個療程的抗生素吃完。||||take antibiotics=服用抗生素|
+asthma|Dust and cold air can make asthma worse.|灰塵和冷空氣都可能使氣喘惡化。|||asthmatic=adj./n. 氣喘的；氣喘患者|an asthma attack=氣喘發作|
+athletic skill|The coach values teamwork just as much as athletic skill.|這位教練重視團隊合作的程度，不亞於運動技能。|athletic ability=運動能力||||
+chronic|She sees a specialist for her chronic back pain.|她因慢性背痛而去看專科醫師。|long-term=長期的;persistent=持續的|acute=急性的|chronically=adv. 長期地|a chronic disease=慢性病;chronic pain=慢性疼痛|
+contagious|Stay home while you are contagious so that others don't get sick.|在你還具有傳染力的期間，請待在家裡，以免傳染給別人。|infectious=傳染性的;catching=會傳染的|noncontagious=非傳染性的|contagion=n. 接觸傳染|a contagious disease=傳染病;a contagious laugh=有感染力的笑聲|
+diabetes|People with diabetes need to watch how much sugar they eat.|糖尿病患者必須注意糖分的攝取量。|||diabetic=adj./n. 糖尿病的；糖尿病患者|develop diabetes=罹患糖尿病|
+donor|An anonymous donor gave the hospital a new ambulance.|一位匿名捐贈者送給醫院一輛新救護車。|contributor=捐助者|recipient=接受者|donate=v. 捐贈;donation=n. 捐贈|a blood donor=捐血者;an organ donor=器官捐贈者|
+dosage|The dosage depends on the child's weight and age.|劑量依孩子的體重和年齡而定。|||dose=n./v. 一劑；給藥|the recommended dosage=建議劑量|
+dose|He missed a dose of his medicine while traveling.|他旅行時漏服了一次藥。|||dosage=n. 劑量;overdose=n./v. 過量；用藥過量|a daily dose=每日劑量;a lethal dose=致死劑量|dose of=一劑…
+eradicate|Health workers hope to eradicate the disease within ten years.|醫護人員希望能在十年內根除這種疾病。|wipe out=徹底消滅;eliminate=消除||eradication=n. 根除|eradicate poverty=消除貧窮|eradicate from=從…根除
+exhale|Raise your arms, then exhale slowly as you lower them.|舉起雙臂，然後一邊慢慢吐氣，一邊放下。|breathe out=吐氣|inhale=吸氣|exhalation=n. 呼氣|exhale deeply=深深吐氣|
+first aid|Every flight attendant is trained in basic first aid.|每位空服員都受過基本急救訓練。||||a first aid kit=急救箱;give first aid=施行急救|
+food poisoning|Six guests got food poisoning from undercooked chicken.|六名客人因吃了沒煮熟的雞肉而食物中毒。||||get food poisoning=食物中毒|
+forbid|Hospital rules forbid visitors to use flash photography.|醫院規定禁止訪客使用閃光燈拍照。|prohibit=禁止;ban=禁止|permit=允許;allow=允許|forbidden=adj. 被禁止的;forbidding=adj. 令人生畏的|forbid A to do=禁止A做…|forbid A from doing=禁止A做…
+genetic research|Genetic research may help doctors predict certain illnesses earlier.|基因研究或許能幫助醫師更早預測某些疾病。|||||genetic research into=針對…的基因研究
+germ|Door handles are often covered with germs.|門把上往往布滿細菌。|microbe=微生物；細菌|||kill germs=殺菌;spread germs=散播病菌|
+hiccup|Apart from a small hiccup with the microphone, the event went smoothly.|除了麥克風出了點小狀況，活動進行得很順利。|glitch=小故障|||have the hiccups=打嗝|
+hygiene|Restaurant staff must follow strict rules on personal hygiene.|餐廳員工必須遵守嚴格的個人衛生規定。|cleanliness=清潔||hygienic=adj. 衛生的;hygienist=n. 口腔衛生師|personal hygiene=個人衛生;food hygiene=食品衛生|
+immune|Most adults are immune to the virus because they had it as children.|大多數成人對這種病毒免疫，因為小時候得過。|exempt=豁免的|susceptible=易受感染的|immunity=n. 免疫力;immunize=v. 使免疫;immunization=n. 預防接種|the immune system=免疫系統|immune to=對…免疫;immune from=免於
+infection|Wash the wound thoroughly to prevent infection.|請徹底清洗傷口，以防感染。|||infect=v. 感染;infectious=adj. 傳染性的;infected=adj. 受感染的|a viral infection=病毒感染|infection with=感染（某病）
+infectious disease|The airport screens travelers for signs of infectious disease.|機場會檢查旅客是否有傳染病的跡象。|contagious disease=傳染病||||
+inhale|Wear a mask so that you don't inhale the dust.|請戴上口罩，以免吸入灰塵。|breathe in=吸入|exhale=呼氣|inhalation=n. 吸入;inhaler=n. 吸入器|inhale deeply=深深吸氣|
+overdose|An overdose of vitamin A can damage the liver.|維生素A攝取過量可能損害肝臟。|||dose=n./v. 劑量；給藥|a drug overdose=用藥過量|overdose on=過量服用
+painkiller|The dentist gave me painkillers for the first two days.|牙醫開了前兩天要吃的止痛藥給我。|pain reliever=止痛藥;analgesic=止痛劑||painkilling=adj. 止痛的|take a painkiller=吃止痛藥|
+paralysis|The accident caused temporary paralysis in his left arm.|那場意外造成他左臂暫時癱瘓。|||paralyze=v. 使癱瘓;paralytic=adj. 癱瘓的|facial paralysis=顏面麻痺|
+pulse|The medic checked his pulse and called for a stretcher.|急救人員檢查他的脈搏，並請人送擔架過來。|heartbeat=心跳||pulsate=v. 搏動|take one's pulse=量脈搏|
+robust|At eighty-two, my grandmother is still robust and hikes every weekend.|我奶奶高齡八十二歲，身體依然硬朗，每個週末都去健行。|sturdy=結實的;vigorous=強健的|frail=虛弱的;weak=虛弱的|robustly=adv. 強健地;robustness=n. 強健|robust growth=強勁成長|
+be on medication|Tell the dentist if you are on medication of any kind.|如果您正在服用任何藥物，請告知牙醫。|||||be on medication for=因…而服藥
+blurry|The words on the label look blurry without my glasses.|沒戴眼鏡時，標籤上的字看起來很模糊。|fuzzy=模糊的;unclear=不清楚的|sharp=清晰的;clear=清楚的|blur=v./n. 使模糊；模糊;blurred=adj. 模糊的|blurry vision=視線模糊|
+compressed|Divers breathe compressed air from tanks on their backs.|潛水員從背後的氣瓶吸取壓縮空氣。|condensed=壓縮的|expanded=擴大的|compress=v. 壓縮;compression=n. 壓縮;compressor=n. 壓縮機|compressed air=壓縮空氣;a compressed file=壓縮檔|
+get a prescription filled|You can get a prescription filled at the drugstore across the street.|你可以到對街的藥局依處方領藥。|||||
+have one's vision tested|Drivers over seventy must have their vision tested every three years.|七十歲以上的駕駛人每三年必須檢查一次視力。|have one's eyes examined=檢查眼睛||||
+milestone|Treating its millionth patient was a milestone for the clinic.|診治第一百萬名病患，是這家診所的里程碑。|landmark=里程碑|||reach a milestone=達到里程碑|milestone in=…的里程碑
+on an empty stomach|This pill works best when taken on an empty stomach.|這種藥空腹服用效果最好。||on a full stomach=飽腹時|||
+outpatient clinic|The outpatient clinic is on the ground floor, next to the pharmacy.|門診部在一樓，就在藥局旁邊。|||||
+practitioner|Dr. Lin has been a practitioner of Chinese medicine for thirty years.|林醫師從事中醫已經三十年了。|||practice=n./v. 實踐；執業;practical=adj. 實際的|a general practitioner=家庭醫師；一般科醫師|practitioner of=從事…的人
+recurring|He finally saw a doctor about his recurring headaches.|他終於去看醫生，治療反覆發作的頭痛。|repeated=反覆的;recurrent=反覆出現的|one-time=一次性的|recur=v. 再發生;recurrence=n. 復發|a recurring problem=反覆出現的問題|
+refill|Can I get a refill on this prescription without seeing the doctor?|我可以不看診就續領這份處方藥嗎？|replenish=補充|empty=清空|fill=v. 裝滿;refillable=adj. 可重複填充的|a free refill=免費續杯|refill with=以…重新裝滿
+wing|The children's ward is in the west wing of the hospital.|兒童病房位於醫院的西側大樓。|||winged=adj. 有翅膀的|spread one's wings=展翅；大展身手|
+elderly|The bus has special seats for elderly passengers.|公車上設有年長乘客的專用座位。|aged=年老的;senior=年長的|young=年輕的|elder=adj./n. 年長的；長輩|an elderly couple=老夫婦;care for the elderly=照顧長者|
+insistent|The nurse was insistent that he rest for another day.|護理師堅持要他再休息一天。|persistent=堅持不懈的||insist=v. 堅持;insistence=n. 堅持;insistently=adv. 堅持地|an insistent demand=強烈要求|insistent on=堅持
+intuitively|The app is so well designed that patients intuitively know what to tap.|這款應用程式設計得很好，病患憑直覺就知道該點哪裡。|instinctively=本能地||intuition=n. 直覺;intuitive=adj. 直覺的||
+plausible|Stress is a plausible explanation for his sudden weight loss.|壓力可以合理解釋他為何體重驟減。|credible=可信的;reasonable=合理的|implausible=難以置信的|plausibly=adv. 似乎合理地;plausibility=n. 可信度|a plausible explanation=合理的解釋|
+prolonged|Prolonged use of headphones at high volume can damage your hearing.|長時間以高音量使用耳機，可能損害聽力。|extended=延長的;lengthy=漫長的|brief=短暫的;short=短的|prolong=v. 延長;prolongation=n. 延長|a prolonged period=一段很長的時間|
+vocation|For Maria, nursing is not just a job but a vocation.|對瑪麗亞來說，護理不只是工作，更是一份使命。|calling=使命；天職;profession=職業||vocational=adj. 職業的|find one's vocation=找到天職|vocation for=從事…的使命感
+acute|He was taken to the hospital with acute stomach pain.|他因急性胃痛被送往醫院。|severe=劇烈的;keen=敏銳的|chronic=慢性的;mild=輕微的|acutely=adv. 劇烈地；敏銳地;acuteness=n. 劇烈；敏銳|acute pain=劇痛;an acute shortage=嚴重短缺|
+dehydration|Runners collapsed from dehydration in the afternoon heat.|午後高溫下，有跑者因脫水而倒下。||hydration=補水|dehydrate=v. 使脫水;dehydrated=adj. 脫水的|suffer from dehydration=脫水;severe dehydration=嚴重脫水|
+deter|High prices deter many people from seeing a dentist regularly.|高昂的費用讓許多人不願定期看牙醫。|discourage=使打消念頭;prevent=阻止|encourage=鼓勵|deterrent=n./adj. 威懾物；遏止的;deterrence=n. 威懾|deter crime=遏止犯罪|deter from=使…不敢；阻止
+epidemic|Schools were closed for two weeks during the flu epidemic.|流感疫情期間，學校停課兩週。|outbreak=爆發||epidemiology=n. 流行病學;epidemiologist=n. 流行病學家|a flu epidemic=流感疫情|epidemic of=…的流行；氾濫
+life expectancy|Life expectancy has risen thanks to better medical care.|由於醫療照護進步，平均壽命已有所延長。||||average life expectancy=平均預期壽命|
+lifespan|Proper care can extend the lifespan of your contact lenses.|妥善保養可以延長隱形眼鏡的使用壽命。|||||a lifespan of=…的壽命
+over-the-counter medicine|Over-the-counter medicine is usually enough for a mild headache.|輕微的頭痛通常吃成藥就夠了。|nonprescription medicine=非處方藥|prescription medicine=處方藥|||
+palpitations|Too much coffee gives me palpitations and keeps me awake.|咖啡喝太多會讓我心悸，還會睡不著。|||palpitate=v. 心悸|heart palpitations=心悸|
+perspire|The speaker began to perspire under the bright stage lights.|在明亮的舞台燈光下，講者開始冒汗。|sweat=流汗||perspiration=n. 汗水；排汗|perspire heavily=大量出汗|
+quarantine|Imported animals are kept in quarantine for thirty days.|進口動物必須隔離檢疫三十天。|isolation=隔離;isolate=隔離|||be placed under quarantine=被隔離|in quarantine=隔離中
+recuperate|She is recuperating at home and hopes to return to work in May.|她正在家中休養，希望五月能回去上班。|recover=康復;get well=康復|worsen=惡化|recuperation=n. 康復;recuperative=adj. 有助康復的||recuperate from=從…中康復
+respiratory system|Air pollution is particularly bad for the respiratory system.|空氣污染對呼吸系統的傷害特別大。|||||
+respire|Plants respire day and night, just as animals do.|植物和動物一樣，日夜都在進行呼吸作用。|breathe=呼吸||respiration=n. 呼吸;respiratory=adj. 呼吸的;respirator=n. 呼吸器||
+sterilize|Always sterilize the needle before using it to remove a splinter.|用針挑出木刺之前，一定要先消毒。|disinfect=消毒|contaminate=污染|sterile=adj. 無菌的；不孕的;sterilization=n. 消毒；絕育;sterilizer=n. 消毒器|sterilize medical equipment=消毒醫療器材|

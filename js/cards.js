@@ -1,6 +1,6 @@
 /* 單字卡首頁：先回想、再揭曉、自評一次。
  * 用法：const refresh = window.createCards({root,words,isHard,toggleHard,wrong,grade});
- * 只讀取 window.WORDSTUDIO_* 與 window.WordEngine，不依賴 app.js；本檔不自行儲存任何資料。 */
+ * 只讀取 window.WORDSTUDIO_*、window.WordDetails 與 window.WordEngine，不依賴 app.js；本檔不自行儲存任何資料。 */
 (function(global){
 'use strict';
 const norm=v=>String(v??'').normalize('NFKC').trim().toLocaleLowerCase('en');
@@ -57,6 +57,12 @@ function makeLibrary(words){
   if(!phrasesWith.has(token))phrasesWith.set(token,[]);
   phrasesWith.get(token).push(w);
  }
+ const details=global.WordDetails,detailOf=card=>details?.get(card.entries[0].en)||null;
+ // 併入 Day 5–30 補充資料；已列出的同一詞不重複。
+ const append=(target,items,known=target)=>{
+  const seen=new Set(known.map(x=>norm(x.en)));
+  for(const item of items||[])if(!seen.has(norm(item.en))){seen.add(norm(item.en));target.push(item);}
+ };
  const zhOf=en=>meanings((byEn.get(norm(en))||[]).map(w=>w.zh));
 
  function collapse(list){
@@ -80,7 +86,10 @@ function makeLibrary(words){
    const known=new Set([...preps,...uses,...forms].map(x=>wordKey(x.word)));
    for(const w of phrasesWith.get(en)||[])if(wordKey(w)!==card.key&&!known.has(wordKey(w)))uses.push({word:w});
   }
-  const result={forms:collapse(forms),preps:collapse(preps),uses:collapse(uses)};
+  const result={forms:collapse(forms),preps:collapse(preps),uses:collapse(uses)},detail=detailOf(card);
+  append(result.forms,detail?.family);
+  append(result.preps,detail?.preps,[...result.preps,...result.uses]);
+  append(result.uses,detail?.phrases,[...result.preps,...result.uses]);
   const listed=new Set([en,...result.preps.map(x=>norm(x.en)),...result.uses.map(x=>norm(x.en))]);
   const seen=new Set();
   result.frames=(global.WORDSTUDIO_GRAMMAR||[]).filter(g=>{
@@ -92,13 +101,15 @@ function makeLibrary(words){
  }
  function synonyms(card){
   const word=card.entries[0],en=norm(word.en),pos=String(word.pos||'');
-  return (global.WORDSTUDIO_SYNONYMS||[]).filter(s=>{
+  const groups=(global.WORDSTUDIO_SYNONYMS||[]).filter(s=>{
    if(!s.answers.some(a=>norm(a)===en))return false;
    // 題組限定詞性時，同拼法的其他詞性不套用。
    const kind=(s.prompt.match(/哪些(動詞|名詞|形容詞|副詞)/)||[])[1];
    return !kind||!/動詞|名詞|形容詞|副詞/.test(pos)||pos.includes(kind);
   }).map(s=>({context:(s.prompt.match(/「(.+?)」/)||[])[1]||'',note:s.note||'',
    items:s.answers.filter(a=>norm(a)!==en).map(a=>({en:a,zh:zhOf(a)}))}));
+  const more=[];append(more,detailOf(card)?.syn,groups.flatMap(g=>g.items));
+  return more.length?[...groups,{context:'',note:'',items:more}]:groups;
  }
  function antonyms(card){
   const find=global.antonymFor;
@@ -107,9 +118,11 @@ function makeLibrary(words){
   let list=card.entries.flatMap(ask);
   if(!list.length)list=ask(card.entries[0].en); // 字庫若以英文字串查詢也相容
   const seen=new Set();
-  return list.filter(x=>!seen.has(norm(x))&&seen.add(norm(x))).map(en=>({en,zh:zhOf(en)}));
+  const result=list.filter(x=>!seen.has(norm(x))&&seen.add(norm(x))).map(en=>({en,zh:zhOf(en)}));
+  append(result,detailOf(card)?.ant);
+  return result;
  }
- return {related,synonyms,antonyms,example:card=>examples[norm(card.entries[0].en)]||null};
+ return {related,synonyms,antonyms,example:card=>{const en=card.entries[0].en,old=examples[norm(en)]||null;return details?details.exampleFor(en,old):old;}};
 }
 
 /* 單一英文字（可含連字號或撇號）才提供 Lingoland 繁中詞典連結；片語不連結。 */
@@ -121,8 +134,11 @@ function dictionaryLink(en){
 }
 
 function highlight(sentence,en){
- const term=String(en).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
- const m=new RegExp(`(^|[^A-Za-z])(${term}[a-z]{0,3})(?![A-Za-z])`,'i').exec(sentence);
+ const safe=v=>v.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),text=String(en),forms=[safe(text)+'[a-z]{0,3}'];
+ // 去 e 加 -ing、y 變 i 的變化形也標示。
+ if(/^[a-z]{3,}e$/i.test(text))forms.push(safe(text.slice(0,-1))+'ing');
+ if(/^[a-z]{2,}y$/i.test(text))forms.push(safe(text.slice(0,-1))+'ie[ds]');
+ const m=new RegExp(`(^|[^A-Za-z])(${forms.join('|')})(?![A-Za-z])`,'i').exec(sentence);
  if(!m)return esc(sentence);
  const at=m.index+m[1].length;
  return esc(sentence.slice(0,at))+`<mark>${esc(m[2])}</mark>`+esc(sentence.slice(at+m[2].length));
