@@ -12,7 +12,7 @@ signature|Two signatures are required on checks over ten thousand dollars.|金�
 originally|The meeting was originally scheduled for Tuesday morning.|會議原本排在週二上午。|initially=最初;at first=起初||original=adj. 原本的;origin=n. 起源;originality=n. 獨創性|as originally planned=按照原定計畫|
 direction|I think we are driving in the wrong direction.|我覺得我們開錯方向了。|guidance=指導;course=方向||direct=v./adj. 指示；直接的;director=n. 主管；導演;directional=adj. 方向的|give directions=指路;sense of direction=方向感|in the direction of=朝…的方向;under the direction of=在…的指導下
 initially|Initially, the buyers offered much less than the asking price.|起初，買方開出的價格遠低於賣價。|originally=原本;at first=起初|eventually=最終;ultimately=最後|initial=adj./n. 最初的；首字母;initiate=v. 開始；發起||
-expire|My gym membership expires at the end of June.|我的健身房會籍在六月底到期。|run out=到期;lapse=失效|renew=更新；續期|expiration=n. 到期;expired=adj. 過期的;expiry=n. 期滿|expire automatically=自動失效|
+expire|My gym membership expires at the end of June.|我的健身房會籍在六月底到期。|run out=到期;lapse=失效||expiration=n. 到期;expired=adj. 過期的;expiry=n. 期滿|expire automatically=自動失效|
 collaborate|Engineers from three firms collaborated on the tunnel design.|三家公司的工程師共同設計了這條隧道。|cooperate=合作;work together=一起合作|compete=競爭|collaboration=n. 合作;collaborative=adj. 合作的;collaborator=n. 合作者|collaborate closely=密切合作|collaborate with=與…合作;collaborate on=合作進行
 dedicate|Dr. Wu has dedicated her life to improving rural health care.|吳醫師畢生致力於改善偏鄉醫療。|devote=奉獻||dedication=n. 奉獻;dedicated=adj. 專注投入的|dedicate one's life=奉獻一生|dedicate to=奉獻於；致力於
 revised|A revised schedule will be posted on the bulletin board today.|修訂後的時程表今天會貼在布告欄上。|amended=修正過的;updated=更新的|original=原本的|revise=v. 修訂;revision=n. 修訂|revised edition=修訂版;revised budget=修正後的預算|
@@ -116,7 +116,7 @@ the generation gap|Shared projects help bridge the generation gap in our office.
 have difficulty in|Older customers sometimes have difficulty in using the ticket machine.|年長的顧客有時不太會操作售票機。|have trouble=有困難||||
 in an attempt to|The café lowered its prices in an attempt to attract students.|這家咖啡館調降價格，試圖吸引學生上門。|in an effort to=努力要||||
 in appreciation of|We're offering a gift in appreciation of your continued support.|我們準備了一份禮物，感謝您長期以來的支持。|in gratitude for=以感謝||||
-in print|The cookbook has been in print for over thirty years.|這本食譜出版三十多年來從未絕版。|in publication=出版中|out of print=絕版|||
+in print|The cookbook has been in print for over thirty years.|這本食譜出版三十多年來從未絕版。||out of print=絕版|||
 in summary|In summary, the new route saves both time and fuel.|總而言之，新路線既省時又省油。|in conclusion=總之;to sum up=總而言之||||
 lifetime employment|Few companies still promise lifetime employment to new graduates.|如今已經很少有公司承諾讓社會新鮮人享有終身雇用。|||||
 low-income resident|The clinic provides free dental care to low-income residents.|這家診所為低收入居民提供免費牙科照護。|||||

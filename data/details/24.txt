@@ -51,7 +51,7 @@ lengthy|After a lengthy investigation, the airline changed its maintenance proce
 move around|The office has wheeled desks that are easy to move around.|辦公室的桌子附有輪子，很容易移來移去。|||||
 plan|The couple is planning a trip to Iceland for their anniversary.|這對夫妻正在計劃去冰島旅行慶祝結婚紀念日。|arrange=安排||planner=n. 規劃者;planning=n. 規劃|make a plan=制定計畫;floor plan=樓層平面圖|plan on=打算;plan for=為…做規劃
 point at|The guide pointed at a small window near the top of the tower.|導遊指著塔頂附近的一扇小窗戶。|||||
-scale|The factory will begin large-scale production once small-scale tests succeed.|小規模測試成功後，工廠便會開始大規模生產。|extent=規模;climb=攀登||scalable=adj. 可擴充的|on a large scale=大規模地;economies of scale=規模經濟;to scale=按比例|scale back=縮減;scale up=擴大規模
+scale|The scale of the construction project surprised many local residents.|這項建設工程的規模讓許多當地居民感到驚訝。|extent=規模;climb=攀登||scalable=adj. 可擴充的|on a large scale=大規模地;economies of scale=規模經濟;to scale=按比例|scale back=縮減;scale up=擴大規模
 scatter|The strong wind scattered papers all over the parking lot.|強風把文件吹得整個停車場都是。|disperse=使分散;strew=撒滿|gather=收集;collect=收集|scattered=adj. 零散的|scattered showers=零星陣雨|scatter A over B=把 A 撒在 B 上
 send out|We sent out two hundred invitations for the store opening.|我們為開幕活動寄出了兩百份邀請函。|distribute=分發||||send out A to B=把 A 寄發給 B
 yell|The foreman had to yell because the drills were so loud.|鑽孔機太吵了，工頭只好用吼的。|shout=大喊;scream=尖叫|whisper=低語|||yell at=對…吼叫
@@ -142,7 +142,7 @@ lingering|There are still lingering doubts about the safety of the bridge.|人�
 lose oneself in|On long flights, I like to lose myself in a good detective novel.|搭長途飛機時，我喜歡沉浸在精彩的偵探小說裡。|immerse oneself in=沉浸於;be absorbed in=全神貫注於||||
 perpetual|Residents near the airport complain about the perpetual noise.|機場附近的居民抱怨噪音沒完沒了。|constant=持續不斷的;continual=不斷的;everlasting=永久的|temporary=暫時的|perpetually=adv. 永久地；不斷地;perpetuate=v. 使持續;perpetuity=n. 永久||
 tolerant|This variety of rice is tolerant of both drought and salty soil.|這個品種的稻米既耐旱又耐鹽鹼土壤。|open-minded=心胸開闊的;forbearing=寬容的|intolerant=不寬容的|tolerate=v. 容忍;tolerance=n. 寬容；耐受性;tolerable=adj. 可忍受的||tolerant of=對…寬容；能耐受
-degrade|Sunlight will slowly degrade the plastic cover if it is left outdoors.|塑膠套若放在戶外，會因日曬而慢慢劣化。|demean=貶低;break down=分解|upgrade=提升|degradation=n. 惡化；降解;degrading=adj. 有辱人格的;degradable=adj. 可分解的|degrade into=惡化成|
+degrade|Sunlight will slowly degrade the plastic cover if it is left outdoors.|塑膠套若放在戶外，會因日曬而慢慢劣化。|demean=貶低;break down=分解||degradation=n. 惡化；降解;degrading=adj. 有辱人格的;degradable=adj. 可分解的|degrade into=惡化成|
 demote|The head chef was demoted to line cook after repeated complaints.|主廚因屢遭投訴而被降為一般廚師。|downgrade=降級|promote=升職|demotion=n. 降職||demote A to B=把 A 降為 B;demote A from B=把 A 從 B 降職
 deploy|The electric company deployed extra repair crews after the typhoon.|颱風過後，電力公司加派了維修人員。|station=部署||deployment=n. 部署;redeploy=v. 重新部署|deploy troops=部署軍隊;deploy resources=調度資源|deploy A to B=把 A 調派到 B
 dignitary|Streets were closed while foreign dignitaries attended the state funeral.|外國政要出席國葬期間，多條街道封閉。|VIP=貴賓;notable=名人||dignity=n. 尊嚴;dignified=adj. 莊重的|foreign dignitary=外國政要|

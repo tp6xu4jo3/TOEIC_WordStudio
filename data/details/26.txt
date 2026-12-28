@@ -1,8 +1,8 @@
 delinquent|The bank sends a reminder letter to customers whose accounts are delinquent.|銀行會寄催繳信給帳款拖欠的客戶。|overdue=逾期的||delinquency=n. 拖欠；違法行為|delinquent account=拖欠帳戶;juvenile delinquent=少年犯|delinquent in=拖欠；怠忽
-overdue|Your library books are two weeks overdue, so a small fine applies.|您借的書已逾期兩週，因此要繳一小筆罰款。|late=遲的;past due=逾期未付的|||overdue payment=逾期款項;overdue bill=逾期帳單;long overdue=早該進行的|
+overdue|Your library books are two weeks overdue, so a small fine applies.|您借的書已逾期兩週，因此要繳一小筆罰款。|late=遲的;past due=逾期未付的;delinquent=拖欠的|||overdue payment=逾期款項;overdue bill=逾期帳單;long overdue=早該進行的|
 regrettably|Regrettably, we cannot accept returns on items bought during the clearance sale.|很遺憾，清倉特賣期間購買的商品恕不接受退貨。|unfortunately=遺憾地；不幸地|fortunately=幸運地|regret=v./n. 遺憾；後悔;regrettable=adj. 令人遺憾的;regretful=adj. 感到遺憾的||
 balance|You can check the balance of your savings account on our mobile app.|您可以用我們的手機應用程式查詢儲蓄帳戶的餘額。|equilibrium=平衡|imbalance=不平衡|balanced=adj. 均衡的|account balance=帳戶餘額;outstanding balance=未付餘額;work-life balance=工作與生活的平衡|balance between=…之間的平衡
-deposit|The landlord will return your deposit once the apartment has been inspected.|公寓檢查完畢後，房東就會退還您的押金。|put in=存入|withdraw=提領|depositor=n. 存款人|security deposit=押金;deposit a check=存入支票;make a deposit=存款|deposit into=存入
+deposit|The landlord will return your deposit once the apartment has been inspected.|公寓檢查完畢後，房東就會退還您的押金。|put in=存入|withdraw=提領;withdrawal=提款|depositor=n. 存款人|security deposit=押金;deposit a check=存入支票;make a deposit=存款|deposit into=存入
 investigation|An investigation into the warehouse fire found that old wiring was to blame.|倉庫火災的調查發現，禍首是老舊的電線。|inquiry=調查;probe=調查||investigate=v. 調查;investigator=n. 調查員;investigative=adj. 調查的|under investigation=調查中;conduct an investigation=進行調查|investigation into=對…的調查
 account|To open an account, please bring two forms of identification.|開立帳戶時，請攜帶兩種身分證明文件。|explanation=說明||accountant=n. 會計師;accounting=n. 會計;accountable=adj. 應負責的|open an account=開戶;take into account=將…納入考量|account for=說明；占（比例）
 statement|According to this month's statement, you were charged twice for the same purchase.|根據這個月的對帳單，同一筆消費向您收了兩次錢。|declaration=聲明||state=v. 陳述;understatement=n. 輕描淡寫|bank statement=銀行對帳單;issue a statement=發表聲明;financial statement=財務報表|
@@ -19,7 +19,7 @@ lower|The central bank decided to lower interest rates to encourage borrowing.|�
 transaction|Each transaction is recorded automatically, so you can review your spending anytime.|每筆交易都會自動記錄，您可以隨時檢視自己的消費。|deal=交易||transact=v. 交易；處理（業務）|business transaction=商業交易;complete a transaction=完成交易|
 dissatisfaction|Long waiting times are the main cause of customer dissatisfaction.|等候時間過長是顧客不滿的主因。|discontent=不滿;displeasure=不悅|satisfaction=滿意|dissatisfied=adj. 不滿的;dissatisfy=v. 使不滿|express dissatisfaction=表達不滿;customer dissatisfaction=顧客不滿|dissatisfaction with=對…的不滿
 in common|The two founders have a lot in common, including a love of sailing.|兩位創辦人有許多共同點，其中之一就是熱愛帆船。||||have in common=有共同點|in common with=與…一樣
-interest|This account pays two percent interest on balances over ten thousand dollars.|這個帳戶餘額超過一萬元的部分可享百分之二的利息。|attract=吸引|bore=使厭煩|interested=adj. 感興趣的;interesting=adj. 有趣的|interest rate=利率;conflict of interest=利益衝突;pay interest=支付利息|interest in=對…的興趣
+interest|This account pays two percent interest on balances over ten thousand dollars.|這個帳戶餘額超過一萬元的部分可享百分之二的利息。|intrigue=引起…的興趣|bore=使厭煩|interested=adj. 感興趣的;interesting=adj. 有趣的|interest rate=利率;conflict of interest=利益衝突;pay interest=支付利息|interest in=對…的興趣
 reject|The loan officer may reject an application if any information is missing.|如果資料有缺漏，貸款專員可能會駁回申請。|turn down=拒絕;decline=婉拒|accept=接受;approve=核准|rejection=n. 拒絕|reject an offer=拒絕提議;reject a proposal=否決提案|
 relation|The study found a close relation between employee training and lower turnover.|研究發現，員工訓練與較低的離職率之間有密切關係。|connection=關聯;relationship=關係||relate=v. 使有關聯;related=adj. 相關的;relative=n./adj. 親戚；相對的|public relations=公共關係;customer relations=顧客關係;diplomatic relations=外交關係|relation between=…之間的關係;in relation to=關於
 tentatively|The awards banquet is tentatively scheduled for the last Friday in June.|頒獎晚宴暫定於六月最後一個星期五舉行。|provisionally=暫時地|definitely=確定地|tentative=adj. 暫定的；猶豫的|tentatively scheduled=暫定時間的;tentatively agree=初步同意|
@@ -128,7 +128,7 @@ requisition|Submit a requisition to the purchasing office if you need new equipm
 scrutinize|Auditors will scrutinize every payment made during the last quarter.|稽核人員將仔細審查上一季的每一筆付款。|examine=仔細檢查;inspect=檢查|overlook=忽略|scrutiny=n. 仔細審查|scrutinize a contract=仔細審閱合約|
 sustain|It will be hard to sustain such rapid growth in a weak economy.|在疲弱的經濟環境中，很難維持這麼快速的成長。|maintain=維持;support=支撐|discontinue=中止|sustainable=adj. 永續的；可持續的;sustainability=n. 永續性;sustained=adj. 持續的|sustain growth=維持成長;sustain damage=遭受損害|
 be held up|The shipment was held up at customs because a form was missing.|因為缺了一份表格，那批貨在海關被耽擱了。|be delayed=被延誤|||be held up at customs=卡在海關|
-crash|Save your work often in case the computer crashes.|請經常存檔，以防電腦當機。|collision=碰撞;collide=碰撞|||car crash=車禍;crash course=速成班;stock market crash=股市崩盤|crash into=撞上
+crash|Two delivery vans crashed at the icy intersection, but nobody was hurt.|兩輛送貨車在結冰的路口相撞，所幸無人受傷。|collision=碰撞;collide=碰撞|||car crash=車禍;crash course=速成班;stock market crash=股市崩盤|crash into=撞上
 make a withdrawal|You need your card and passbook to make a withdrawal at the counter.|臨櫃提款時，需要攜帶提款卡和存摺。|withdraw money=提款|make a deposit=存款|||make a withdrawal from=從…提款
 on loan|The sculpture in the lobby is on loan from the national museum.|大廳裡的那座雕塑是向國立博物館借來的。|||||on loan from=向…借來的;on loan to=出借給…
 overdrawn|My account was overdrawn after the rent and insurance were both charged.|房租和保險費都扣款後，我的帳戶就透支了。|||overdraw=v. 透支;overdraft=n. 透支（額）|overdrawn account=透支帳戶|

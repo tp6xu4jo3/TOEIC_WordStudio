@@ -22,7 +22,7 @@ object|Local residents objected to the plan for a nightclub on their street.|當
 coincidentally|Coincidentally, both candidates had worked for the same airline in Singapore.|巧的是，兩位應徵者都曾在新加坡的同一家航空公司工作。|by chance=碰巧|deliberately=故意地|coincide=v. 同時發生;coincidence=n. 巧合;coincidental=adj. 巧合的||
 crowded|The night market gets so crowded on weekends that you can hardly move.|夜市一到週末就擠得讓人幾乎動彈不得。|packed=擠滿的;jammed=擠滿的|empty=空的;deserted=空無一人的|crowd=n./v. 人群；擠滿|crowded street=擁擠的街道|crowded with=擠滿
 undergo|The old theater will undergo major renovations this winter.|這間老戲院今年冬天將進行大規模整修。|experience=經歷;go through=經歷|||undergo surgery=接受手術;undergo training=接受訓練;undergo a change=經歷變化|
-outcome|Both sides were satisfied with the outcome of the negotiations.|雙方都對談判的結果感到滿意。|result=結果|cause=原因||final outcome=最終結果|outcome of=…的結果
+outcome|Both sides were satisfied with the outcome of the negotiations.|雙方都對談判的結果感到滿意。|result=結果;consequence=後果|cause=原因||final outcome=最終結果|outcome of=…的結果
 narrowly|The delivery truck narrowly avoided hitting a parked motorcycle.|那輛貨車差一點就撞上一台停著的機車。|barely=勉強地||narrow=adj./v. 狹窄的；縮小;narrowness=n. 狹窄|narrowly avoid=險些發生；勉強避開;narrowly escape=僥倖逃過|
 differ|Holiday policies differ from one branch office to another.|各分公司的休假規定都不一樣。|vary=不同|agree=看法一致|difference=n. 差異;different=adj. 不同的;differently=adv. 不同地||differ from=與…不同;differ in=在…方面不同
 discuss|Let's discuss the design changes over lunch tomorrow.|我們明天邊吃午餐邊討論設計上的修改吧。|talk about=談論||discussion=n. 討論|discuss a problem=討論問題;discuss in detail=詳細討論|discuss A with B=與 B 討論 A
@@ -97,7 +97,7 @@ take part in|More than two hundred employees took part in the charity run.|有�
 visual aid|A simple chart is often the most effective visual aid in a talk.|演講時，簡單的圖表往往是最有效的視覺輔助工具。|||||
 conventional|The bakery uses conventional ovens rather than high-speed ones.|這家麵包店使用傳統烤箱，而非高速烤箱。|traditional=傳統的;standard=標準的|unconventional=非傳統的;innovative=創新的|convention=n. 慣例；大會;conventionally=adv. 傳統上|conventional wisdom=一般看法;conventional method=傳統方法|
 custom|It is the custom here to remove your shoes before entering a home.|這裡的習俗是進屋前要先脫鞋。|tradition=傳統||customary=adj. 習慣上的;customize=v. 客製化;customarily=adv. 習慣上|local custom=當地習俗;custom furniture=訂製家具|
-hold back|Heavy traffic held back the ambulance for nearly ten minutes.|嚴重塞車讓救護車耽擱了將近十分鐘。|restrain=克制；阻止||||hold back from=忍住不做
+hold back|Security guards held back the crowd until the doors opened.|保全人員攔住人群，直到大門開啟。|restrain=克制；阻止||||hold back from=忍住不做
 intense|The welders wear special suits to protect them from the intense heat.|焊接工穿著特殊防護衣來抵擋高溫。|extreme=極度的;fierce=激烈的|mild=溫和的;moderate=適度的|intensity=n. 強度;intensify=v. 加強;intensely=adv. 強烈地|intense competition=激烈的競爭;intense heat=酷熱|
 misprint|Due to a misprint, the flyer listed the sale price as $5 instead of $50.|由於印刷錯誤，傳單上把特價五十美元印成了五美元。|typo=打字錯誤||print=v./n. 印刷||misprint in=…中的印刷錯誤
 occupied|All the seats near the window were occupied, so we sat by the kitchen.|靠窗的座位都有人坐了，所以我們坐在廚房旁邊。|taken=有人坐的;in use=使用中的|vacant=空著的;unoccupied=未被占用的|occupy=v. 占用;occupant=n. 占用者；住戶;occupancy=n. 占用||occupied with=忙於
@@ -149,7 +149,7 @@ conversationally|The manual is written conversationally, as if a friend were hel
 eloquent|An eloquent appeal by the charity's founder brought in record donations.|慈善機構創辦人一番動人的呼籲，募得了破紀錄的捐款。|articulate=表達清晰的;expressive=富有表現力的|inarticulate=不善表達的|eloquence=n. 口才;eloquently=adv. 雄辯地|eloquent speaker=口才好的講者|
 faction|One faction of the party refused to support the tax reform.|該黨的其中一個派系拒絕支持稅制改革。|||factional=adj. 派系的|rival factions=對立的派系|faction within=…內部的派系
 illegible|The pharmacist called the doctor because the handwriting was illegible.|因為字跡難以辨認，藥師打電話給醫生確認。|unreadable=難以閱讀的|legible=清晰易讀的;readable=易讀的|illegibly=adv. 難以辨認地;illegibility=n. 難以辨認|illegible handwriting=潦草難辨的字跡|
-presumably|The lights are off, so the staff have presumably gone home.|燈都關了，想必員工都回家了。|probably=大概;supposedly=據推測||presume=v. 推測;presumable=adj. 可推測的;presumption=n. 推測||
+presumably|The lights are off, so the staff have presumably gone home.|燈都關了，想必員工都回家了。|probably=大概||presume=v. 推測;presumable=adj. 可推測的;presumption=n. 推測||
 abbreviate|The company name is usually abbreviated to three letters on invoices.|公司名稱在發票上通常縮寫成三個字母。|shorten=縮短|lengthen=加長;expand=擴充|abbreviation=n. 縮寫||abbreviate A to B=把 A 縮寫為 B
 abridgment|The publisher released an abridgment of the novel for younger readers.|出版社為年輕讀者推出了這本小說的節縮版。|condensation=縮寫本|expansion=擴充|abridge=v. 刪節;abridged=adj. 刪節的||abridgment of=…的節縮版
 coherent|The consultant turned our scattered ideas into a coherent business plan.|顧問把我們零散的想法整合成一份條理分明的商業計畫。|logical=合乎邏輯的;consistent=一致的|incoherent=不連貫的;illogical=不合邏輯的|coherence=n. 連貫性;coherently=adv. 連貫地|coherent argument=條理清楚的論點|

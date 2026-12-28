@@ -86,7 +86,8 @@ function makeLibrary(words){
   // 字族表未收錄、但題庫裡確實含有這個字的片語。
   if(/^[a-z'-]{3,}$/.test(en)&&!/^(介系詞|連接詞|代名詞|限定詞|冠詞)/.test(word.pos)){
    const known=new Set([...preps,...uses,...forms].map(x=>wordKey(x.word)));
-   for(const w of phrasesWith.get(en)||[])if(wordKey(w)!==card.key&&!known.has(wordKey(w)))uses.push({word:w});
+   const unrelated=global.WORDSTUDIO_UNRELATED_PHRASES?.[en]||[];
+   for(const w of phrasesWith.get(en)||[])if(wordKey(w)!==card.key&&!known.has(wordKey(w))&&!unrelated.includes(norm(w.en)))uses.push({word:w});
   }
   const result={forms:scoped(word,collapse(forms),true),preps:scoped(word,collapse(preps)),uses:scoped(word,collapse(uses))},detail=detailOf(card);
   append(result.forms,detail?.family);
@@ -101,13 +102,15 @@ function makeLibrary(words){
   });
   return result;
  }
+ // 題組與對照表只有英文；中文優先用本詞條補充資料中對應該義項的寫法，查無才列出詞庫的全部釋義。
+ const glossOf=(items,en,pos)=>items?.find(x=>norm(x.en)===norm(en))?.zh||zhOf(en,pos);
  function synonyms(card){
-  const word=card.entries[0],en=norm(word.en),pos=String(word.pos||'');
+  const known=detailOf(card)?.syn,word=card.entries[0],en=norm(word.en),pos=String(word.pos||'');
   const groups=(global.WORDSTUDIO_SYNONYMS||[]).filter(s=>{
    return s.answers.some(a=>norm(a)===en)&&(!E?.synFits||E.synFits(s,pos));
   }).map(s=>({context:(s.prompt.match(/「(.+?)」/)||[])[1]||'',note:s.note||'',
-   items:s.answers.filter(a=>norm(a)!==en).map(a=>({en:a,zh:zhOf(a,pos)}))}));
-  const more=[];append(more,detailOf(card)?.syn,groups.flatMap(g=>g.items));
+   items:s.answers.filter(a=>norm(a)!==en).map(a=>({en:a,zh:glossOf(known,a,pos)}))}));
+  const more=[];append(more,known,groups.flatMap(g=>g.items));
   return more.length?[...groups,{context:'',note:'',items:more}]:groups;
  }
  function antonyms(card){
@@ -117,9 +120,9 @@ function makeLibrary(words){
   let list=card.entries.flatMap(ask);
   if(!list.length)list=ask(card.entries[0].en); // 字庫若以英文字串查詢也相容
   const seen=new Set();
-  const word=card.entries[0];
-  const result=scoped(word,list.filter(x=>!seen.has(norm(x))&&seen.add(norm(x))).map(en=>({en,zh:zhOf(en,word.pos)})));
-  append(result,detailOf(card)?.ant);
+  const word=card.entries[0],known=detailOf(card)?.ant;
+  const result=scoped(word,list.filter(x=>!seen.has(norm(x))&&seen.add(norm(x))).map(en=>({en,zh:glossOf(known,en,word.pos)})));
+  append(result,known);
   return result;
  }
  return {related,synonyms,antonyms,example:card=>{const word=card.entries[0],old=examples[norm(word.en)]||null;return details?details.exampleFor(word,old):old;}};

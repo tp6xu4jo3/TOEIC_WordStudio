@@ -58,7 +58,7 @@ heat|The heat in the kitchen was so intense that the chefs took turns resting.|�
 homemade|The bakery is famous for its homemade strawberry jam.|這家麵包店以自製草莓果醬聞名。||store-bought=店裡買的||homemade bread=自製麵包|
 homeowner|Every homeowner on the street received a letter about the roadwork.|這條街上的每位屋主都收到了道路施工通知。||||homeowners insurance=住宅保險|
 inhabit|Rare birds inhabit the wetlands just outside the city.|稀有鳥類棲息在城市近郊的濕地。|live in=居住於;populate=居住於||inhabitant=n. 居民;inhabitable=adj. 適合居住的;uninhabited=adj. 無人居住的||
-lighten|Hiring two assistants should lighten the manager's workload.|雇用兩名助理應該能減輕經理的工作量。|ease=減輕;reduce=減少|increase=增加;darken=使變暗|light=adj./n. 輕的；光線|lighten the load=減輕負擔|lighten up=放輕鬆
+lighten|Hiring two assistants should lighten the manager's workload.|雇用兩名助理應該能減輕經理的工作量。|ease=減輕;reduce=減少|darken=使變暗|light=adj./n. 輕的；光線|lighten the load=減輕負擔|lighten up=放輕鬆
 neighbor|Our neighbor kindly collects the mail whenever we travel.|每次我們出門旅行，鄰居都好心幫忙收信。|||neighborhood=n. 鄰近地區；街坊;neighboring=adj. 鄰近的;neighborly=adj. 和睦友好的|a next-door neighbor=隔壁鄰居|
 urban|Urban residents tend to rely on public transportation more than others.|都市居民往往比其他人更依賴大眾運輸。|metropolitan=大都市的|rural=鄉村的|urbanize=v. 使都市化;urbanization=n. 都市化|urban planning=都市計畫;urban area=都會區|
 washing machine|Don't put this silk blouse in the washing machine.|別把這件絲質襯衫放進洗衣機。|washer=洗衣機||||
@@ -71,7 +71,7 @@ cupboard|The coffee mugs are in the cupboard above the sink.|咖啡杯放在水�
 cut the grass|My brother cuts the grass every other Sunday in summer.|夏天時，我弟弟每隔一週的星期日就會割草。|mow the lawn=修剪草坪||||
 dedication ceremony|The mayor gave a short speech at the library's dedication ceremony.|市長在圖書館的落成典禮上簡短致詞。||||hold a dedication ceremony=舉行落成典禮|
 doorway|Please don't leave boxes in the doorway; people might trip.|請不要把箱子放在門口，可能會有人絆倒。||||stand in the doorway=站在門口|
-dresser|She keeps her passport in the top drawer of the dresser.|她把護照放在衣櫃最上層的抽屜裡。|chest of drawers=抽屜櫃||||
+dresser|She keeps her passport in the top drawer of the dresser.|她把護照放在五斗櫃最上層的抽屜裡。|chest of drawers=五斗櫃||||
 emergency exit|Flight attendants pointed out the emergency exits before takeoff.|空服員在起飛前指出緊急出口的位置。|fire exit=逃生出口||||
 erect|The city will erect a statue in honor of the famous scientist.|該市將豎立一座雕像，向這位知名科學家致敬。|build=建造;put up=搭建|tear down=拆除|erection=n. 建造；豎立|stand erect=直立|
 every hour on the hour|Shuttle buses leave for the airport every hour on the hour.|機場接駁車每小時整點發車。|||||

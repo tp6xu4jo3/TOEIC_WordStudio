@@ -56,7 +56,7 @@ treat|Doctors treated the skier for a broken wrist.|醫師為那名滑雪者治�
 vision|Reading in poor light won't permanently harm your vision.|在昏暗的光線下閱讀，並不會永久損害視力。|eyesight=視力;sight=視力||visual=adj. 視覺的;visible=adj. 看得見的;visionary=adj./n. 有遠見的；有遠見的人|blurred vision=視線模糊|vision for=對…的願景
 workout|After a hard workout, drink plenty of water.|激烈運動過後，要多喝水。|exercise=運動|||a workout routine=固定健身菜單|
 beat|Our team beat last year's champions by a single point.|我們隊以一分之差擊敗了去年的冠軍。|defeat=擊敗|lose to=輸給|unbeaten=adj. 未嘗敗績的;unbeatable=adj. 無敵的|beat the deadline=趕在期限前完成|
-blink|A red light blinks when the battery is running low.|電池電量不足時，紅燈會閃爍。|flash=閃爍;wink=眨眼|||in the blink of an eye=一眨眼的工夫|blink at=對…眨眼
+blink|A red light blinks when the battery is running low.|電池電量不足時，紅燈會閃爍。|flash=閃爍|||in the blink of an eye=一眨眼的工夫|blink at=對…眨眼
 cure|Researchers are still searching for a cure for the common cold.|研究人員仍在尋找能治癒感冒的方法。|remedy=療法;heal=治癒||curable=adj. 可治癒的;incurable=adj. 無法治癒的|find a cure=找到療法|cure for=…的治療方法;cure of=治好…的（病）
 disease|The disease spreads mainly through contaminated food.|這種疾病主要透過受污染的食物傳播。|illness=疾病;sickness=疾病|health=健康|diseased=adj. 患病的|a rare disease=罕見疾病|
 healing|Keeping the cut clean will speed up healing.|保持傷口清潔能加速癒合。|recovery=復原||heal=v. 治癒；癒合;healer=n. 治療師|the healing process=癒合過程|
@@ -104,7 +104,7 @@ patiently|Dozens of people waited patiently outside the vaccination center.|數�
 recover|It took him almost a month to recover from the flu.|他花了將近一個月，流感才痊癒。|get better=好轉;regain=恢復|deteriorate=惡化|recovery=n. 康復；恢復;recoverable=adj. 可恢復的|recover losses=彌補損失|recover from=從…中康復
 resemble|The new tablets closely resemble candy, so keep them away from children.|這款新藥錠看起來很像糖果，所以請勿讓兒童拿到。|look like=看起來像|differ from=與…不同|resemblance=n. 相似|closely resemble=非常像|
 ultimately|Ultimately, the decision about surgery is up to the patient.|歸根結底，是否動手術要由病患自己決定。|eventually=最終;in the end=最後|initially=起初|ultimate=adj. 最終的|be ultimately responsible=負最終責任|
-urgently|The hospital urgently needs donors with type O blood.|醫院急需O型血的捐血者。|desperately=迫切地;immediately=立刻||urgent=adj. 緊急的;urgency=n. 緊急;urge=v./n. 催促；衝動|be urgently needed=迫切需要|
+urgently|The hospital urgently needs donors with type O blood.|醫院急需O型血的捐血者。|desperately=迫切地||urgent=adj. 緊急的;urgency=n. 緊急;urge=v./n. 催促；衝動|be urgently needed=迫切需要|
 visualize|Athletes often visualize the race before they step onto the track.|運動員上場前，常會先在腦中想像比賽的過程。|imagine=想像;picture=想像||visual=adj. 視覺的;visualization=n. 想像；視覺化;visually=adv. 視覺上|visualize success=想像成功的畫面|
 antibiotic|Finish the entire course of antibiotics, even if you feel better.|即使覺得好多了，也要把整個療程的抗生素吃完。||||take antibiotics=服用抗生素|
 asthma|Dust and cold air can make asthma worse.|灰塵和冷空氣都可能使氣喘惡化。|||asthmatic=adj./n. 氣喘的；氣喘患者|an asthma attack=氣喘發作|
@@ -134,7 +134,7 @@ pulse|The medic checked his pulse and called for a stretcher.|急救人員檢查
 robust|At eighty-two, my grandmother is still robust and hikes every weekend.|我奶奶高齡八十二歲，身體依然硬朗，每個週末都去健行。|sturdy=結實的;vigorous=強健的|frail=虛弱的;weak=虛弱的|robustly=adv. 強健地;robustness=n. 強健|robust growth=強勁成長|
 be on medication|Tell the dentist if you are on medication of any kind.|如果您正在服用任何藥物，請告知牙醫。|||||be on medication for=因…而服藥
 blurry|The words on the label look blurry without my glasses.|沒戴眼鏡時，標籤上的字看起來很模糊。|fuzzy=模糊的;unclear=不清楚的|sharp=清晰的;clear=清楚的|blur=v./n. 使模糊；模糊;blurred=adj. 模糊的|blurry vision=視線模糊|
-compressed|Divers breathe compressed air from tanks on their backs.|潛水員從背後的氣瓶吸取壓縮空氣。|condensed=壓縮的|expanded=擴大的|compress=v. 壓縮;compression=n. 壓縮;compressor=n. 壓縮機|compressed air=壓縮空氣;a compressed file=壓縮檔|
+compressed|Divers breathe compressed air from tanks on their backs.|潛水員從背後的氣瓶吸取壓縮空氣。|condensed=壓縮的|expanded=膨脹的|compress=v. 壓縮;compression=n. 壓縮;compressor=n. 壓縮機|compressed air=壓縮空氣;a compressed file=壓縮檔|
 get a prescription filled|You can get a prescription filled at the drugstore across the street.|你可以到對街的藥局依處方領藥。|||||
 have one's vision tested|Drivers over seventy must have their vision tested every three years.|七十歲以上的駕駛人每三年必須檢查一次視力。|have one's eyes examined=檢查眼睛||||
 milestone|Treating its millionth patient was a milestone for the clinic.|診治第一百萬名病患，是這家診所的里程碑。|landmark=里程碑|||reach a milestone=達到里程碑|milestone in=…的里程碑

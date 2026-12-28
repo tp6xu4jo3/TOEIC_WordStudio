@@ -28,7 +28,7 @@ prior|No prior cooking experience is needed for this class.|這堂課不需要�
 book|We should book a hotel near the convention center soon.|我們應該盡快預訂會議中心附近的飯店。|reserve=預訂|cancel=取消|booking=n. 預訂;booklet=n. 小冊子|book a flight=訂機票;fully booked=預訂額滿|
 amenity|The most popular amenity at the resort is the heated pool.|這座度假村最受歡迎的設施是溫水游泳池。|facility=設施|||hotel amenities=飯店設施;basic amenities=基本設施|
 belongings|Please take all your belongings when you leave the bus.|下車時請記得帶走所有隨身物品。|possessions=財物||belong=v. 屬於|personal belongings=個人物品|
-entirely|The menu is entirely vegetarian, even the burgers.|菜單全是素食，連漢堡也不例外。|completely=完全地;wholly=全然地|partly=部分地|entire=adj. 整個的;entirety=n. 全部|entirely different=完全不同;not entirely=不完全是|
+entirely|The menu is entirely vegetarian, even the burgers.|菜單全是素食，連漢堡也不例外。|completely=完全地;wholly=全然地;totally=完全地|partly=部分地|entire=adj. 整個的;entirety=n. 全部|entirely different=完全不同;not entirely=不完全是|
 ease|She carried four plates at once with ease.|她輕輕鬆鬆就能一次端四個盤子。|relieve=緩解;alleviate=減輕|difficulty=困難;aggravate=加重|easy=adj. 容易的;easily=adv. 容易地|ease the pain=減輕疼痛;ease of use=易用性|with ease=輕鬆地;at ease=自在
 ingredient|The secret ingredient in this sauce is a spoonful of coffee.|這款醬汁的祕密配方是一匙咖啡。|component=成分|||key ingredient=關鍵成分;fresh ingredients=新鮮食材|an ingredient in=…的成分
 sip|She sipped her hot chocolate slowly by the fire.|她在爐火旁慢慢啜飲熱巧克力。||gulp=大口喝||take a sip=啜飲一口|a sip of=一小口…;sip on=小口喝…
@@ -137,7 +137,7 @@ gourmet|The hotel shop sells gourmet chocolates made in Belgium.|飯店商店販
 grab a bite|Let's grab a bite before the movie starts.|電影開始前，我們先隨便吃點東西吧。|have a snack=吃點心|||grab a bite to eat=隨便吃點東西|
 help oneself to the food|Please help yourself to the food on the back table.|後面桌上的食物請自行取用。|||||
 meal pass|Conference attendees must show a meal pass at lunch.|參加會議者午餐時須出示餐券。|meal ticket=餐券||||
-pick up the check|My supervisor picked up the check for the whole team.|主管替整個團隊買了單。|foot the bill=付帳|split the bill=分攤帳單|||pick up the check for=替…買單
+pick up the check|My supervisor picked up the check for the whole team.|主管替整個團隊買了單。|foot the bill=付帳||||pick up the check for=替…買單
 preheat|Preheat the oven to 180 degrees before mixing the dough.|揉麵團之前，先將烤箱預熱至一百八十度。|||heat=v./n. 加熱；熱度;heater=n. 暖氣機|preheat the oven=預熱烤箱|preheat to=預熱至…
 scoop|He put two scoops of vanilla ice cream in the bowl.|他在碗裡放了兩球香草冰淇淋。|ladle=長柄勺；舀|||an ice cream scoop=冰淇淋勺;get the scoop=搶到獨家消息|a scoop of=一勺…;scoop up=舀起
 slurp|In Japan, it is acceptable to slurp your noodles.|在日本，吃麵發出聲音是可以接受的。||||slurp noodles=出聲吸麵|

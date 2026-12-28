@@ -28,7 +28,7 @@ separate|Please separate the plastic bottles from the paper waste.|請將塑膠�
 remarkable|The startup made remarkable progress in only eight months.|這家新創公司在短短八個月內就有驚人的進展。|extraordinary=非凡的;outstanding=傑出的|ordinary=普通的|remark=n./v. 評論;remarkably=adv. 非常地|remarkable progress=顯著進步;a remarkable achievement=非凡的成就|remarkable for=因…而引人注目
 handle|Our receptionist handles more than a hundred calls a day.|我們的接待人員一天要處理一百多通電話。|deal with=處理||handling=n. 處理；操作;handler=n. 處理者|handle with care=小心輕放;handle a complaint=處理投訴;door handle=門把|
 warehouse|The goods are stored in a warehouse near the harbor.|貨物存放在港口附近的倉庫。|depot=倉庫||warehousing=n. 倉儲|warehouse manager=倉庫經理|
-impose|The city will impose a fine on anyone who litters in the park.|任何人在公園亂丟垃圾，市政府都將處以罰款。||lift=解除|imposition=n. 強加；徵收|impose a tax=課稅;impose restrictions=施加限制|impose A on B=將A強加於B
+impose|The city will impose a fine on anyone who litters in the park.|任何人在公園亂丟垃圾，市政府都將處以罰款。||lift=解除;waive=免除|imposition=n. 強加；徵收|impose a tax=課稅;impose restrictions=施加限制|impose A on B=將A強加於B
 storage|The basement provides extra storage for old files.|地下室提供額外空間來存放舊檔案。|||store=v./n. 儲存；商店|storage space=儲物空間;storage room=儲藏室|in storage=存放中
 detach|Detach the lower part of the form and keep it for your records.|請撕下表格下半部自行留存。|separate=分開;remove=拆下|attach=連接；附上|detachment=n. 分離；超然;detachable=adj. 可拆卸的;detached=adj. 獨棟的；超然的||detach A from B=將A從B拆下
 envelope|She sealed the envelope and wrote "Confidential" on the front.|她封好信封，在正面寫上「機密」。|||envelop=v. 包住；籠罩|a sealed envelope=密封的信封;a self-addressed envelope=回郵信封|
@@ -39,7 +39,7 @@ incorrect|The invoice was returned because the total was incorrect.|這張發票
 oblige|The contract obliges the tenant to repair any damage.|合約規定房客有義務修復任何損壞。|require=要求;compel=強迫|exempt=免除|obligation=n. 義務;obligatory=adj. 義務的；強制的;obliging=adj. 樂於助人的|be obliged to do=有義務做…；不得不做…|
 step|The first step is to fill out an online application.|第一步是填寫線上申請表。|stage=階段|||step by step=逐步地;take steps=採取措施;watch your step=小心腳步|step on=踩到；踏上
 butcher's shop|He bought two pounds of beef at the butcher's shop on the corner.|他在街角的肉鋪買了兩磅牛肉。|||||
-cargo|The ship was carrying a cargo of coffee beans from Brazil.|那艘船載運著一批來自巴西的咖啡豆。|freight=貨物|||cargo ship=貨船;air cargo=航空貨運|a cargo of=一批（貨物）
+cargo|The ship was carrying a cargo of coffee beans from Brazil.|那艘船載運著一批來自巴西的咖啡豆。|freight=貨物;shipment=運送的貨物;consignment=託運的貨物|||cargo ship=貨船;air cargo=航空貨運|a cargo of=一批（貨物）
 clinic|The clinic offers free flu shots every October.|這家診所每年十月都提供免費流感疫苗接種。|||clinical=adj. 臨床的;clinician=n. 臨床醫師|a dental clinic=牙科診所|
 crate|Workers unloaded wooden crates of oranges from the truck.|工人從卡車上卸下一箱箱以木箱裝的柳橙。|||||a crate of=一箱…
 flow|Opening another lane improved the flow of traffic downtown.|多開放一條車道後，市中心的車流順暢多了。|stream=流；流動|||cash flow=現金流;traffic flow=車流|the flow of=…的流動;flow into=流入
@@ -59,7 +59,7 @@ venue|The hotel ballroom is a perfect venue for the awards ceremony.|飯店宴�
 weight|Shipping charges depend on the weight of the package.|運費取決於包裹的重量。|||weigh=v. 稱重；重達;weighty=adj. 沉重的；重大的|lose weight=減重;gain weight=變胖|
 barrier|Language can be a barrier for tourists in rural areas.|對前往鄉村地區的觀光客來說，語言可能是一道障礙。|obstacle=障礙;hurdle=障礙|||trade barrier=貿易壁壘;language barrier=語言障礙|a barrier to=…的障礙
 base|The film is based on a true story about a mountain guide.|這部電影是根據一位登山嚮導的真實故事改編的。|foundation=基礎;bottom=底部|top=頂部|basic=adj. 基本的;basis=n. 基礎；根據|customer base=顧客群;base salary=底薪|based on=以…為基礎；根據
-delay|Heavy fog delayed our departure by two hours.|濃霧使我們延後兩小時出發。|postpone=延期;put off=拖延|expedite=加快||a flight delay=班機延誤|a delay in=…的延遲;without delay=立即
+delay|Heavy fog delayed our departure by two hours.|濃霧使我們延後兩小時出發。|postpone=延期;put off=拖延;defer=延後|expedite=加快||a flight delay=班機延誤|a delay in=…的延遲;without delay=立即
 due date|Books returned after the due date are charged a small fee.|逾期歸還的書籍會酌收少許費用。|deadline=截止日期||||
 instructor|The yoga instructor shows beginners how to breathe properly.|瑜伽教練教初學者如何正確呼吸。|teacher=教師;coach=教練|student=學生|instruct=v. 教導；指示;instruction=n. 指示；教學;instructive=adj. 有教育意義的|a driving instructor=駕訓班教練|
 offload|The crew offloaded the containers as soon as the ship docked.|船一靠岸，工作人員就把貨櫃卸下來。|unload=卸下|load=裝載||offload cargo=卸貨|offload A onto B=將A推給B

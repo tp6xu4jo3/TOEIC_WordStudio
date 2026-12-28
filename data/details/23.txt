@@ -1,6 +1,6 @@
 host|Our branch in Taichung will host the regional sales conference this year.|今年的區域業務會議將由我們台中分公司主辦。|hold=舉辦|guest=賓客|hostess=n. 女主人|host an event=主辦活動;host country=主辦國;a host of=許多|
 annual|The company's annual picnic is always held on the last Sunday in May.|公司的年度野餐總是在五月的最後一個星期天舉行。|yearly=每年的||annually=adv. 每年|annual report=年度報告;annual income=年收入|
-purpose|The purpose of this survey is to learn how customers use our app.|這份問卷的目的是了解顧客如何使用我們的應用程式。|aim=目標;goal=目標||purposeful=adj. 有目的的;purposely=adv. 故意地|on purpose=故意;serve a purpose=有用處|purpose of=…的目的
+purpose|The purpose of this survey is to learn how customers use our app.|這份問卷的目的是了解顧客如何使用我們的應用程式。|aim=目標;goal=目標;objective=目標；目的||purposeful=adj. 有目的的;purposely=adv. 故意地|on purpose=故意;serve a purpose=有用處|purpose of=…的目的
 enroll|New hires can enroll in the health insurance plan during their first month.|新進員工可在到職第一個月內加入健康保險方案。|sign up=報名;register=註冊|withdraw=退出|enrollment=n. 註冊||enroll in=註冊；加入
 lecture|A retired diplomat gave a lecture on business customs in the Middle East.|一位退休外交官以中東的商業習俗為題發表了演講。|talk=演講||lecturer=n. 講師|give a lecture=發表演講;attend a lecture=聽演講|lecture on=關於…的演講
 participant|Each participant in the cooking class received an apron and a recipe book.|烹飪課的每位學員都拿到一件圍裙和一本食譜。|attendee=出席者||participate=v. 參與;participation=n. 參與|active participant=積極參與者|participant in=…的參加者
@@ -11,7 +11,7 @@ recommendation|On the chef's recommendation, we ordered the grilled sea bass.|�
 conference|Hotel rooms near the conference center sell out months in advance.|會議中心附近的飯店客房好幾個月前就會訂滿。|convention=大會||confer=v. 商議|press conference=記者會;hold a conference=舉行會議|conference on=關於…的會議
 schedule|The dentist's schedule is full until the end of the month.|那位牙醫的時間表到月底都排滿了。|timetable=時間表||reschedule=v. 重新安排|on schedule=按照進度;ahead of schedule=進度超前;behind schedule=進度落後|schedule A for B=把 A 安排在 B（時間）
 include|The room rate includes breakfast and use of the swimming pool.|房價包含早餐及游泳池的使用。|contain=包含;cover=涵蓋|exclude=排除;leave out=略去|inclusion=n. 包含;inclusive=adj. 包含在內的||include A in B=把 A 納入 B
-result|The test results will be mailed to your home within five days.|檢驗結果將在五天內寄到您府上。|outcome=結果|cause=原因|resulting=adj. 因而產生的;resultant=adj. 因此產生的|as a result=因此;final result=最終結果|result in=導致;result from=起因於
+result|The test results will be mailed to your home within five days.|檢驗結果將在五天內寄到您府上。|outcome=結果;consequence=後果|cause=原因|resulting=adj. 因而產生的;resultant=adj. 因此產生的|as a result=因此;final result=最終結果|result in=導致;result from=起因於
 register|Drivers must register their vehicles with the city before applying for a parking permit.|駕駛人必須先向市政府登記車輛，才能申請停車證。|enroll=註冊;sign up=報名||registration=n. 註冊;registered=adj. 已註冊的;registrar=n. 註冊主任|cash register=收銀機;registered mail=掛號郵件|register for=報名參加;register with=向…登記
 grateful|We are grateful to the volunteers who cleaned up the beach.|我們很感謝清理海灘的志工。|thankful=感謝的;appreciative=感激的|ungrateful=不知感恩的|gratefully=adv. 感激地;gratitude=n. 感激||grateful for=因…而感激;grateful to=感謝（某人）
 overtime|The warehouse crew worked overtime to ship the holiday orders.|倉庫人員加班出貨，以消化節慶訂單。|extra hours=額外工時|||work overtime=加班;overtime pay=加班費|

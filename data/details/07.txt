@@ -8,7 +8,7 @@ demand|Demand for electric scooters has doubled since fuel prices went up.|自�
 do one's utmost|We will do our utmost to deliver your wedding cake on time.|我們會盡全力準時送達您的結婚蛋糕。|do one's best=盡力||||
 expand|The coffee chain plans to expand into Vietnam and Thailand next year.|這家連鎖咖啡店計劃明年拓展到越南和泰國。|enlarge=擴大;broaden=拓寬|shrink=縮小;contract=收縮|expansion=n. 擴張;expansive=adj. 廣闊的;expandable=adj. 可擴充的|expand a business=擴展事業|expand into=拓展至
 advanced|Our clinic uses advanced imaging equipment to detect heart disease early.|我們診所使用先進的影像設備，及早發現心臟疾病。|sophisticated=精密的|basic=基礎的;outdated=過時的|advance=v./n. 前進；進步;advancement=n. 進步；晉升|advanced technology=先進技術;advanced course=進階課程|
-postpone|Heavy rain forced the organizers to postpone the marathon until October.|大雨迫使主辦單位將馬拉松延到十月舉行。|put off=延後;delay=延遲|advance=提前|postponement=n. 延期|postpone a meeting=延後會議|postpone until=延期至
+postpone|Heavy rain forced the organizers to postpone the marathon until October.|大雨迫使主辦單位將馬拉松延到十月舉行。|put off=延後;delay=延遲;defer=延後|advance=提前|postponement=n. 延期|postpone a meeting=延後會議|postpone until=延期至
 additional|There is no additional charge for wrapping your purchase as a gift.|禮品包裝不另外收費。|extra=額外的;further=進一步的||addition=n. 增加;add=v. 增加;additionally=adv. 此外|additional information=更多資訊;at no additional cost=不另收費|
 appreciate|I really appreciate your staying late to help me finish the report.|真的很感謝你留到這麼晚幫我完成報告。|value=重視||appreciation=n. 感謝；欣賞;appreciative=adj. 感激的;appreciable=adj. 可觀的|greatly appreciate=非常感激|
 demonstration|A chef gave a cooking demonstration in the kitchenware section.|一位主廚在廚具區進行烹飪示範。|presentation=展示||demonstrate=v. 示範；證明;demonstrator=n. 示範者|product demonstration=產品示範|demonstration of=…的示範
@@ -32,7 +32,7 @@ probable|The probable cause of the fire was a faulty heater.|這場火災的可�
 focus|This quarter we will focus on keeping our existing customers happy.|這一季我們將專注於讓現有顧客滿意。|concentrate=專注;emphasis=重點||focused=adj. 專注的;focal=adj. 焦點的|main focus=主要重點;out of focus=失焦的|focus on=專注於
 seasonal|The orchard hires seasonal workers to pick apples each fall.|這座果園每年秋天都會僱用季節性工人採收蘋果。||year-round=全年的|season=n. 季節;seasonally=adv. 季節性地;seasonable=adj. 合時節的|seasonal worker=季節性工人;seasonal fruit=當季水果|
 impact|The new highway had a huge impact on shops along the old road.|新公路對舊路沿線的商店造成了巨大衝擊。|effect=影響;influence=影響||impactful=adj. 影響力大的|have an impact=產生影響;environmental impact=環境影響|impact on=對…的影響
-comparison|A side-by-side comparison shows that this model uses less water.|並排比較後可以看出，這款機型用水較少。|contrast=對照||compare=v. 比較;comparable=adj. 可相比的;comparative=adj. 比較的|make a comparison=做比較;price comparison=比價|in comparison with=與…相比;comparison between=…之間的比較
+comparison|A side-by-side comparison shows that this model uses less water.|並排比較後可以看出，這款機型用水較少。|||compare=v. 比較;comparable=adj. 可相比的;comparative=adj. 比較的|make a comparison=做比較;price comparison=比價|in comparison with=與…相比;comparison between=…之間的比較
 gap|There is a wide gap between what customers want and what we offer.|顧客想要的和我們提供的之間有很大的落差。|disparity=差距|||bridge the gap=縮小差距;generation gap=代溝|gap between=…之間的差距;gap in=…的缺口
 mounting|Under mounting pressure from investors, the chairman stepped down.|在投資人日益增加的壓力下，董事長下台了。|growing=日益增長的;increasing=增加的|decreasing=減少的|mount=v. 增加；登上|mounting pressure=日益增加的壓力;mounting debts=不斷增加的債務|
 reflective|Road crews must wear reflective vests when working after dark.|道路施工人員天黑後工作必須穿反光背心。|thoughtful=深思的||reflect=v. 反射；反思;reflection=n. 倒影；反省;reflector=n. 反光板|reflective vest=反光背心|reflective of=反映出…的
@@ -136,9 +136,9 @@ at a stretch|The pilot is not allowed to fly for more than eight hours at a stre
 back up|Back up your files every evening in case the system crashes.|每天傍晚都要備份檔案，以防系統當機。|support=支持|||back up data=備份資料|
 focus group|A focus group of teenagers tested three flavors of the new soda.|由青少年組成的焦點團體試喝了新汽水的三種口味。|||||
 misleading|The label is misleading because the juice contains only five percent fruit.|這個標示會誤導人，因為這款果汁只含百分之五的果汁成分。|deceptive=騙人的|accurate=準確的|mislead=v. 誤導;misleadingly=adv. 誤導地|misleading advertising=不實廣告|
-capture|The photographer captured the moment the bride began to laugh.|攝影師捕捉到新娘笑出來的那一刻。|seize=奪取;catch=抓住|release=釋放|captive=n./adj. 俘虜；被俘的;captivity=n. 囚禁|capture attention=吸引注意;capture market share=搶占市占率|
+capture|The police captured the suspect near the train station last night.|警方昨晚在火車站附近捕獲了那名嫌犯。|seize=奪取;catch=抓住|release=釋放|captive=n./adj. 俘虜；被俘的;captivity=n. 囚禁|capture attention=吸引注意;capture market share=搶占市占率|
 consolidate|The firm consolidated its three warehouses into one large facility.|這家公司將三座倉庫合併成一座大型倉儲中心。|merge=合併;strengthen=鞏固|separate=分開;weaken=削弱|consolidation=n. 合併；鞏固;consolidated=adj. 合併的|consolidate debts=整合債務|consolidate A into B=將A合併成B
-contend|Farmers in this valley must contend with frost well into April.|這座山谷的農民一直到四月都還得對抗霜害。|assert=主張;struggle=奮鬥||contender=n. 競爭者;contention=n. 爭論；主張;contentious=adj. 有爭議的||contend with=應付；對抗;contend for=爭奪
+contend|Farmers in this valley must contend with frost well into April.|這座山谷的農民一直到四月都還得對抗霜害。|assert=主張;struggle=搏鬥；對抗||contender=n. 競爭者;contention=n. 爭論；主張;contentious=adj. 有爭議的||contend with=應付；對抗;contend for=爭奪
 gauge|A short quiz helps the instructor gauge each student's level.|簡短的測驗有助於講師評估每位學員的程度。|assess=評估;measure=測量|||fuel gauge=油量表;gauge customer interest=評估顧客興趣|
 momentum|The campaign gained momentum after a famous athlete joined it.|一位知名運動員加入後，這場活動聲勢大漲。|impetus=動力|||gain momentum=聲勢增強;lose momentum=失去動能|
 recognizable|The brand's green bottle is instantly recognizable around the globe.|這個品牌的綠色瓶子在世界各地都能讓人一眼認出。|identifiable=可辨認的|unrecognizable=無法辨認的|recognize=v. 認出；承認;recognition=n. 認出；認可;recognizably=adv. 可辨認地|instantly recognizable=一眼就能認出的|recognizable to=為…所能認出
@@ -151,14 +151,14 @@ endorsement|An endorsement from a tennis star helped the watch sell out.|一位�
 feasibility study|A feasibility study showed that the tunnel would be too expensive to build.|可行性研究顯示，興建這條隧道的成本過高。||||conduct a feasibility study=進行可行性研究|
 intervention|Quick intervention by the lifeguard saved the swimmer's life.|救生員及時介入，救了那位泳客一命。|interference=干涉|nonintervention=不干預|intervene=v. 介入;intervening=adj. 介於其間的|government intervention=政府干預|intervention in=對…的介入
 irretrievable|The fire caused an irretrievable loss of historical records.|這場大火造成史料無可挽回的損失。|irrecoverable=無法挽回的|retrievable=可取回的|retrieve=v. 取回;irretrievably=adv. 無法挽回地;retrieval=n. 取回；檢索|irretrievable loss=無法挽回的損失|
-jeopardize|One careless email could jeopardize the entire deal.|一封粗心的電子郵件就可能毀掉整筆交易。|endanger=危及;threaten=威脅|safeguard=保護|jeopardy=n. 危險|jeopardize safety=危害安全|
+jeopardize|One careless email could jeopardize the entire deal.|只要一封粗心的電子郵件，就可能危及整筆交易。|endanger=危及;threaten=威脅|safeguard=保護|jeopardy=n. 危險|jeopardize safety=危害安全|
 legible|Fill in the form in legible handwriting or type your answers.|請以清晰易讀的字跡填寫表格，或用打字作答。|readable=易讀的|illegible=難以辨認的|legibly=adv. 清晰易讀地;legibility=n. 易讀性|legible handwriting=清晰的字跡|legible to=對…而言清晰易讀
 lose ground|Paper maps have been losing ground to navigation apps.|紙本地圖的地位逐漸被導航應用程式取代。|fall behind=落後|gain ground=取得進展||lose ground to=輸給；被…超越|
 public profile|The award raised the young architect's public profile.|這個獎項提高了這位年輕建築師的知名度。|||||
 reputable|Always buy event tickets from a reputable dealer.|購買活動門票，務必找信譽良好的賣家。|respected=受敬重的;trustworthy=值得信賴的|disreputable=聲名狼藉的|reputation=n. 名聲;reputed=adj. 據說的;repute=n. 名聲|a reputable company=信譽良好的公司|
 set forth|The conditions for a refund are set forth on page two.|退款條件詳列於第二頁。|lay out=闡述;state=陳述||||
 set out|The hikers set out at dawn with enough water for two days.|登山客在黎明時分出發，帶了足夠兩天喝的水。|set off=出發;depart=出發||||set out for=動身前往
-setback|Losing the main sponsor was a serious setback for the festival.|失去主要贊助商，對這個節慶活動是一大打擊。|hindrance=阻礙;reversal=逆轉|breakthrough=突破||suffer a setback=遭遇挫折|setback for=對…的打擊
+setback|Losing the main sponsor was a serious setback for the festival.|失去主要贊助商，對這個節慶活動是一大打擊。|hindrance=阻礙;reversal=挫敗；逆境|breakthrough=突破||suffer a setback=遭遇挫折|setback for=對…的打擊
 take a stand against|Local shop owners took a stand against the plan to close the street.|當地店家挺身反對封街計畫。|stand up against=挺身反對|take a stand for=挺身支持|||
 underlying|Poor communication was the underlying cause of most of the delays.|溝通不良是大部分延誤的根本原因。|fundamental=根本的;root=根本的|superficial=表面的|underlie=v. 構成…的基礎|underlying cause=根本原因|
 vanish|My luggage vanished somewhere between Dubai and Rome.|我的行李在杜拜到羅馬途中不翼而飛。|disappear=消失|appear=出現;emerge=出現||vanish without a trace=消失得無影無蹤|vanish from=從…消失

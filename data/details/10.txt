@@ -117,7 +117,7 @@ a variety of|The garden center stocks a variety of herbs for home cooks.|這家�
 at a discounted price|Employees may buy returned appliances at a discounted price.|員工可以用折扣價購買退貨的家電。|at a reduced price=以優惠價|at full price=以原價|||
 by check|If you pay by check, write your account number on the back.|若以支票付款，請在背面寫上您的帳號。||||pay by check=以支票付款|
 by credit card|Tickets booked by phone must be paid for by credit card.|以電話訂購的票券必須用信用卡付款。||||pay by credit card=刷卡付款|
-by no means|This phone is by no means perfect, but its battery is excellent.|這款手機絕對稱不上完美，但電池續航力極佳。|not at all=一點也不|by all means=當然；務必|||
+by no means|This phone is by no means perfect, but its battery is excellent.|這款手機絕對稱不上完美，但電池續航力極佳。|not at all=一點也不||||
 extra charge|Gift wrapping is available at no extra charge during December.|十二月期間提供免費禮品包裝服務。|additional charge=額外費用;surcharge=附加費|||at no extra charge=不另收費|extra charge for=…的額外費用
 get in line|Please get in line behind the yellow rope to pay.|結帳請到黃色繩子後方排隊。|line up=排隊|cut in line=插隊|||
 give a discount|The clerk gave a discount because the box was slightly damaged.|由於盒子有點破損，店員給了折扣。|offer a discount=提供折扣|||give a student discount=提供學生折扣|give a discount on=對…打折
@@ -142,7 +142,7 @@ look different|The living room looks different now that the walls are white.|牆
 tailor|The travel agency can tailor a tour to your budget and interests.|這家旅行社可依您的預算和興趣量身規劃行程。|customize=客製化;adapt=使適應||tailored=adj. 量身訂做的|a tailor-made suit=訂製西裝|tailor to=依…量身打造
 wind a watch|My grandfather taught me how to wind a watch without damaging it.|爺爺教我如何上緊手錶發條而不弄壞它。|||||
 collectable|Early editions of the comic book have become highly collectable.|這套漫畫的早期版本已變得極具收藏價值。|||collect=v. 收集;collection=n. 收藏；收藏品;collector=n. 收藏家|collectable coins=有收藏價值的錢幣|
-conversely|Low prices attract buyers; conversely, high prices may drive them away.|低價能吸引買家；反之，高價可能會把他們嚇跑。|on the contrary=相反地|similarly=同樣地|converse=n./adj. 相反；相反的||
+conversely|Low prices attract buyers; conversely, high prices may drive them away.|低價能吸引買家；反之，高價可能會把他們嚇跑。||similarly=同樣地|converse=n./adj. 相反；相反的||
 dilute|Dilute the cleaning liquid with water before wiping the counter.|擦拭檯面前，請先將清潔劑加水稀釋。|water down=摻水稀釋;weaken=削弱|concentrate=濃縮|dilution=n. 稀釋|a dilute solution=稀釋溶液|dilute with=用…稀釋
 exposition|Robots that cook noodles drew large crowds at the technology exposition.|會煮麵的機器人在科技博覽會上吸引了大批人潮。|expo=博覽會;exhibition=展覽會|||an international exposition=國際博覽會|
 generic|Ask your pharmacist whether a cheaper generic drug is available.|請詢問藥師是否有較便宜的學名藥。|general=一般的|specific=特定的|generically=adv. 一般地|a generic drug=學名藥;a generic term=通稱|
@@ -152,11 +152,11 @@ observably|Sales were observably higher on days when we offered samples.|在我�
 predictably|Predictably, the umbrellas sold out within an hour of the downpour.|不出所料，大雨才下一個小時，雨傘就賣光了。|as expected=如預期|unexpectedly=出乎意料地;unpredictably=無法預料地|predict=v. 預測;predictable=adj. 可預測的;prediction=n. 預測||
 secondhand|I found this secondhand typewriter at a flea market.|我在跳蚤市場找到這台二手打字機。|used=二手的;pre-owned=二手的|brand-new=全新的||a secondhand bookstore=二手書店;secondhand smoke=二手菸|
 stylishly|The hotel lobby is stylishly decorated with modern art.|飯店大廳以現代藝術品布置得很有格調。|fashionably=時髦地;elegantly=優雅地||stylish=adj. 時尚的;style=n. 風格|stylishly dressed=穿著時髦的|
-at a substantial discount|Last year's skis are being sold at a substantial discount.|去年的滑雪板正以超低折扣出售。|at a deep discount=以大幅折扣||||
+at a substantial discount|Last year's skis are being sold at a substantial discount.|去年的滑雪板正以大幅折扣出售。|at a deep discount=以大幅折扣||||
 bargain over prices|Tourists enjoy bargaining over prices at the night market.|觀光客很享受在夜市討價還價的樂趣。|haggle over prices=討價還價||||
 embellish|The designer embellished the plain dress with tiny glass beads.|設計師用細小的玻璃珠點綴這件素面洋裝。|decorate=裝飾;adorn=裝飾||embellishment=n. 裝飾|embellish a story=為故事加油添醋|embellish with=用…裝飾
 embroider|The hotel's name is embroidered in gold thread on every towel.|每條毛巾上都用金線繡著飯店的名字。|stitch=縫；繡||embroidery=n. 刺繡|an embroidered handkerchief=繡花手帕|embroider with=繡上
-equivalent|One mile is roughly equivalent to 1.6 kilometers.|一英里大約等於1.6公里。|equal=相等的;comparable=相當的|different=不同的|equivalence=n. 相等;equivalently=adv. 相等地|or equivalent=或同等（學歷等）|equivalent to=等同於
+equivalent|One mile is roughly equivalent to 1.6 kilometers.|一英里大約等於1.6公里。|equal=相等的;comparable=相當的||equivalence=n. 相等;equivalently=adv. 相等地|or equivalent=或同等（學歷等）|equivalent to=等同於
 exhilarating|Riding the zip line over the valley was an exhilarating experience.|搭滑索飛越山谷，是一次令人振奮的體驗。|thrilling=令人興奮的;exciting=令人興奮的|boring=無聊的|exhilarate=v. 使振奮;exhilaration=n. 興奮;exhilarated=adj. 感到振奮的|an exhilarating ride=刺激暢快的乘坐體驗|
 exorbitant price|The airport café charges an exorbitant price for a small sandwich.|機場咖啡館的小小一個三明治竟然賣天價。||||at an exorbitant price=以高得離譜的價格|
 exquisite|The museum shop sells exquisite porcelain cups painted by hand.|博物館商店販售手工彩繪的精緻瓷杯。|delicate=精緻的;beautiful=美麗的|crude=粗糙的|exquisitely=adv. 精緻地|exquisite craftsmanship=精湛工藝|

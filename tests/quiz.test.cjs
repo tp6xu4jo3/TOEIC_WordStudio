@@ -240,13 +240,14 @@ async function openSite(blocked=()=>false){
  return {window,failed:[...failed],words:window.WORDSTUDIO_WORDS};
 }
 const plain=v=>JSON.parse(JSON.stringify(v));
+// 中文釋義可以校正，不列入比對。
 test('Day 1–4 的 id、row、標記、順序與學習紀錄鍵和搬移前完全相同',async()=>{
  const {words:loaded,failed}=await openSite();
  assert.deepEqual(failed,[]);assert.equal(loaded.length,5207);
  assert.deepEqual(plain(loaded.map(w=>w.id)),Array.from({length:5207},(_,i)=>i+1));
  const key=ctx.window.WordStudioPreferences.wordKey;
- const text=loaded.slice(0,824).map(w=>JSON.stringify([w.id,w.row,w.day,w.en,w.zh,w.type,w.pos,w.level,w.unfamiliar,w.note,key(w)])).join('\n');
- assert.equal(require('node:crypto').createHash('sha256').update(text).digest('hex'),'b730d38a462957918c62ad1450de0166578cbaa6c60fa4f4110d5788c2beea97');
+ const text=loaded.slice(0,824).map(w=>JSON.stringify([w.id,w.row,w.day,w.en,w.type,w.pos,w.level,w.unfamiliar,w.note,key(w)])).join('\n');
+ assert.equal(require('node:crypto').createHash('sha256').update(text).digest('hex'),'df0751f8a1ace232a48bc3569cb905fe1c54fab4b080e304c40e68170aae4f52');
 });
 test('Day 1–4 個別載入失敗時其他編號不變，重試後補回且不相撞',async()=>{
  let down=true;
@@ -314,6 +315,25 @@ test('單字卡：resume 履歷與繼續、ban、permit 的內容依詞性分開
  assert.deepEqual(view('permit','動詞').syn,['allow']);
  assert.ok(!view('forbid','動詞').antZh.includes('執照'));
  assert.deepEqual(view('access','動詞').phrases,['access the documents']);
+});
+test('單字卡：同反義字都有中文，並採用對應義項的中文；不混入意思無關的片語與衍生字',async()=>{
+ const {window,words:loaded}=await openSite(),L=window.WordCardLibrary,lib=L.makeLibrary(loaded),cards=L.makeCards(L.makeBook(loaded),new Set()),D=window.WordDetails;
+ for(const card of cards)for(const x of [...lib.antonyms(card),...lib.synonyms(card).flatMap(g=>g.items)]){
+  assert.ok(x.zh,card.entries[0].en+' → '+x.en+' 缺少中文');
+  const row=D.relationsFor(card.entries[0]),own=[...row.syn,...row.ant].find(i=>D.norm(i.en)===D.norm(x.en));
+  if(own)assert.equal(x.zh,own.zh,card.entries[0].en+' → '+x.en);
+ }
+ const card=en=>cards.find(c=>c.entries[0].en===en),ant=(en,x)=>lib.antonyms(card(en)).find(i=>i.en===x)?.zh;
+ assert.equal(ant('abstract','concrete'),'具體的');assert.equal(ant('international','domestic'),'國內的');assert.equal(ant('qualified','unqualified'),'不合格的');
+ const rel=en=>{const r=lib.related(card(en));return {uses:r.uses.map(x=>x.en),forms:r.forms.map(x=>x.en)};};
+ assert.ok(!rel('fair').uses.includes('job fair'));assert.ok(!rel('party').uses.includes('retirement party'));assert.ok(!rel('meet').uses.includes("meet one's flight"));
+ assert.ok(!rel('protect').forms.includes('self-defense'));assert.ok(!rel('dress').forms.includes('attire'));
+});
+test('複查刪除的同反義關係不會再出現在單字卡',async()=>{
+ const {window,words:loaded}=await openSite(),L=window.WordCardLibrary,lib=L.makeLibrary(loaded),cards=L.makeCards(L.makeBook(loaded),new Set());
+ const has=(kind,en,x)=>cards.filter(c=>c.entries[0].en===en).some(c=>(kind==='ant'?lib.antonyms(c):lib.synonyms(c).flatMap(g=>g.items)).some(i=>i.en===x));
+ for(const [en,x] of [['suspect','doubt'],['effectively','efficiently'],['compare','contrast'],['conversely','on the contrary'],['recyclable','reusable'],['blink','wink'],['engage','hire'],['condition','state']])assert.ok(!has('syn',en,x),en+' / '+x);
+ for(const [en,x] of [['remind','forget'],['laptop','desktop computer'],['equivalent','different'],['by all means','by no means'],['expire','renew'],['in spite of','because of'],['pointed','blunt']])assert.ok(!has('ant',en,x),en+' / '+x);
 });
 test('字典：resume 兩種意思不同組；同義題作答記在詞性相符的詞條',async()=>{
  const {window,words:loaded}=await openSite(),E=window.WordEngine;

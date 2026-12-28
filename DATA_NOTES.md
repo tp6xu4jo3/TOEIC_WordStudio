@@ -7,7 +7,7 @@
 | Day 1–4 | `data/days/01.json`–`04.json` | 原有個人題庫，共 824 筆（246、241、167、170） |
 | Day 5–30 | `data/days/05.json`–`30.json` | 參考 Lingoland 的 Hacker TOEIC 詞庫（繁體中文） |
 
-Day 1–4 保留原有詞性、中文意思、分級與搭配；拼法相同但詞性不同時分開顯示。每筆另有 `id`、`row`、`unfamiliar`（預設難字）與 `note`；`row` 是原題庫列號，部分詞條沒有列號，為 `null`。Day 3 的定位校驗點：核心第 1 項 `accustomed`、核心第 40 項 `concentrate`、800 分末項 `throw one's effort into`、900 分末項 `telecommute`。
+Day 1–4 保留原有詞性、分級與搭配，中文意思除 10 筆校正外照舊；拼法相同但詞性不同時分開顯示。每筆另有 `id`、`row`、`unfamiliar`（預設難字）與 `note`；`row` 是原題庫列號，部分詞條沒有列號，為 `null`。Day 3 的定位校驗點：核心第 1 項 `accustomed`、核心第 40 項 `concentrate`、800 分末項 `throw one's effort into`、900 分末項 `telecommute`。
 
 ## Day 5–30
 
@@ -41,10 +41,10 @@ Day 1–30 每個詞條的中英例句都在 `data/details/NN.txt`，相同拼�
 ## 字族、同反義詞與片語
 
 - 字族以 `data/families.js` 的明確對應建立，沒有列出的詞條獨立顯示。目前的對應以 Day 1–4 為主。
-- 同義字來自 `data/synonyms.js` 的語境題組，反義字來自 `data/antonyms.js` 的常見對照；兩者都不是完整的同反義詞典。
+- 同義字來自 `data/synonyms.js` 的語境題組，反義字來自 `data/antonyms.js` 的常見對照；兩者都不是完整的同反義詞典。單字卡顯示這些詞時，中文優先用該詞條在 `data/details` 中寫的義項，沒有才列出詞庫的全部釋義；因此多義字應同時寫進 `data/details`。
 - 各詞條的同義、反義、字族、片語與介系詞搭配也在 `data/details/NN.txt`，會與上述資料合併顯示，但不會改變字典的字族分組，也不用來出題。
 - 這些例句與關係由 AI（Claude）依語言知識撰寫，經格式檢查與抽樣複查，未逐筆對照權威詞典。沒有把握的關係留空。
-- 單字卡的「相關片語」除了字族對應，也會列出詞庫中含有該單字的片語。
+- 單字卡的「相關片語」除了字族對應，也會列出詞庫中含有該單字的片語；意思無關者（如 fair 與 job fair）列在 `data/homographs.js` 的 `WORDSTUDIO_UNRELATED_PHRASES` 排除。
 - 文法／介系詞題只使用 `data/grammar.js` 與 `data/enrichment.js` 已編輯的題目，不會從單字表任意挖空。
 
 ## 學習紀錄

@@ -44,7 +44,7 @@ achievement|Completing the project early was a major achievement.|提前完成�
 achiever|As a high achiever, Rosa set herself a new sales target every month.|羅莎是個表現出色的人，每個月都會為自己訂下新的銷售目標。|||achieve=v. 達成;achievement=n. 成就|high achiever=成就優異者|
 impressed|The client was impressed by our quick response.|我們的迅速回應讓客戶印象深刻。||unimpressed=不覺得了不起的|impress=v. 使印象深刻;impression=n. 印象;impressive=adj. 令人印象深刻的|deeply impressed=印象深刻|impressed by=對…印象深刻;impressed with=對…印象深刻
 impressive|Your résumé is impressive, especially your experience managing overseas projects.|您的履歷令人印象深刻，尤其是管理海外專案的經驗。|remarkable=了不起的;striking=引人注目的|unimpressive=平凡無奇的|impress=v. 使印象深刻;impression=n. 印象;impressively=adv. 令人印象深刻地|an impressive performance=出色的表現;an impressive record=亮眼的紀錄|
-excellent|She received excellent feedback from the customers.|她獲得顧客極佳的評價。|outstanding=傑出的;superb=極好的|poor=差的;terrible=糟糕的|excel=v. 表現卓越;excellence=n. 卓越;excellently=adv. 出色地|excellent service=優質服務;in excellent condition=狀況極佳|excellent at=擅長
+excellent|She received excellent feedback from the customers.|她獲得顧客極佳的評價。|outstanding=傑出的;superb=極好的;exceptional=傑出的|poor=差的;terrible=糟糕的|excel=v. 表現卓越;excellence=n. 卓越;excellently=adv. 出色地|excellent service=優質服務;in excellent condition=狀況極佳|excellent at=擅長
 eligible|Part-time employees may be eligible for certain benefits.|兼職員工可能有資格享有某些福利。|qualified=有資格的;entitled=有權利的|ineligible=沒有資格的|eligibility=n. 資格|an eligible employee=符合資格的員工|eligible for=有資格獲得
 eligibility|Please check your eligibility before applying for the program.|申請這項計畫前，請先確認自己是否符合資格。||ineligibility=無資格|eligible=adj. 有資格的|eligibility requirements=資格條件;eligibility criteria=資格標準|eligibility for=…的資格
 ineligible|Applications submitted after the deadline are ineligible.|逾期提交的申請不符合資格。|unqualified=不合格的|eligible=有資格的|ineligibility=n. 無資格||ineligible for=沒有資格獲得
@@ -56,11 +56,11 @@ associate|We associate this brand with reliable service.|我們把這個品牌�
 association|The seminar was organized in association with a local university.|這場研討會與當地大學合作舉辦。|organization=組織;partnership=合作關係||associate=v./n. 使有關聯；同事|a trade association=同業公會|association with=與…的關聯
 be associated with|This service is associated with our premium membership.|這項服務與我們的高級會員方案有關。|be connected with=與…有關||||
 in association with|The workshop was held in association with a trade group.|這場工作坊與商業團體合作舉辦。|in partnership with=與…合作||||
-condition|The equipment must be returned in good condition.|設備歸還時必須狀況良好。|term=條款；條件;state=狀態||conditional=adj. 有條件的;conditionally=adv. 有條件地|in good condition=狀況良好;working conditions=工作環境|on the condition that=在…條件下
+condition|One condition of the contract is that all payments be made within thirty days.|合約的其中一項條件是所有款項須在三十天內付清。|term=條款；條件||conditional=adj. 有條件的;conditionally=adv. 有條件地|in good condition=狀況良好;working conditions=工作環境|on the condition that=在…條件下
 employment|The company offers flexible employment arrangements.|這家公司提供彈性的僱用安排。|hiring=僱用|unemployment=失業|employ=v. 僱用;employee=n. 員工;employer=n. 雇主|full-time employment=全職工作;employment agency=職業介紹所|
 employ|The manufacturer employs over two hundred people.|這家製造商僱用了超過兩百人。|hire=僱用|dismiss=解雇|employment=n. 僱用;employee=n. 員工;employer=n. 雇主|employ workers=僱用員工;employ a method=採用某種方法|employ A as B=僱用A擔任B
 lay off|The shipyard had to lay off ninety workers when orders dried up.|訂單枯竭時，造船廠不得不裁掉九十名工人。|let go=解雇|hire=雇用;take on=聘用|layoff=n. 裁員|lay off workers=裁員|lay off from=從…裁掉
-dismiss|The company dismissed an accountant who had hidden serious errors.|公司解雇了一名隱瞞重大錯誤的會計。|fire=解雇;discharge=解雇;sack=開除|hire=雇用|dismissal=n. 解雇;dismissive=adj. 輕視的|dismiss a class=下課;dismiss an idea=不考慮某個想法|dismiss A from B=解除 A 的 B 職務
+dismiss|The company dismissed an accountant who had hidden serious errors.|公司解雇了一名隱瞞重大錯誤的會計。|fire=解雇;discharge=解雇;sack=開除|hire=雇用;employ=僱用|dismissal=n. 解雇;dismissive=adj. 輕視的|dismiss a class=下課;dismiss an idea=不考慮某個想法|dismiss A from B=解除 A 的 B 職務
 employee|Every employee received the updated handbook.|每位員工都收到更新版的員工手冊。|worker=員工;staff member=職員|employer=雇主|employ=v. 僱用;employment=n. 僱用|employee benefits=員工福利;a full-time employee=全職員工|
 employer|Applicants must provide a reference letter from a previous employer.|應徵者必須提供前雇主的推薦信。||employee=員工|employ=v. 雇用;employment=n. 就業;unemployed=adj. 失業的|a former employer=前雇主;a prospective employer=可能的雇主|
 unemployment|Unemployment rose slightly after the shipyard laid off 500 workers.|造船廠裁員500人後，失業率略微上升。|joblessness=失業|employment=就業|unemployed=adj. 失業的|the unemployment rate=失業率;unemployment benefits=失業救濟金|
@@ -76,14 +76,14 @@ familiarize|Take time to familiarize yourself with the new guidelines.|請花點
 unfamiliar|Drivers unfamiliar with the area often miss the turn to the airport.|不熟悉這一帶的駕駛人常常錯過通往機場的轉彎處。|unacquainted=不熟悉的;strange=陌生的|familiar=熟悉的|unfamiliarity=n. 不熟悉;familiarity=n. 熟悉;familiarize=v. 使熟悉|unfamiliar surroundings=陌生的環境|unfamiliar with=不熟悉…;unfamiliar to=對…來說陌生
 be familiar with|Are you familiar with the software we use for payroll?|你熟悉我們用來處理薪資的軟體嗎？|be acquainted with=熟悉|be unfamiliar with=不熟悉|||
 proficiency|The position requires proficiency in written English.|這個職位需要精通書面英文。|mastery=精通;competence=能力|incompetence=無能|proficient=adj. 精通的;proficiently=adv. 熟練地|language proficiency=語言能力;a proficiency test=能力測驗|proficiency in=精通…
-proficient|Applicants must be proficient in both English and Spanish.|應徵者必須精通英文和西班牙文。|skilled=熟練的;adept=擅長的|unskilled=不熟練的;incompetent=不能勝任的|proficiency=n. 精通;proficiently=adv. 熟練地|highly proficient=非常精通的|proficient in=精通;proficient at=擅長
+proficient|Applicants must be proficient in both English and Spanish.|應徵者必須精通英文和西班牙文。|skilled=熟練的;adept=擅長的|unskilled=不熟練的;incompetent=不能勝任的;inept=不熟練的|proficiency=n. 精通;proficiently=adv. 熟練地|highly proficient=非常精通的|proficient in=精通;proficient at=擅長
 prospective|We sent the brochure to prospective customers.|我們把小冊子寄給潛在顧客。|potential=潛在的||prospect=n. 前景；可能性|a prospective client=潛在客戶;a prospective employer=可能的雇主|
 prospect|Job prospects for skilled welders look excellent this year.|今年熟練焊工的就業前景看來一片大好。|outlook=前景;likelihood=可能性||prospective=adj. 預期的；潛在的|job prospects=就業前景;have good prospects=前景看好|prospect of=…的可能性
 appeal|Bright colors and simple designs appeal to younger customers.|鮮豔的色彩與簡單的設計很能吸引年輕顧客。|attract=吸引||appealing=adj. 有吸引力的|appeal for help=呼籲協助|appeal to=吸引；向…呼籲;appeal for=呼籲
-attract|The free tasting attracted a long line of curious shoppers.|免費試吃吸引了好奇的購物客大排長龍。|draw=吸引|repel=使排斥|attraction=n. 吸引力；景點;attractive=adj. 有吸引力的;attractively=adv. 吸引人地|attract attention=引起注意;attract customers=吸引顧客|be attracted to=受…吸引
+attract|The free tasting attracted a long line of curious shoppers.|免費試吃吸引了好奇的購物客大排長龍。|draw=吸引;appeal to=吸引|repel=使排斥|attraction=n. 吸引力；景點;attractive=adj. 有吸引力的;attractively=adv. 吸引人地|attract attention=引起注意;attract customers=吸引顧客|be attracted to=受…吸引
 appeal to|The updated package will appeal to business travelers.|更新後的包裝會吸引商務旅客。|attract=吸引||||
 specialize|This firm specializes in commercial property management.|這家公司專門從事商用不動產管理。|||special=adj. 特別的;specialist=n. 專家;specialization=n. 專業化||specialize in=專門從事
-apprehensive|The team was apprehensive about the tight deadline.|團隊對緊迫的期限感到擔憂。|anxious=焦慮的;uneasy=不安的|confident=有信心的|apprehension=n. 憂慮;apprehensively=adv. 憂慮地|feel apprehensive=感到擔憂|apprehensive about=對…感到擔憂
+apprehensive|The team was apprehensive about the tight deadline.|團隊對緊迫的期限感到擔憂。|anxious=焦慮的;uneasy=不安的;concerned=擔心的|confident=有信心的|apprehension=n. 憂慮;apprehensively=adv. 憂慮地|feel apprehensive=感到擔憂|apprehensive about=對…感到擔憂
 concerned|Residents are concerned that the airport expansion will bring more noise.|居民擔心機場擴建會帶來更多噪音。|worried=擔心的;anxious=焦慮的|unconcerned=不擔心的|concern=n./v. 擔憂;concerning=prep. 關於|as far as I'm concerned=就我而言;the parties concerned=相關各方|concerned about=擔心;concerned with=與…有關
 consultant|An external consultant reviewed the security procedures.|一位外部顧問審查了安全程序。|adviser=顧問||consult=v. 諮詢;consultation=n. 諮詢;consulting=n./adj. 顧問業；諮詢的|a management consultant=管理顧問|consultant to=…的顧問
 consult|Consult your doctor before taking this medicine with other drugs.|這種藥若要與其他藥物併用，請先諮詢醫師。|||consultant=n. 顧問;consultation=n. 諮詢;consulting=n./adj. 顧問業；諮詢的|consult a lawyer=諮詢律師;consult the manual=查閱手冊|consult with=與…商量
@@ -203,7 +203,7 @@ credential|The university verified the applicant's professional credentials.|大
 firsthand|She gained firsthand knowledge of warehouse operations.|她親身了解了倉庫的運作。|direct=直接的;directly=直接地|secondhand=二手的；間接地||firsthand experience=親身經驗;see firsthand=親眼看到|
 hiring committee|The hiring committee will interview the finalists.|招聘委員會將面試進入最後階段的人選。|||||
 not to mention|The delay was expensive, not to mention inconvenient.|這次延誤代價高昂，更別說造成的不便了。|let alone=更不用說||||
-on occasion|The company allows staff to work from home on occasion.|公司允許員工偶爾在家工作。|occasionally=偶爾;from time to time=有時|constantly=經常地|||
+on occasion|The company allows staff to work from home on occasion.|公司允許員工偶爾在家工作。|occasionally=偶爾;from time to time=有時|constantly=不斷地|||
 overqualified|The applicant was considered overqualified for the entry-level role.|就這個基層職務而言，這位應徵者被認為資歷過高。||underqualified=資歷不足的|qualify=v. 使有資格;qualification=n. 資格||overqualified for=就…而言資歷過高
 screening|All applications undergo an initial screening.|所有申請案都要經過初步篩選。|||screen=v./n. 篩選；螢幕|a security screening=安全檢查;an initial screening=初步篩選|screening of=對…的篩選
 lag|The department began to lag behind its quarterly targets.|這個部門開始落後於季度目標。|fall behind=落後|lead=領先||time lag=時間差;jet lag=時差|lag behind=落後於
@@ -214,7 +214,7 @@ questionably|The expense was questionably classified as a travel cost.|這筆費
 regularity|The manager praised the regularity of weekly reporting.|經理稱讚每週報告總能定期提交。|consistency=一致性|irregularity=不規則|regular=adj. 規律的;regularly=adv. 定期地||with regularity=規律地
 replenish|Please replenish the office supplies before Monday.|請在星期一前補充辦公室用品。|restock=補貨;refill=補滿|deplete=耗盡|replenishment=n. 補充|replenish supplies=補充用品|replenish A with B=用B補充A
 simplicity|The simplicity of the interface makes it easy to use.|介面簡單，所以很容易使用。||complexity=複雜|simple=adj. 簡單的;simplify=v. 簡化;simply=adv. 簡單地|for simplicity's sake=為求簡單|simplicity of=…的簡單
-stellar|The team received stellar reviews from its clients.|團隊獲得客戶極高的評價。|outstanding=傑出的;superb=極好的|mediocre=平庸的||a stellar performance=傑出的表現|
+stellar|The team received stellar reviews from its clients.|團隊獲得客戶極高的評價。|outstanding=傑出的;superb=極好的;exceptional=傑出的|mediocre=平庸的||a stellar performance=傑出的表現|
 versatile|The device is versatile enough for several tasks.|這個裝置用途廣泛，足以應付多項工作。|multipurpose=多用途的;adaptable=適應力強的|limited=有限的|versatility=n. 多功能；多才多藝|a versatile tool=多用途工具|
 adept|The technician is adept at identifying hardware problems.|這位技術人員擅長找出硬體問題。|skilled=熟練的;proficient=精通的|inept=笨拙的|adeptly=adv. 熟練地||adept at=擅長;adept in=精通
 against all odds|Against all odds, the team completed the project on time.|團隊克服重重困難，準時完成了專案。|||||
@@ -226,7 +226,7 @@ familiarize oneself with|New hires should familiarize themselves with the guidel
 increment|The company approved a small salary increment.|公司核准了小幅加薪。|increase=增加|decrease=減少|incremental=adj. 逐步增加的;incrementally=adv. 逐步地|a salary increment=加薪|in increments of=以…為單位遞增
 interpersonal skills|Strong interpersonal skills are essential for this role.|良好的人際交往能力對這個職務至關重要。|people skills=待人處事的能力||||
 mindful|Please be mindful of colleagues working in shared spaces.|請留意在共用空間工作的同事。|aware=意識到的;attentive=留心的|oblivious=未察覺的;unmindful=不留意的|mindfully=adv. 留意地;mindfulness=n. 留心；正念|be mindful that=留意到…|mindful of=留意
-preeminent|A preeminent specialist will lead the discussion.|一位卓越的專家將主持討論。|leading=首要的;distinguished=傑出的|obscure=沒沒無聞的|preeminence=n. 卓越;preeminently=adv. 卓越地|a preeminent expert=頂尖專家|preeminent in=在…領域居首位
+preeminent|A preeminent specialist will lead the discussion.|一位卓越的專家將主持討論。|leading=首要的;distinguished=傑出的;exceptional=傑出的|obscure=沒沒無聞的|preeminence=n. 卓越;preeminently=adv. 卓越地|a preeminent expert=頂尖專家|preeminent in=在…領域居首位
 preliminary|The preliminary results will be released on Friday.|初步結果將於星期五公布。|initial=初步的|final=最終的|preliminarily=adv. 初步地|a preliminary report=初步報告;a preliminary interview=初試|preliminary to=在…之前的
 probationer|Each probationer receives additional training and feedback.|每位試用期員工都會獲得額外的訓練與意見回饋。|||probation=n. 試用期;probationary=adj. 試用的||
 sternly|The supervisor spoke sternly about repeated safety violations.|主管嚴厲地談到一再發生的安全違規。|severely=嚴厲地;strictly=嚴格地|gently=溫和地|stern=adj. 嚴厲的;sternness=n. 嚴厲|sternly warn=嚴厲警告|

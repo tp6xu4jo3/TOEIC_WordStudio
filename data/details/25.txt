@@ -59,7 +59,7 @@ wash the car|My brother earned some pocket money by offering to wash the car eve
 wheel|One wheel on this suitcase is loose, so it is hard to pull.|這個行李箱有個輪子鬆了，所以很難拉。|||wheelchair=n. 輪椅;wheelbarrow=n. 手推車|front wheel=前輪;behind the wheel=開車；在駕駛座上|
 access to|Only senior accountants have access to the payroll files.|只有資深會計人員有權存取薪資檔案。||||have access to=可以使用；有權進入;gain access to=取得…的使用權;easy access to=便於前往|
 cite|The report cites three recent surveys as evidence of growing demand.|報告引用了三項近期調查，證明需求正在成長。|quote=引用;mention=提及||citation=n. 引文；引用|cite an example=舉例;cite a source=引述來源|cite A as B=舉出A作為B
-hood|The mechanic lifted the hood and found a leak in the hose.|技師掀開引擎蓋，發現軟管有漏。|||hooded=adj. 連帽的|under the hood=在引擎蓋下|
+hood|The mechanic lifted the hood and found a leak in the hose.|技師掀開引擎蓋，發現有條軟管在滲漏。|||hooded=adj. 連帽的|under the hood=在引擎蓋下|
 inside|Because of the rain, the reception was held inside the main hall.|由於下雨，歡迎會改在大廳內舉行。|interior=內部；內部的;indoors=在室內|outside=外面；在外面|insider=n. 內部人士|inside out=裡外翻轉；徹底地;inside information=內線消息|
 route|Our drivers use an app to find the fastest route to each customer.|我們的司機用應用程式找出前往每位客戶的最快路線。|way=路線|||scenic route=風景路線;bus route=公車路線;en route=在途中|route to=前往…的路線;route from=從…出發的路線
 sharp|The meeting starts at nine o'clock sharp, so please do not be late.|會議九點整開始，請勿遲到。|steep=急劇的;keen=銳利的|blunt=鈍的;dull=鈍的;gradual=逐漸的|sharply=adv. 急劇地;sharpen=v. 削尖；磨利;sharpness=n. 銳利|sharp increase=急劇增加;sharp knife=鋒利的刀子|

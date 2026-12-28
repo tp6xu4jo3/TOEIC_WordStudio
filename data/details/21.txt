@@ -57,7 +57,7 @@ correctly|If the software is installed correctly, a green icon will appear.|如�
 expressly|These gloves were designed expressly for handling hot glass.|這款手套是專為處理高溫玻璃而設計的。|specifically=特地;explicitly=明確地|implicitly=含蓄地|express=v./adj. 表達；明確的;expression=n. 表達|expressly forbid=明文禁止;expressly state=明確說明|expressly for=專門為…
 fever|Stay home and rest if you have a fever or a cough.|如果有發燒或咳嗽，請留在家裡休息。|high temperature=發燒||feverish=adj. 發燒的；狂熱的;feverishly=adv. 狂熱地|have a fever=發燒;run a fever=發燒;hay fever=花粉症|
 founder|The founder of the bakery still bakes bread there every morning.|這家烘焙坊的創辦人至今仍每天早上在店裡烤麵包。|creator=創立者;originator=創始人||found=v. 創立;foundation=n. 基礎；基金會;founding=adj. 創始的|founder and CEO=創辦人兼執行長|founder of=…的創辦人
-in spite of|In spite of the high price, the tickets sold out within minutes.|儘管票價高昂，門票還是在幾分鐘內就賣光了。|despite=儘管;regardless of=不顧|because of=因為||in spite of the fact that=儘管…的事實|
+in spite of|In spite of the high price, the tickets sold out within minutes.|儘管票價高昂，門票還是在幾分鐘內就賣光了。|despite=儘管;regardless of=不顧|||in spite of the fact that=儘管…的事實|
 individual|Each chocolate comes in an individual wrapper to keep it fresh.|每顆巧克力都有單獨包裝，以保持新鮮。|separate=單獨的;person=個人|collective=集體的;group=團體|individually=adv. 個別地;individuality=n. 個性;individualize=v. 使個人化|individual needs=個別需求;individual attention=個別關照|
 ironing|The hotel's laundry service includes washing, ironing, and folding.|這家飯店的洗衣服務包括清洗、熨燙和摺疊。|pressing=熨燙||iron=v./n. 熨燙；熨斗;ironed=adj. 燙過的|do the ironing=燙衣服;an ironing board=燙衣板|
 minor|The technician fixed a minor problem with the projector in five minutes.|技術人員花五分鐘就修好了投影機的小毛病。|small=小的;insignificant=不重要的|major=主要的；重大的;adult=成年人|minority=n. 少數|a minor injury=輕傷;minor changes=小幅修改|minor in=副修…
@@ -91,7 +91,7 @@ anticipated|The highly anticipated phone goes on sale at midnight.|這款備受�
 disguise|The shop owner disguised himself as a customer to observe the service.|店主喬裝成顧客，觀察店裡的服務情形。|mask=掩飾;camouflage=偽裝|reveal=顯露|disguised=adj. 偽裝的|a blessing in disguise=因禍得福;disguise the fact=掩蓋事實|disguise as=偽裝成…;in disguise=喬裝的
 go through|All new recruits must go through two weeks of safety training.|所有新進人員都必須接受為期兩週的安全訓練。|undergo=經歷;experience=經歷|||go through customs=通過海關;go through a difficult time=度過艱難時期|go through with=完成（原定計畫）
 incline|The hotel shuttle struggled to climb the steep incline in the snow.|飯店接駁車在雪地裡吃力地爬上陡坡。|slope=斜坡;lean=傾斜||inclined=adj. 傾向於…的；傾斜的;inclination=n. 傾向|a steep incline=陡坡;incline one's head=低頭|incline toward=傾向於…
-indefinitely|The outdoor market has been postponed indefinitely because of road repairs.|由於道路維修，戶外市集無限期延後舉辦。|endlessly=無止境地||indefinite=adj. 無限期的；不明確的;definite=adj. 明確的|postpone indefinitely=無限期延後;last indefinitely=無限期持續|
+indefinitely|The outdoor market has been postponed indefinitely because of road repairs.|由於道路維修，戶外市集無限期延後舉辦。|||indefinite=adj. 無限期的；不明確的;definite=adj. 明確的|postpone indefinitely=無限期延後;last indefinitely=無限期持續|
 innovation|The folding bicycle was a clever innovation for city commuters.|對都市通勤族來說，折疊式自行車是一項巧妙的創新。|invention=發明;novelty=新奇事物||innovate=v. 創新;innovative=adj. 創新的;innovator=n. 創新者|technological innovation=技術創新;encourage innovation=鼓勵創新|innovation in=…方面的創新
 outdated|The clinic replaced its outdated computers over the holiday weekend.|這間診所趁連假汰換了老舊的電腦。|obsolete=淘汰的;old-fashioned=過時的|modern=現代的;up-to-date=最新的||outdated equipment=老舊設備;outdated information=過時的資訊|
 perspective|The visiting designer offered a fresh perspective on our packaging.|這位來訪的設計師針對我們的包裝提出了全新觀點。|viewpoint=觀點;point of view=觀點|||from a different perspective=從不同的觀點;a fresh perspective=全新的觀點;put things in perspective=客觀看待事情|perspective on=對…的看法
@@ -124,7 +124,7 @@ outreach|The library's outreach program brings books to elderly residents at hom
 oversized|Oversized luggage must be taken to a separate counter.|超大件行李必須拿到另外的櫃檯託運。|extra-large=特大的|undersized=尺寸過小的|size=n. 尺寸|oversized baggage=超大行李;an oversized sweater=寬版毛衣|
 overstaffed|The branch was overstaffed, so three clerks were transferred elsewhere.|這家分行人力過剩，因此有三名行員被調往別處。||understaffed=人手不足的|staff=n./v. 員工；配備人員;staffing=n. 人員配置;overstaffing=n. 人員過剩|an overstaffed department=人力過剩的部門|
 rashly|He rashly signed the lease without reading the final page.|他沒看最後一頁，就貿然簽下租約。|recklessly=魯莽地;hastily=倉促地|cautiously=謹慎地;carefully=小心地|rash=adj. 魯莽的;rashness=n. 魯莽|act rashly=魯莽行事|
-regional|The regional office handles orders from all of southern Europe.|這間區域辦事處處理南歐各地的訂單。|local=地方的|national=全國的|region=n. 地區;regionally=adv. 地區性地;regionalism=n. 地方主義|a regional manager=區經理;regional cuisine=地方料理|
+regional|The regional office handles orders from all of southern Europe.|這間區域辦事處處理南歐各地的訂單。|local=地方的||region=n. 地區;regionally=adv. 地區性地;regionalism=n. 地方主義|a regional manager=區經理;regional cuisine=地方料理|
 rule out|Engineers have ruled out a power failure as the cause of the shutdown.|工程師已排除停電是造成停機的原因。|exclude=排除;eliminate=消除|include=納入||rule out the possibility=排除可能性|
 scholar|A scholar from Kyoto University will give a lecture on ancient trade routes.|一位來自京都大學的學者將就古代貿易路線發表演講。|academic=學者||scholarly=adj. 學術的;scholarship=n. 獎學金；學術成就;scholastic=adj. 學業的|a visiting scholar=訪問學者;a legal scholar=法律學者|scholar of=研究…的學者
 spotless|The kitchen was spotless when the health inspector arrived.|衛生稽查員到場時，廚房一塵不染。|immaculate=潔淨無瑕的;pristine=潔淨的|dirty=骯髒的;filthy=汙穢的|spot=n. 汙點;spotlessly=adv. 一塵不染地|a spotless record=清白的紀錄;a spotless kitchen=一塵不染的廚房|

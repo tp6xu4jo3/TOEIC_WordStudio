@@ -61,7 +61,7 @@ prohibition|The prohibition on smoking applies to every company vehicle.|禁菸�
 forbid|Hospital rules forbid visitors to use flash photography.|醫院規定禁止訪客使用閃光燈拍照。|prohibit=禁止;ban=禁止|permit=允許;allow=允許|forbidden=adj. 被禁止的;forbidding=adj. 令人生畏的|forbid A to do=禁止A做…|forbid A from doing=禁止A做…
 prohibit A from -ing|The policy prohibits employees from disclosing client information.|這項政策禁止員工透露客戶資訊。|ban A from -ing=禁止A做…;prevent A from -ing=阻止A做…|allow A to do=允許A做…|||
 restrict|The administrator will restrict access during the system upgrade.|系統升級期間，管理員將限制存取。|limit=限制||restriction=n. 限制;restrictive=adj. 限制性的;restricted=adj. 受限制的|restrict access=限制進入；限制存取|restrict A to B=將A限制在B
-restrictive|The restrictive deadline left little time for additional revisions.|嚴苛的期限讓人沒有多少時間再作修改。|limiting=限制性的||restrict=v. 限制;restriction=n. 限制;restrictively=adv. 限制性地|restrictive rules=限制性的規定|
+restrictive|The contract contains restrictive terms that limit where we can sell the product.|合約含有限制性條款，限定我們可以銷售產品的地區。|limiting=限制性的||restrict=v. 限制;restriction=n. 限制;restrictively=adv. 限制性地|restrictive rules=限制性的規定|
 restriction|The new restriction applies only to international deliveries.|新的限制只適用於國際配送。|limitation=限制;constraint=約束|freedom=自由|restrict=v. 限制;restrictive=adj. 限制性的;restricted=adj. 受限制的|travel restrictions=旅行限制;without restriction=不受限制地|restriction on=對…的限制
 restrict A to B|The supervisor will restrict access to the storage room to trained staff.|主管將只允許受過訓練的員工進入儲藏室。|limit A to B=將A限制在B||||
 restricted area|Visitors must wear identification badges in a restricted area.|訪客在管制區內必須佩戴識別證。|off-limits area=禁止進入的區域||||
@@ -114,7 +114,7 @@ strict approach to|The organization takes a strict approach to protecting custom
 negative feedback|The team used negative feedback to improve its booking process.|團隊利用負面意見改善了預訂流程。||positive feedback=正面的意見|||
 alert|The security system will alert staff if a door is left unlocked.|若有門未上鎖，保全系統會通知員工。|warn=警告;watchful=警覺的|inattentive=不留意的|alertness=n. 警覺|stay alert=保持警覺|alert A to B=提醒A注意B;alert to=對…有所警覺
 warn|The supervisor will warn employees about the scheduled power outage.|主管會提醒員工注意預定的停電。|caution=警告;alert=警示||warning=n. 警告||warn A about B=警告A注意B;warn A of B=警告A有B;warn against=告誡不要
-pointed|The reviewer raised a pointed question about the project's cost.|評審對專案成本提出了尖銳的問題。|sharp=尖銳的;direct=直接的|blunt=鈍的|point=n./v. 重點；指向;pointedly=adv. 尖銳地|a pointed remark=尖銳的評論|
+pointed|The reviewer raised a pointed question about the project's cost.|評審對專案成本提出了尖銳的問題。|sharp=尖銳的;direct=直接的||point=n./v. 重點；指向;pointedly=adv. 尖銳地|a pointed remark=尖銳的評論|
 reprimand|The manager may reprimand staff members who repeatedly disregard instructions.|經理可能會訓斥一再無視指示的員工。|rebuke=斥責;scold=責罵|praise=稱讚;commend=表揚||a written reprimand=書面申誡|reprimand A for B=因B訓斥A
 stiff|The vendor faces a stiff penalty for failing to meet its obligations.|這家廠商因未履行義務而面臨高額罰款。|rigid=僵硬的;harsh=嚴厲的|flexible=有彈性的;lenient=寬大的|stiffly=adv. 僵硬地;stiffen=v. 使變硬;stiffness=n. 僵硬|stiff competition=激烈的競爭;a stiff neck=脖子僵硬|
 refrain|Attendees should refrain from using mobile phones during the briefing.|簡報期間，與會者應避免使用手機。|abstain=戒除；避免||||refrain from=避免；克制
@@ -135,7 +135,7 @@ arrange|Could you arrange a meeting with the suppliers for Thursday?|你可以�
 make arrangements to do|We will make arrangements to collect the equipment tomorrow.|我們會安排明天去取回設備。|arrange to do=安排做…||||
 make arrangements for|The coordinator will make arrangements for the visiting speakers.|協調人員會為來訪的講者做好安排。|arrange for=為…做安排||||
 registration confirmation|A registration confirmation will be sent to your email address.|報名確認信將寄到您的電子郵件信箱。|||||
-form|Please complete the reimbursement form before Friday.|請在星期五前填寫費用核銷表。|type=種類;document=文件||formation=n. 形成|fill out a form=填寫表格;an order form=訂購單|a form of=一種…;in the form of=以…的形式
+form|Please complete the reimbursement form before Friday.|請在星期五前填寫費用核銷表。|type=種類||formation=n. 形成|fill out a form=填寫表格;an order form=訂購單|a form of=一種…;in the form of=以…的形式
 formation|The formation of the new team was announced at the meeting.|新團隊的成立已在會議上宣布。|creation=創立;establishment=成立|dissolution=解散|form=n./v. 形式；形成;formative=adj. 形成的||formation of=…的形成
 a form of identification|Visitors must present a form of identification at reception.|訪客必須在接待處出示一種身分證明文件。|||||
 detailed job description|The recruiter provided a detailed job description to each applicant.|招募人員向每位應徵者提供詳細的職務說明。|||||
@@ -158,7 +158,7 @@ bound|Both parties are bound by the terms of the signed contract.|雙方都受�
 put into effect|The board will put the revised policy into effect next month.|董事會將於下個月實施修訂後的政策。|implement=實施;carry out=執行||||
 effect|The new scheduling system had a positive effect on productivity.|新的排班系統對生產力有正面影響。|impact=影響;influence=影響;bring about=促成|cause=原因|effective=adj. 有效的;effectively=adv. 有效地;effectiveness=n. 效力|a positive effect=正面影響|effect on=對…的影響
 effective|Lemon juice is surprisingly effective at removing coffee stains.|檸檬汁去除咖啡漬的效果出奇地好。|efficacious=有效的|ineffective=無效的|effect=n. 效果；影響;effectively=adv. 有效地;effectiveness=n. 效力|effective immediately=即刻生效|effective against=對抗…有效
-effectively|The new filter effectively removes dust and pollen from the air.|新濾網能有效去除空氣中的灰塵與花粉。|efficiently=有效率地;successfully=成功地|ineffectively=無效地|effective=adj. 有效的;effectiveness=n. 有效性;effect=n. 效果|communicate effectively=有效溝通|
+effectively|The new filter effectively removes dust and pollen from the air.|新濾網能有效去除空氣中的灰塵與花粉。|successfully=成功地|ineffectively=無效地|effective=adj. 有效的;effectiveness=n. 有效性;effect=n. 效果|communicate effectively=有效溝通|
 in effect|The revised safety rules are now in effect at every branch.|修訂後的安全規則現已在各分店生效。|in force=生效中|no longer valid=不再有效|||
 come into effect|The new requirements will come into effect on January first.|新規定將於一月一日生效。|take effect=生效;go into effect=生效|expire=到期；失效|||
 take effect|The painkiller should take effect in about thirty minutes.|止痛藥大約三十分鐘後就會生效。|kick in=開始生效|wear off=逐漸失效|||
@@ -181,7 +181,7 @@ stand over|The supervisor did not stand over the trainee during the assessment.|
 under control|The maintenance team brought the electrical problem under control.|維修團隊控制住了電力問題。|in hand=在掌控中|out of control=失控||keep costs under control=控制成本|
 under the supervision of|The intern will work under the supervision of a senior accountant.|實習生將在資深會計師的監督下工作。|under the direction of=在…的指導下||||
 distrust|Persistent errors can create distrust between clients and suppliers.|一再出錯可能造成客戶與供應商互不信任。|mistrust=不信任;suspicion=懷疑|trust=信任|distrustful=adj. 不信任的||distrust of=對…的不信任
-suspect|Investigators suspect that a faulty sensor caused the alarm.|調查人員懷疑是感應器故障觸發了警報。|doubt=懷疑|trust=信任|suspicion=n. 懷疑;suspicious=adj. 可疑的|a prime suspect=主要嫌疑人|suspect A of B=懷疑A做了B
+suspect|Investigators suspect that a faulty sensor caused the alarm.|調查人員懷疑是感應器故障觸發了警報。||trust=信任|suspicion=n. 懷疑;suspicious=adj. 可疑的|a prime suspect=主要嫌疑人|suspect A of B=懷疑A做了B
 if I'm not mistaken|If I'm not mistaken, the presentation begins at ten o'clock.|如果我沒記錯，簡報十點開始。|if I remember correctly=如果我沒記錯||||
 by mistake|The invoice was sent to the wrong address by mistake.|發票被誤寄到錯誤的地址。|by accident=意外地;mistakenly=錯誤地|on purpose=故意|||
 in progress|The renovation is still in progress, so please use the side entrance.|整修仍在進行中，請走側門。|under way=進行中|completed=已完成的||work in progress=進行中的工作|
@@ -199,7 +199,7 @@ theft|The company installed cameras to reduce the risk of theft.|公司裝設了
 tensely|The team waited tensely for news of the contract decision.|團隊緊張地等候合約決定的消息。|nervously=緊張地;anxiously=焦慮地|calmly=冷靜地|tense=adj. 緊張的;tension=n. 緊張|wait tensely=緊張地等待|
 thoroughly|Please review the safety checklist thoroughly before signing.|簽名前請仔細檢查安全檢核表。|completely=徹底地;carefully=仔細地|superficially=粗略地|thorough=adj. 徹底的;thoroughness=n. 徹底|thoroughly enjoy=非常喜歡;clean thoroughly=徹底清潔|
 loudly|The alarm rang loudly throughout the warehouse.|警報聲響徹整座倉庫。|noisily=吵鬧地|quietly=安靜地;softly=輕聲地|loud=adj./adv. 大聲的；大聲地;loudness=n. 響度|speak loudly=大聲說話|
-by all means|By all means, contact the support desk if you need assistance.|如需協助，請務必聯絡服務台。|certainly=當然|by no means=絕不|||
+by all means|By all means, contact the support desk if you need assistance.|如需協助，請務必聯絡服務台。|certainly=當然||||
 effortlessly|The upgraded software allows users to switch between screens effortlessly.|升級後的軟體讓使用者輕鬆切換畫面。|easily=輕易地|laboriously=費力地|effortless=adj. 不費力的;effort=n. 努力||
 keenly|The directors keenly observed changes in overseas demand.|董事們密切觀察海外需求的變化。|intensely=強烈地;acutely=敏銳地||keen=adj. 敏銳的；熱中的;keenness=n. 熱切|keenly aware of=深切意識到|
 bend over|Please bend over carefully when lifting the small box from the floor.|從地上搬起小箱子時，請小心彎腰。|stoop=彎腰;lean over=俯身|stand up straight=站直|||
@@ -220,7 +220,7 @@ try|The development team will try a new approach next week.|開發團隊下週�
 if it's okay with you|If it's okay with you, we can move the call to Thursday.|如果您不介意，我們可以把通話改到星期四。|if you don't mind=如果你不介意||||
 in case of|In case of an emergency, use the nearest marked exit.|如遇緊急情況，請使用最近的標示出口。|in the event of=萬一發生||||
 let go|Please let go of the handle before the machine starts.|機器啟動前，請放開把手。|release=放開|hold on=抓住|||let go of=放開
-ruler|The technician used a ruler to measure the space between the panels.|技術人員用尺測量面板之間的空隙。|leader=統治者||rule=n./v. 規則；統治||
+ruler|The technician used a ruler to measure the space between the panels.|技術人員用尺測量面板之間的空隙。|leader=領導者||rule=n./v. 規則；統治||
 curriculum|The training curriculum includes customer service and data security.|培訓課程包含顧客服務和資料安全。|||curricular=adj. 課程的;extracurricular=adj. 課外的|a school curriculum=學校課程;develop a curriculum=設計課程|
 enough|We have enough spare parts to finish the repairs.|我們有足夠的備用零件來完成維修。|sufficient=足夠的;sufficiently=充分地|insufficient=不足的||more than enough=綽綽有餘;good enough=夠好|enough for=足以供…
 have a problem (in) -ing|If you have a problem accessing the portal, contact support.|如果您在登入入口網站時遇到問題，請聯絡支援人員。|have difficulty (in) -ing=做…有困難|have no trouble (in) -ing=做…毫無困難|||

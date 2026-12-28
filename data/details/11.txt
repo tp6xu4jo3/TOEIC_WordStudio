@@ -15,7 +15,7 @@ allow|The software allows several people to edit one document at the same time.|
 improve|Adding a second microphone greatly improved the sound of our recordings.|加裝第二支麥克風後，我們的錄音音質大幅改善。|enhance=提升;better=改善|worsen=惡化|improvement=n. 改善;improved=adj. 改良的|improve efficiency=提高效率|improve on=改進；超越
 increasingly|It is increasingly common for doctors to consult patients by video.|醫師透過視訊看診的情況越來越普遍。|more and more=越來越||increase=v./n. 增加;increasing=adj. 漸增的|increasingly popular=日益流行的|
 invest|The carmaker plans to invest heavily in battery technology.|這家車廠計劃大舉投資電池技術。||divest=出售（資產）；撤資|investment=n. 投資;investor=n. 投資人|invest time and money=投入時間與金錢|invest in=投資於
-various|The lamp comes in various colors to match any room.|這款檯燈有多種顏色，適合搭配任何房間。|diverse=多樣的;assorted=各式各樣的|identical=完全相同的|vary=v. 變化；不同;variety=n. 多樣性；種類;variously=adv. 以各種方式|for various reasons=由於種種原因|
+various|The lamp comes in various colors to match any room.|這款檯燈有多種顏色，適合搭配任何房間。|diverse=多樣的;assorted=各式各樣的||vary=v. 變化；不同;variety=n. 多樣性；種類;variously=adv. 以各種方式|for various reasons=由於種種原因|
 upgrade|Passengers may use their miles to upgrade to business class.|乘客可以用里程數升等至商務艙。|improve=改進|downgrade=降級|upgradable=adj. 可升級的|a free upgrade=免費升等;upgrade the system=升級系統|upgrade to=升級為
 manual|The manual explains how to replace the printer's ink cartridge.|手冊上說明了如何更換印表機的墨水匣。|handbook=手冊;guidebook=指南|automatic=自動的|manually=adv. 手動地|a user manual=使用手冊;manual labor=體力勞動|
 explore|The two firms are exploring the possibility of building a shared laboratory.|兩家公司正在探討合建實驗室的可能性。|investigate=探究;examine=研究||exploration=n. 探索;explorer=n. 探險家;exploratory=adj. 探索性的|explore options=探討各種選項|explore for=勘探

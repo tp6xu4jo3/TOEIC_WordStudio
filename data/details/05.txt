@@ -105,7 +105,7 @@ commend|The mayor commended the volunteers for cleaning up the beach.|市長表�
 company|The company was founded in a garage by two college friends.|這家公司是由兩個大學好友在車庫裡創立的。|firm=公司;business=企業||companion=n. 同伴|run a company=經營公司;keep someone company=陪伴某人|
 discourage|High shipping fees discourage many customers from ordering online.|高額運費讓許多顧客打消網購的念頭。|deter=使打消念頭;dishearten=使氣餒|encourage=鼓勵|discouragement=n. 氣餒;discouraging=adj. 令人氣餒的;discouraged=adj. 氣餒的||discourage A from B=勸阻A做B
 distraction|I turn off my phone while writing because it is a constant distraction.|我寫東西時會關掉手機，因為它總是害我分心。|diversion=使人分心的事物||distract=v. 使分心;distracted=adj. 分心的;distracting=adj. 使人分心的|free from distraction=不受干擾|distraction from=使人從…分心的事物
-failure|The failure of one pump forced the whole plant to shut down.|一具幫浦故障，迫使整座工廠停工。||success=成功|fail=v. 失敗|power failure=停電;end in failure=以失敗收場|failure to=未能
+failure|The failure of the first product taught the company to do more market research.|第一款產品的失敗，讓公司學到必須做更多市場調查。||success=成功|fail=v. 失敗|power failure=停電;end in failure=以失敗收場|failure to=未能
 followed by|The ceremony begins at ten, followed by lunch in the garden.|典禮十點開始，接著在花園享用午餐。||preceded by=在…之後||closely followed by=緊接著是|
 interruption|The violinist played for an hour without interruption.|小提琴家一口氣演奏了一小時，中間沒有停頓。|disruption=中斷；擾亂||interrupt=v. 打斷;interrupted=adj. 中斷的|without interruption=不間斷地|interruption to=…的中斷
 make sure|Make sure all the windows are closed before you set the alarm.|設定保全前，請確認所有窗戶都已關好。|ensure=確保;see to it that=務必使…|||make sure that=確保…|make sure of=確定
@@ -135,7 +135,7 @@ compartment|Please place your bag in the overhead compartment before takeoff.|�
 give way to|Paper tickets have gradually given way to codes on smartphones.|紙本車票已逐漸被手機上的條碼取代。|yield to=讓步於;be replaced by=被…取代||||
 overwork|The nurses are overworked because the ward is short of staff.|病房人手不足，護理師都過度勞累。|||overworked=adj. 工作過度的|overwork oneself=把自己累壞|
 put down|Put down your pen when the examiner says time is up.|監考人員宣布時間到時，請把筆放下。|set down=放下;belittle=貶低|pick up=拿起||put down a deposit=支付訂金|
-reach the solution|After hours of debate, the two sides finally reached the solution together.|經過數小時的辯論，雙方終於一起找到了解決方案。|||||
+reach the solution|With help from an outside engineer, we reached the solution to the software problem.|在外部工程師的協助下，我們找到了那個軟體問題的解決方法。|||||
 recharge|A week at the beach helped me rest and recharge.|在海邊待了一週，讓我得到休息、恢復了活力。|||charge=n./v. 費用；充電;rechargeable=adj. 可充電的|recharge a battery=替電池充電;recharge one's batteries=養精蓄銳|
 smock|The painter wore a smock to protect her clothes from splashes.|畫家穿上罩衫，以免衣服被顏料濺到。|||||
 coordinator|The event coordinator checked the seating plan one last time.|活動協調員最後一次確認了座位表。|organizer=組織者||coordinate=v. 協調;coordination=n. 協調|event coordinator=活動協調員|

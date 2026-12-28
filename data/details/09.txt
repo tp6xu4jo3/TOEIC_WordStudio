@@ -1,4 +1,4 @@
-stagnant|Wages have stayed stagnant for five years while rents keep climbing.|薪資五年來停滯不前，房租卻不斷上漲。|sluggish=停滯的；不景氣的|flowing=流動的|stagnate=v. 停滯;stagnation=n. 停滯|a stagnant economy=停滯的經濟;stagnant water=死水|
+stagnant|Wages have stayed stagnant for five years while rents keep climbing.|薪資五年來停滯不前，房租卻不斷上漲。|sluggish=停滯的；不景氣的|flowing=流動的;brisk=熱絡的|stagnate=v. 停滯;stagnation=n. 停滯|a stagnant economy=停滯的經濟;stagnant water=死水|
 dramatically|Online orders increased dramatically after the television commercial aired.|電視廣告播出後，線上訂單大幅增加。|drastically=大幅地;significantly=顯著地|slightly=稍微地|dramatic=adj. 戲劇性的；巨大的;drama=n. 戲劇|change dramatically=大幅改變|
 brisk|Ice cream vendors did brisk business during the heat wave.|熱浪期間，冰淇淋攤販的生意十分興隆。|lively=活潑的；熱絡的|sluggish=遲緩的；不景氣的|briskly=adv. 輕快地;briskness=n. 輕快|a brisk walk=快步走;brisk sales=銷售熱絡|
 unstable|The ladder felt unstable, so the electrician asked someone to hold it.|梯子感覺不太穩，水電師傅便請人幫忙扶著。|unsteady=不穩的;shaky=搖晃的；不穩固的|stable=穩定的|instability=n. 不穩定|an unstable market=不穩定的市場|
@@ -30,7 +30,7 @@ economical|Buying printer paper in bulk is more economical than ordering single 
 thrive|Small bookstores can thrive by hosting readings and community events.|小書店可以藉由舉辦朗讀會和社區活動，經營得有聲有色。|flourish=繁榮;prosper=興旺|decline=衰退|thriving=adj. 興旺的|a thriving business=生意興隆的事業|thrive on=因…而蓬勃發展
 implication|His implication was clear: anyone who arrived late would be replaced.|他的言外之意很清楚：誰遲到，誰就會被換掉。|suggestion=暗示;insinuation=影射||imply=v. 暗示;implicit=adj. 含蓄的|by implication=含蓄地；暗示地|implication of=…的含意
 wane|Public interest in the scandal began to wane after a few weeks.|幾週後，大眾對這起醜聞的關注開始消退。|fade=逐漸消失;diminish=減少|wax=（月亮）漸圓；增強;grow=增長||wax and wane=盛衰起伏;on the wane=日漸衰退|
-prosperity|The new port brought prosperity to a once quiet fishing town.|新港口為昔日寧靜的漁鎮帶來了繁榮。|affluence=富裕;success=成功；興旺|poverty=貧窮|prosper=v. 繁榮;prosperous=adj. 繁榮的|economic prosperity=經濟繁榮;peace and prosperity=和平與繁榮|
+prosperity|The new port brought prosperity to a once quiet fishing town.|新港口為昔日寧靜的漁鎮帶來了繁榮。|affluence=富裕;success=成功；興旺|poverty=貧窮;depression=經濟蕭條|prosper=v. 繁榮;prosperous=adj. 繁榮的|economic prosperity=經濟繁榮;peace and prosperity=和平與繁榮|
 depression|Thousands of factories shut down during the depression of the 1930s.|1930年代經濟大蕭條期間，數以千計的工廠關閉。|slump=不景氣|boom=繁榮|depress=v. 使沮喪；使蕭條;depressed=adj. 沮喪的;depressing=adj. 令人沮喪的|suffer from depression=罹患憂鬱症;the Great Depression=經濟大蕭條|
 dwindle|Our supply of bottled water dwindled quickly during the storm.|暴風雨期間，我們的瓶裝水存量迅速減少。|diminish=減少;shrink=縮小|increase=增加;grow=增長|dwindling=adj. 逐漸減少的|dwindling resources=日益減少的資源|dwindle to=縮減到
 impede|Parked vans impeded the ambulance on its way to the hospital.|違停的廂型車擋住了救護車前往醫院的路。|hinder=妨礙;obstruct=阻礙|facilitate=促進；使便利|impediment=n. 阻礙|impede progress=阻礙進展|

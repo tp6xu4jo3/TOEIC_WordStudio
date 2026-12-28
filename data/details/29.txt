@@ -133,7 +133,7 @@ nourishment|A bowl of soup provided welcome nourishment after the long climb.|�
 nurture|Good mentors nurture the talents of younger colleagues.|好的導師會栽培年輕同事的才能。|foster=培養;cultivate=培養|neglect=忽視||nurture talent=培育人才|
 overflow|The sink overflowed because someone left the water running.|有人沒關水，結果水槽的水滿了出來。|spill over=溢出||overflowing=adj. 滿溢的||overflow with=充滿
 react to|How did the clients react to the change in price?|客戶對價格調整有什麼反應？|respond to=對…做出反應|ignore=忽視||react to the news=對消息做出反應|
-recyclable|All of our coffee cups are fully recyclable.|我們所有的咖啡杯都可以完全回收。|reusable=可重複使用的||recycle=v. 回收;recycling=n. 回收|recyclable materials=可回收材料|
+recyclable|All of our coffee cups are fully recyclable.|我們所有的咖啡杯都可以完全回收。|||recycle=v. 回收;recycling=n. 回收|recyclable materials=可回收材料|
 under construction|The east entrance is under construction, so please use the side door.|東側入口正在施工，請改走側門。|||||
 vague|His answer was so vague that nobody knew the actual deadline.|他的回答太過含糊，沒有人知道真正的截止日期。|unclear=不清楚的;ambiguous=模稜兩可的|clear=清楚的;precise=明確的|vaguely=adv. 模糊地;vagueness=n. 含糊|a vague idea=模糊的概念|vague about=對…含糊其辭
 water level|The water level in the reservoir fell to a record low.|水庫水位降至歷史新低。|||||

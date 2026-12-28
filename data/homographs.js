@@ -13,7 +13,7 @@ window.WORDSTUDIO_HOMOGRAPHS={
   items:{'a job interview':'名詞','interview a candidate':'動詞','interview with':'名詞','interview for':'名詞','set up an interview':'名詞'}},
  'position':{examples:{'名詞':'bank','動詞':['Please position the display near the main entrance.','請將展示架放在正門附近。']},
   items:{'post':'名詞','job':'名詞','place':'動詞','a full-time position':'名詞','fill a position':'名詞','apply for a position':'名詞','be in a position to do':'名詞'}},
- 'associate':{examples:{'動詞':'bank','名詞':['She discussed the contract with a business associate.','她與一位事業夥伴討論了那份合約。'],'形容詞':['He was promoted to associate director last spring.','他去年春天升任副總監。']},
+ 'associate':{examples:{'動詞':'bank','名詞':['She asked an associate in the sales department to check the figures.','她請業務部的一位同事核對這些數字。'],'形容詞':['He was promoted to associate director last spring.','他去年春天升任副總監。']},
   items:{'connect':'動詞','colleague':'名詞','dissociate':'動詞','a sales associate':'名詞','associate professor':'形容詞','associate a with b':'動詞','association':'動詞','be associated with':'動詞','in association with':'動詞'}},
  'lack':{examples:{'名詞':'bank','動詞':['Some applicants lack experience in customer service.','有些應徵者缺乏客戶服務經驗。']},
   items:{'shortage':'名詞','abundance':'名詞','lack experience':'動詞','a lack of':'名詞','for lack of':'名詞','lack confidence':'動詞'}},
@@ -34,4 +34,10 @@ window.WORDSTUDIO_HOMOGRAPHS={
   items:{'impact':'名詞','influence':'名詞','cause':'名詞','bring about':'動詞','a positive effect':'名詞','effect on':'名詞','secondary effect':'名詞','have an effect on':'名詞','come into effect':'名詞','take effect':'名詞','in effect':'名詞','put into effect':'名詞','side effect':'名詞'}},
  'approach':{examples:{'名詞':'bank','動詞':['A sales clerk approached the customer to offer help.','一位店員走近顧客，主動提供協助。']},
   items:{'method':'名詞','come near':'動詞','a new approach':'名詞','an approaching deadline':'動詞','approach to':'名詞','strict approach to':'名詞'}}
+};
+/* 單字卡會自動列出含有該字的片語；這裡排除字形相同但與詞條意思無關者。 */
+window.WORDSTUDIO_UNRELATED_PHRASES={
+ 'fair':['job fair'],
+ 'party':['going away party','retirement party'],
+ 'meet':["meet one's flight"]
 };

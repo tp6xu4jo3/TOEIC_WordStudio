@@ -9,7 +9,7 @@ destination|The train will reach its final destination at noon.|列車將於中�
 missing|A page is missing from the contract you sent me.|你寄給我的合約少了一頁。|lost=遺失的|present=在場的|miss=v. 錯過；想念|missing item=遺失的物品;go missing=失蹤|missing from=從…缺少
 locate|The front desk helped me locate a pharmacy nearby.|櫃檯人員幫我找到附近的一家藥局。|find=找到;situate=使座落於||location=n. 地點;relocate=v. 搬遷|be conveniently located=地點便利|be located in=位於
 approximately|The ferry ride takes approximately ninety minutes.|搭渡輪大約需要九十分鐘。|about=大約;roughly=大概|exactly=正好;precisely=精確地|approximate=adj./v. 大約的；接近;approximation=n. 近似值||
-duty|It is the guard's duty to lock the gates at ten.|十點鎖上大門是警衛的職責。|responsibility=責任;obligation=義務|right=權利|dutiful=adj. 盡責的;dutifully=adv. 盡責地|on duty=值勤中;off duty=下班;import duty=進口稅|duty on=對…課徵的關稅
+duty|It is the guard's duty to lock the gates at ten.|十點鎖上大門是警衛的職責。|responsibility=責任;obligation=義務||dutiful=adj. 盡責的;dutifully=adv. 盡責地|on duty=值勤中;off duty=下班;import duty=進口稅|duty on=對…課徵的關稅
 process|It takes three business days to process a visa application.|處理一份簽證申請需要三個工作天。|procedure=程序;handle=處理||processing=n. 處理；加工;processor=n. 處理器|process an order=處理訂單;hiring process=招聘流程;in the process of=在…的過程中|
 board|The board approved the plan to build a second runway.|董事會核准了興建第二條跑道的計畫。|get on=登上;plank=木板|disembark=下船；下飛機|boarding=n. 登機；寄宿;boarder=n. 寄宿生|board of directors=董事會;board a plane=登機|on board=在船上；在飛機上
 comfortable|Wear comfortable shoes, because we will be walking all day.|請穿舒適的鞋子，因為我們會走一整天。|cozy=舒適的;at ease=自在的|uncomfortable=不舒服的|comfort=n./v. 舒適；安慰;comfortably=adv. 舒適地|comfortable shoes=舒適的鞋子;feel comfortable=感到自在|comfortable with=對…感到自在
@@ -97,7 +97,7 @@ layover|We have a four-hour layover in Dubai on the way to Rome.|去羅馬的途
 leave for|The delegates leave for Geneva tomorrow morning.|代表團明天早上動身前往日內瓦。|depart for=出發前往||||
 line-up|The music festival has announced an impressive line-up of artists.|音樂節公布了令人驚豔的演出陣容。|||line=n./v. 隊伍；排隊|a star-studded line-up=眾星雲集的陣容|line-up of=…的陣容
 luggage tag|Write your phone number on the luggage tag.|請把電話號碼寫在行李吊牌上。|baggage tag=行李牌||||
-mainland|A new bridge connects the island to the mainland.|一座新橋連接了該島與本土。||island=島嶼||on the mainland=在本土|
+mainland|A new bridge connects the island to the mainland.|一座新橋連接了該島與本土。||||on the mainland=在本土|
 missing luggage|Report missing luggage to the airline before leaving the airport.|離開機場前，請向航空公司通報行李遺失。|lost luggage=遺失的行李|||report missing luggage=通報行李遺失|
 native|Our guide is a native of Kyoto and knows every temple.|我們的導遊是土生土長的京都人，每座寺廟都瞭若指掌。|indigenous=原產的；本土的;local=本地人|foreign=外國的;foreigner=外國人||native speaker=母語人士;native language=母語|native to=原產於;native of=…本地人
 observation tower|You can see the whole valley from the top of the observation tower.|從觀景塔頂端可以俯瞰整座山谷。|lookout tower=瞭望塔||||

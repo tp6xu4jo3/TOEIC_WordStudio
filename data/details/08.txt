@@ -13,7 +13,7 @@ analyze|The lab will analyze water samples taken from three rivers.|實驗室將
 introduce|Next spring the carmaker will introduce its first electric van.|這家汽車製造商明年春天將推出旗下第一款電動廂型車。|launch=推出;bring in=引進|withdraw=撤回|introduction=n. 介紹；引進;introductory=adj. 入門的；初步的|introduce a product=推出產品;introduce oneself=自我介紹|introduce A to B=把A介紹給B
 advise|Travelers are advised to arrive at the airport three hours early.|建議旅客提前三小時抵達機場。|recommend=建議;counsel=勸告||advice=n. 建議;adviser=n. 顧問;advisory=adj./n. 顧問的；警報|strongly advise=強烈建議|advise A of B=將B告知A;advise against=建議不要
 subscribe|Over ten thousand readers subscribe to our weekly newsletter.|有一萬多名讀者訂閱我們的每週電子報。|sign up=註冊|unsubscribe=取消訂閱|subscription=n. 訂閱;subscriber=n. 訂戶||subscribe to=訂閱；贊同
-absence|Mr. Kato will run the office during my absence next week.|下週我不在的時候，由加藤先生負責管理辦公室。|nonattendance=缺席;lack=缺乏|presence=出席；存在|absent=adj. 缺席的;absentee=n. 缺席者;absenteeism=n. 曠職|leave of absence=請假；留職停薪;in one's absence=某人不在時|absence from=缺席…;absence of=缺乏
+absence|Mr. Kato will run the office during my absence next week.|下週我不在的時候，由加藤先生負責管理辦公室。|nonattendance=缺席;lack=缺乏|presence=出席；存在;attendance=出席|absent=adj. 缺席的;absentee=n. 缺席者;absenteeism=n. 曠職|leave of absence=請假；留職停薪;in one's absence=某人不在時|absence from=缺席…;absence of=缺乏
 means|The ferry is the only means of reaching the island in winter.|冬天要到那座島，渡輪是唯一的方法。|method=方法;way=方式|||by all means=當然可以;by no means=絕不|means of=…的方法;by means of=藉由
 prefer|Many older customers prefer paying in cash to using a phone.|許多年長顧客比較喜歡付現，而不是用手機付款。|favor=偏好||preference=n. 偏好;preferable=adj. 更合適的;preferred=adj. 優先的|prefer to do=寧願做|prefer A to B=喜歡A勝於B
 advantage|One advantage of renting is that the owner pays for repairs.|租房子的一個好處是修繕費用由屋主負擔。|benefit=好處;merit=優點|disadvantage=缺點;drawback=缺點|advantageous=adj. 有利的;advantaged=adj. 處境優越的|competitive advantage=競爭優勢;take advantage of=利用|advantage over=比…更有優勢;advantage of=…的優點
@@ -69,7 +69,7 @@ advertising campaign|The advertising campaign for the perfume cost more than its
 be anxious to do|He was anxious to learn whether he had passed the bar exam.|他急著想知道自己是否通過了律師考試。|be eager to do=渴望做|be reluctant to do=不願意做|||
 bring on|Stress and lack of sleep can bring on a migraine.|壓力和睡眠不足可能會引發偏頭痛。|cause=引起;lead to=導致||||
 chase|A security guard chased the shoplifter down the escalator.|警衛一路追著商店扒手跑下手扶梯。|pursue=追趕;pursuit=追逐||chaser=n. 追趕者|chase a dream=追逐夢想|chase after=追趕
-come along|We're visiting the pottery village tomorrow; would you like to come along?|我們明天要去參觀陶藝村，你想一起來嗎？|accompany=陪同|stay behind=留下|||come along with=和…一起去
+come along|We're visiting the pottery village tomorrow; would you like to come along?|我們明天要去參觀陶藝村，你想一起來嗎？|tag along=跟著去|stay behind=留下|||come along with=和…一起去
 come loose|One of the wheels on my suitcase has come loose.|我行李箱的一個輪子鬆了。|work loose=逐漸鬆脫||||
 conditional|The loan approval is conditional on proof of steady income.|貸款核准的條件是須提出穩定收入證明。|provisional=暫時的；附條件的;contingent=視…而定的|unconditional=無條件的|condition=n./v. 條件；制約;conditionally=adv. 有條件地|conditional offer=有條件的錄取通知|conditional on=以…為條件
 customer survey|The customer survey takes only two minutes to complete.|這份顧客問卷只要兩分鐘就能填完。||||conduct a customer survey=進行顧客調查|
