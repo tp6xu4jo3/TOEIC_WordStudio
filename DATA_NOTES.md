@@ -4,10 +4,10 @@
 
 | 範圍 | 檔案 | 來源 |
 |---|---|---|
-| Day 1–4 | `data/words.js` | 原有個人題庫，共 824 筆（246、241、167、170） |
-| Day 5–30 | `data/days/05.json`–`30.json` | 參考 [Lingoland 的 Hacker TOEIC 詞庫](https://lingolandedu.com/zh-tw/vocabulary/toeic-vocabularies/hacker-toeic-vocabulary)（繁體中文） |
+| Day 1–4 | `data/days/01.json`–`04.json` | 原有個人題庫，共 824 筆（246、241、167、170） |
+| Day 5–30 | `data/days/05.json`–`30.json` | 參考 Lingoland 的 Hacker TOEIC 詞庫（繁體中文） |
 
-Day 1–4 保留原有詞性、中文意思、分級與搭配；拼法相同但詞性不同時分開顯示。Day 3 的定位校驗點：核心第 1 項 `accustomed`、核心第 40 項 `concentrate`、800 分末項 `throw one's effort into`、900 分末項 `telecommute`。
+Day 1–4 保留原有詞性、中文意思、分級與搭配；拼法相同但詞性不同時分開顯示。每筆另有 `id`、`row`、`unfamiliar`（預設難字）與 `note`；`row` 是原題庫列號，部分詞條沒有列號，為 `null`。Day 3 的定位校驗點：核心第 1 項 `accustomed`、核心第 40 項 `concentrate`、800 分末項 `throw one's effort into`、900 分末項 `telecommute`。
 
 ## Day 5–30
 
@@ -26,7 +26,17 @@ Day 1–4 保留原有詞性、中文意思、分級與搭配；拼法相同但�
 
 Day 1–4 全部詞條都有本站自編的英文例句，部分附繁體中文翻譯。`data/examples_extra.js` 存放英文例句，`data/examples.js` 存放中英對照，兩者重複時以中英對照優先。
 
-Day 5–30 全部詞條的自編中英例句放在 `data/details/NN.txt`，相同拼法只在最早出現的 DAY 寫一次。`data/enrichment.js` 原有的 78 組例句仍優先顯示。例句依英文拼法查詢，因此跨 DAY 拼法相同的詞條會共用例句；Day 1–4 原本只有英文例句、又在 Day 5–30 重複出現的詞，會改用這裡的中英對照。
+Day 5–30 全部詞條的自編中英例句放在 `data/details/NN.txt`，相同拼法只在最早出現的 DAY 寫一次。`data/enrichment.js` 原有的 78 組例句仍優先顯示。例句依英文拼法查詢（同拼不同詞性者見下節），因此跨 DAY 拼法相同的詞條會共用例句；Day 1–4 原本只有英文例句、又在 Day 5–30 重複出現的詞，會改用這裡的中英對照。
+
+## 同拼不同詞性
+
+例句、同反義、片語等資料以英文拼法為索引，同拼不同詞性的詞條會查到同一份內容。`data/homographs.js` 為這些拼法逐項標明詞性：
+
+- 詞條只顯示詞性相符的例句與關係；未標明者不顯示，不自動推斷。字族衍生字本來就跨詞性，除非另有標明，否則保留。
+- resume 的名詞與動詞意思無關，在字典中分成兩組；其餘同拼詞條仍在同一字族，各自顯示自己的例句。
+- 字典同一組內，相同拼法的例句與關係只顯示一次。
+- resume、prospect、permit 的兼類詞條另有依詞性分列的中文，詞庫的 `zh` 與 `pos` 不變。
+- 其他只出現一次的兼類詞條沒有逐項詞性資料，仍合併顯示。
 
 ## 字族、同反義詞與片語
 

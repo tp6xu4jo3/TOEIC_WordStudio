@@ -2,7 +2,7 @@
 // 新 DAY 必須在建立偏好、字族、單字卡與學習紀錄之前併入，否則這些索引會漏掉新詞條。
 const failedDays=await loadDays();
 window.enrichCatalog?.();
-const WORDS=window.WORDSTUDIO_WORDS,EXAMPLES=Object.assign({},window.WORDSTUDIO_EXTRA_EXAMPLES||{},window.WORDSTUDIO_EXAMPLES||{}),FAMILIES=window.WORDSTUDIO_FAMILIES,
+const WORDS=window.WORDSTUDIO_WORDS||(window.WORDSTUDIO_WORDS=[]),EXAMPLES=Object.assign({},window.WORDSTUDIO_EXTRA_EXAMPLES||{},window.WORDSTUDIO_EXAMPLES||{}),FAMILIES=window.WORDSTUDIO_FAMILIES,
  GRAMMAR=window.WORDSTUDIO_GRAMMAR,SYNONYMS=window.WORDSTUDIO_SYNONYMS,E=window.WordEngine,D=window.WordDetails,Prefs=window.WordStudioPreferences;
 // 中文待補的詞條可在字典與單字卡查看，但不出題，也不作為選項。
 const QUIZ_WORDS=WORDS.filter(w=>w.zh);
@@ -18,26 +18,30 @@ const cleanType=t=>t==='搭配／句型'?'搭配／句型':t;
 const mergeMeanings=values=>[...new Set(values.flatMap(v=>String(v).split(/[；;]/).map(t=>t.trim()).filter(Boolean)))].join('；');
 const relevant=(w,search)=>!search||[w.en,w.zh,w.pos,w.note].some(s=>E.norm(s).includes(search));
 function selectedGroups(){return E.bookRuns(WORDS,groups,state.d,state.search);}
+const norm=E.norm;
 const relationLabels={root:'母字／同字',forms:'衍生字',preps:'介系詞／句型',uses:'搭配／片語'};
 const DETAIL_LABELS=[['syn','同義'],['ant','反義'],['family','字族'],['phrases','片語'],['preps','介系詞']];
 // siblings：同一張字族卡已直接顯示的詞條，不在補充欄位重複列出。
-function treeDetails(en,siblings){
- const detail=D.get(en);if(!detail)return '';
+// told：同一張字族卡中，相同拼法已顯示過的例句與關係，不再重複。
+function treeDetails(word,siblings,told){
+ const detail=D.relationsFor(word);if(!detail)return '';
+ const fresh=(field,x)=>{const key=[norm(word.en),field,norm(x.en)].join('|');return !told.has(key)&&told.add(key);};
  const rows=DETAIL_LABELS.map(([field,label])=>{
-  const items=field==='syn'||field==='ant'?detail[field]:detail[field].filter(x=>!siblings.has(E.norm(x.en)));
+  const items=(field==='syn'||field==='ant'?detail[field]:detail[field].filter(x=>!siblings.has(norm(x.en)))).filter(x=>fresh(field,x));
   return items.length?`<div class="is-${field}"><dt>${label}</dt><dd>${items.map(x=>`<span><b lang="en">${esc(x.en)}</b>${x.pos?`<i>${esc(x.pos)}</i>`:''} ${esc(x.zh)}</span>`).join('')}</dd></div>`:'';
  }).join('');
  return rows&&`<dl class="tree-details">${rows}</dl>`;
 }
-function treeEntry(e,relation,child,siblings){
- const marked=Boolean(e.unfamiliar),example=D.exampleFor(e.en,EXAMPLES[E.norm(e.en)]);
+function treeEntry(e,relation,child,siblings,told){
+ const marked=Boolean(e.unfamiliar),found=D.exampleFor(e,EXAMPLES[norm(e.en)]),exampleKey=found&&norm(e.en)+'|'+found[0];
+ const repeated=told.has(exampleKey),example=repeated?null:found,senses=D.sensesOf(e);if(found)told.add(exampleKey);
  const text=example?`<div class="tree-example"><p lang="en">${esc(example[0])}</p>${example[1]?`<p class="tree-example-zh">${esc(example[1])}</p>`:''}</div>`:'';
- return `<div data-entry-id="${e.id}" data-book-no="${e.bookNo}" class="tree-entry ${child?'depth-1':'depth-0'} relation-${relation} ${marked?'is-unfamiliar':''}" role="listitem"><div class="tree-entry-content"><div class="tree-entry-top"><div class="tree-wordline"><span class="tree-word" lang="en">${esc(e.en)}</span><span class="tree-pos">${esc(e.pos)}</span><span class="tree-relation">${relationLabels[relation]}</span></div><button type="button" class="unfamiliar-star ${marked?'active':''}" data-toggle-entry="${e.id}" aria-pressed="${marked}" aria-label="${marked?'取消':'標記'}${esc(e.en)}不熟" title="${marked?'取消不熟標記':'加入不熟清單'}">${marked?'★':'☆'}</button></div><p class="tree-meaning">${esc(e.zh)}</p>${text}${treeDetails(e.en,siblings)}${e.note?`<p class="tree-note">${esc(e.note)}</p>`:''}<div class="tree-meta">DAY ${e.day} · NO. ${String(e.bookNo).padStart(3,'0')} <span aria-hidden="true">/</span> ${e.levels.map(esc).join(' · ')} <span aria-hidden="true">/</span> ${esc(e.type)}${e.rows.length>1?' · 合併'+e.rows.length+'筆':''}</div></div></div>`;
+ return `<div data-entry-id="${e.id}" data-book-no="${e.bookNo}" class="tree-entry ${child?'depth-1':'depth-0'} relation-${relation} ${marked?'is-unfamiliar':''}" role="listitem"><div class="tree-entry-content"><div class="tree-entry-top"><div class="tree-wordline"><span class="tree-word" lang="en">${esc(e.en)}</span><span class="tree-pos">${esc(e.pos)}</span><span class="tree-relation">${relationLabels[relation]}</span></div><button type="button" class="unfamiliar-star ${marked?'active':''}" data-toggle-entry="${e.id}" aria-pressed="${marked}" aria-label="${marked?'取消':'標記'}${esc(e.en)}不熟" title="${marked?'取消不熟標記':'加入不熟清單'}">${marked?'★':'☆'}</button></div>${senses?senses.map(([pos,zh])=>`<p class="tree-meaning"><small class="pos-tag">${esc(pos)}</small>${esc(zh)}</p>`).join(''):`<p class="tree-meaning">${esc(e.zh)}</p>`}${text}${treeDetails(e,siblings,told)}${e.note?`<p class="tree-note">${esc(e.note)}</p>`:''}<div class="tree-meta">DAY ${e.day} · NO. ${String(e.bookNo).padStart(3,'0')} <span aria-hidden="true">/</span> ${e.levels.map(esc).join(' · ')} <span aria-hidden="true">/</span> ${esc(e.type)}${repeated?' · 例句同上':''}</div></div></div>`;
 }
 function familyHTML({g,shown,day,dayStart},i){
- const entries=shown,grouped=entries.length>1,siblings=new Set(entries.map(e=>E.norm(e.en)));
+ const entries=shown,grouped=entries.length>1,siblings=new Set(entries.map(e=>norm(e.en))),told=new Set();
  const dayHeader=dayStart?`<div class="day-divider" role="heading" aria-level="3"><span>DAY ${String(day).padStart(2,'0')}</span><small>WORD FAMILIES</small></div>`:'';
- return `${dayHeader}<section class="family-card ${grouped?'has-branches':'single-entry'}" aria-label="${esc(g.head)}字族"><header class="family-caption"><span class="family-caption-id">${String(i+1).padStart(2,'0')} / DAY ${day}</span><span class="family-caption-name">${esc(g.head)}</span><span class="family-caption-count">${entries.length} ${entries.length===1?'ENTRY':'ENTRIES'}</span></header><div class="family-tree" role="list">${entries.map(e=>treeEntry(e,e.relation,e.relation!=='root',siblings)).join('')}</div></section>`;
+ return `${dayHeader}<section class="family-card ${grouped?'has-branches':'single-entry'}" aria-label="${esc(g.head)}字族"><header class="family-caption"><span class="family-caption-id">${String(i+1).padStart(2,'0')} / DAY ${day}</span><span class="family-caption-name">${esc(g.head)}</span><span class="family-caption-count">${entries.length} ${entries.length===1?'ENTRY':'ENTRIES'}</span></header><div class="family-tree" role="list">${entries.map(e=>treeEntry(e,e.relation,e.relation!=='root',siblings,told)).join('')}</div></section>`;
 }
 function renderDictionary(){const set=selectedGroups();$('#allCount').textContent=WORDS.length;$('#familyCount').textContent=groups.length;$('#dayCount').textContent=dayValues.length;$('#dictResultCount').textContent=`字族相連 · 母字優先 · ${set.reduce((n,x)=>n+x.shown.length,0)} 筆符合 · ★ ${WORDS.filter(w=>w.unfamiliar).length} 不熟`;
  $('#familyGrid').innerHTML=set.length?set.slice(0,state.limit).map(familyHTML).join(''):`<div class="empty"><b>No matches found.</b>目前的條件沒有符合的詞條。試著調整DAY、類型或搜尋字詞。</div>`;
@@ -140,13 +144,13 @@ async function loadDays(){
  try{return await window.loadCatalog();}
  catch(error){
   console.warn('詞庫載入器無法使用',error);
-  const present=new Set(window.WORDSTUDIO_WORDS.map(w=>Number(w.day)));
-  return Array.from({length:26},(_,i)=>i+5).filter(day=>!present.has(day));
+  const present=new Set((window.WORDSTUDIO_WORDS||[]).map(w=>Number(w.day)));
+  return Array.from({length:30},(_,i)=>i+1).filter(day=>!present.has(day));
  }
 }
 function showCatalogStatus(failed,lacking){
  const box=$('#catalogStatus');box.hidden=!failed.length&&!lacking.length;if(box.hidden)return;
- const describe=(days,extra)=>[days.length?`DAY ${days.join('、')} 載入失敗，其他 DAY 可正常使用。`:'',extra.length?`DAY ${extra.join('、')} 的例句與字詞關係載入失敗，單字仍可使用。`:''].join('');
+ const describe=(days,extra)=>!WORDS.length?'詞庫載入失敗，請檢查網路；在本機使用時須透過本機伺服器開啟。':[days.length?`DAY ${days.join('、')} 載入失敗，其他 DAY 可正常使用。`:'',extra.length?`DAY ${extra.join('、')} 的例句與字詞關係載入失敗，單字仍可使用。`:''].join('');
  box.innerHTML=`<span>${describe(failed,lacking)}</span> <button type="button" class="clear-filter">重試</button>`;
  const [text,button]=box.children;
  // 刷題頁會在 document 攔截 Enter；焦點在此按鈕時只執行重試。

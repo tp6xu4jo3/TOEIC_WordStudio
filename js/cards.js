@@ -57,13 +57,15 @@ function makeLibrary(words){
   if(!phrasesWith.has(token))phrasesWith.set(token,[]);
   phrasesWith.get(token).push(w);
  }
- const details=global.WordDetails,detailOf=card=>details?.get(card.entries[0].en)||null;
+ const details=global.WordDetails,detailOf=card=>details?.relationsFor(card.entries[0])||null;
+ // 同拼不同詞性的詞條只取適用的項目；字族表的衍生字除非另有標明，否則保留。
+ const scoped=(word,items,isFamily)=>details?details.scope(word,items,isFamily):items;
  // 併入 Day 5–30 補充資料；已列出的同一詞不重複。
  const append=(target,items,known=target)=>{
   const seen=new Set(known.map(x=>norm(x.en)));
   for(const item of items||[])if(!seen.has(norm(item.en))){seen.add(norm(item.en));target.push(item);}
  };
- const zhOf=en=>meanings((byEn.get(norm(en))||[]).map(w=>w.zh));
+ const zhOf=(en,pos)=>{const found=byEn.get(norm(en))||[];return meanings(details?details.meaningsFor(found,pos):found.map(w=>w.zh));};
 
  function collapse(list){
   const map=new Map();
@@ -86,7 +88,7 @@ function makeLibrary(words){
    const known=new Set([...preps,...uses,...forms].map(x=>wordKey(x.word)));
    for(const w of phrasesWith.get(en)||[])if(wordKey(w)!==card.key&&!known.has(wordKey(w)))uses.push({word:w});
   }
-  const result={forms:collapse(forms),preps:collapse(preps),uses:collapse(uses)},detail=detailOf(card);
+  const result={forms:scoped(word,collapse(forms),true),preps:scoped(word,collapse(preps)),uses:scoped(word,collapse(uses))},detail=detailOf(card);
   append(result.forms,detail?.family);
   append(result.preps,detail?.preps,[...result.preps,...result.uses]);
   append(result.uses,detail?.phrases,[...result.preps,...result.uses]);
@@ -102,12 +104,9 @@ function makeLibrary(words){
  function synonyms(card){
   const word=card.entries[0],en=norm(word.en),pos=String(word.pos||'');
   const groups=(global.WORDSTUDIO_SYNONYMS||[]).filter(s=>{
-   if(!s.answers.some(a=>norm(a)===en))return false;
-   // 題組限定詞性時，同拼法的其他詞性不套用。
-   const kind=(s.prompt.match(/哪些(動詞|名詞|形容詞|副詞)/)||[])[1];
-   return !kind||!/動詞|名詞|形容詞|副詞/.test(pos)||pos.includes(kind);
+   return s.answers.some(a=>norm(a)===en)&&(!E?.synFits||E.synFits(s,pos));
   }).map(s=>({context:(s.prompt.match(/「(.+?)」/)||[])[1]||'',note:s.note||'',
-   items:s.answers.filter(a=>norm(a)!==en).map(a=>({en:a,zh:zhOf(a)}))}));
+   items:s.answers.filter(a=>norm(a)!==en).map(a=>({en:a,zh:zhOf(a,pos)}))}));
   const more=[];append(more,detailOf(card)?.syn,groups.flatMap(g=>g.items));
   return more.length?[...groups,{context:'',note:'',items:more}]:groups;
  }
@@ -118,19 +117,12 @@ function makeLibrary(words){
   let list=card.entries.flatMap(ask);
   if(!list.length)list=ask(card.entries[0].en); // 字庫若以英文字串查詢也相容
   const seen=new Set();
-  const result=list.filter(x=>!seen.has(norm(x))&&seen.add(norm(x))).map(en=>({en,zh:zhOf(en)}));
+  const word=card.entries[0];
+  const result=scoped(word,list.filter(x=>!seen.has(norm(x))&&seen.add(norm(x))).map(en=>({en,zh:zhOf(en,word.pos)})));
   append(result,detailOf(card)?.ant);
   return result;
  }
- return {related,synonyms,antonyms,example:card=>{const en=card.entries[0].en,old=examples[norm(en)]||null;return details?details.exampleFor(en,old):old;}};
-}
-
-/* 單一英文字（可含連字號或撇號）才提供 Lingoland 繁中詞典連結；片語不連結。 */
-function dictionaryLink(en){
- const term=String(en??'').normalize('NFKC').trim();
- if(!/^\p{L}+(?:['’-]\p{L}+)*$/u.test(term))return '';
- const url='https://lingolandedu.com/zh-tw/english-traditional-chinese-dictionary/'+encodeURIComponent(term);
- return `<p class="fc-context" style="text-align:center"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 4px;text-decoration:underline;text-underline-offset:4px" aria-label="在 Lingoland 詞典查 ${esc(term)}（開新分頁）">Lingoland 詞典 ↗</a></p>`;
+ return {related,synonyms,antonyms,example:card=>{const word=card.entries[0],old=examples[norm(word.en)]||null;return details?details.exampleFor(word,old):old;}};
 }
 
 function highlight(sentence,en){
@@ -144,6 +136,8 @@ function highlight(sentence,en){
  return esc(sentence.slice(0,at))+`<mark>${esc(m[2])}</mark>`+esc(sentence.slice(at+m[2].length));
 }
 
+// 供測試檢查卡片內容，不需要 DOM。
+global.WordCardLibrary={makeBook,makeCards,makeLibrary};
 global.createCards=function createCards({root,words,isHard,toggleHard,wrong,grade}){
  const book=makeBook(words),library=makeLibrary(words);
  const days=uniq(words.map(w=>Number(w.day))).sort((a,b)=>a-b);
@@ -214,9 +208,9 @@ global.createCards=function createCards({root,words,isHard,toggleHard,wrong,grad
  function answerHTML(card){
   const word=card.entries[0],example=library.example(card),rel=library.related(card),syn=library.synonyms(card),ant=library.antonyms(card);
   const notes=uniq(card.entries.map(e=>e.note).filter(Boolean));
-  let html=`<p class="fc-meaning">${esc(meanings(card.entries.map(e=>e.zh))||'中文意思待補')}</p>`;
+  const senses=global.WordDetails?.sensesOf(word);
+  let html=senses?senses.map(([pos,zh])=>`<p class="fc-meaning"><small class="pos-tag">${esc(pos)}</small>${esc(zh)}</p>`).join(''):`<p class="fc-meaning">${esc(meanings(card.entries.map(e=>e.zh))||'中文意思待補')}</p>`;
   if(notes.length)html+=`<p class="fc-note">${notes.map(esc).join('<br>')}</p>`;
-  html+=dictionaryLink(word.en);
   if(example)html+=`<figure class="fc-example"><p lang="en">${highlight(example[0],word.en)}</p>${example[1]?`<figcaption>${esc(example[1])}</figcaption>`:''}</figure>`;
   html+='<div class="fc-blocks">';
   html+=block('同義字','SYNONYMS',syn.length?syn.map(s=>`${s.context?`<p class="fc-context">語境：${esc(s.context)}</p>`:''}${list(s.items)}${s.note?`<p class="fc-tip">${esc(s.note)}</p>`:''}`).join(''):none);

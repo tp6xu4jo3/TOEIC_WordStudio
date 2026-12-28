@@ -25,6 +25,13 @@ function reviewPick(items,filter,recent,keyOf,score){
  if(!filter.priority)return pick(fresh.length?fresh:items);
  return fresh.length?topPick(fresh,score):topPick(items,item=>-last.get(keyOf(item)));
 }
+// 同義題組在題目中限定詞性時，同拼法的其他詞性不套用。
+const synFits=(group,pos)=>{
+ const kind=(group.prompt.match(/哪些(動詞|名詞|形容詞|副詞)/)||[])[1],own=String(pos||'').split('／');
+ return !kind||!own.some(p=>/^(動詞|名詞|形容詞|副詞)$/.test(p))||own.includes(kind);
+};
+const synEntry=(index,group,term)=>(index.get(norm(term))||[]).find(w=>synFits(group,w.pos));
+const byTerm=words=>{const map=new Map();for(const w of words){const k=enKey(w.en);if(map.has(k))map.get(k).push(w);else map.set(k,[w]);}return map;};
 const pool=(words,filter)=>words.filter(w=>match(w,filter));
 function makeFamilies(words,definitions){
  const byEn=new Map();for(const w of words){let k=norm(w.en);if(!byEn.has(k))byEn.set(k,[]);byEn.get(k).push(w);}
@@ -33,7 +40,10 @@ function makeFamilies(words,definitions){
  for(const def of definitions){let entries=[];insert(entries,def.head,'root');for(const key of ['forms','preps','uses'])for(const term of def[key]||[])insert(entries,term,key);
   if(entries.length)groups.push({id:norm(def.head),head:def.head,entries,curated:true,virtual:!byEn.has(norm(def.head))});
  }
- for(const [key,items] of byEn){const entries=items.filter(w=>!assigned.has(w.id)).map(w=>({...w,relation:'root'}));if(entries.length){entries.forEach(w=>assigned.add(w.id));groups.push({id:key,head:items[0].en,entries,curated:false,virtual:false});}}
+ // 未列入字族表者依拼法成組；意思無關的同拼詞條各自成組。
+ const familyKey=global.WordDetails?.familyKey||(w=>norm(w.en)),rest=new Map();
+ for(const w of words)if(!assigned.has(w.id)){const k=familyKey(w);if(!rest.has(k))rest.set(k,[]);rest.get(k).push(w);}
+ for(const [key,items] of rest){const entries=items.map(w=>({...w,relation:'root'}));if(entries.length){entries.forEach(w=>assigned.add(w.id));groups.push({id:key,head:items[0].en,entries,curated:false,virtual:false});}}
  groups.sort((a,b)=>a.head.localeCompare(b.head,'en'));
  return groups;
 }
@@ -96,14 +106,14 @@ function buildWordQ(words,filter,mode,recent=[]){
   detail:answer.note?'原題庫補充：'+answer.note:''};
 }
 function buildSynQ(words,synonyms,filter,recent=[]){
- const selected=new Map(pool(words,filter).map(w=>[enKey(w.en),w]));
- const whole=new Map(words.map(w=>[enKey(w.en),w]));
- const eligible=synonyms.map(g=>({...g,valid:filter.include?g.answers:g.answers.filter(a=>selected.has(norm(a)))}))
- .filter(g=>g.valid.length>=2&&g.valid.some(a=>selected.has(norm(a)))&&g.foils.filter(x=>whole.has(norm(x))).length>=6-g.valid.length);
+ const chosen=byTerm(pool(words,filter)),all=byTerm(words);
+ const selected=(g,term)=>synEntry(chosen,g,term),whole=(g,term)=>synEntry(all,g,term);
+ const eligible=synonyms.map(g=>({...g,valid:g.answers.filter(a=>filter.include?whole(g,a):selected(g,a))}))
+ .filter(g=>g.valid.length>=2&&g.valid.some(a=>selected(g,a))&&g.foils.filter(x=>whole(g,x)).length>=6-g.valid.length);
  if(!eligible.length)return null;
- const item=reviewPick(eligible,filter,recent,g=>g.id,g=>Math.max(...g.valid.map(a=>filter.priority(selected.get(norm(a))))));
- const terms=shuffle([...item.valid,...shuffle(item.foils.filter(x=>whole.has(norm(x))&&!item.valid.includes(x))).slice(0,6-item.valid.length)]);
- const options=terms.map(text=>({text,entry:selected.get(norm(text))||whole.get(norm(text)),correct:item.valid.includes(text)}));
+ const item=reviewPick(eligible,filter,recent,g=>g.id,g=>Math.max(...g.valid.map(a=>filter.priority(selected(g,a)))));
+ const terms=shuffle([...item.valid,...shuffle(item.foils.filter(x=>whole(item,x)&&!item.valid.includes(x))).slice(0,6-item.valid.length)]);
+ const options=terms.map(text=>({text,entry:selected(item,text)||whole(item,text),correct:item.valid.includes(text)}));
  return {mode:'syn',source:item.id,sourceKey:item.id,clue:'請選出所有符合下列語境的詞彙',prompt:item.prompt,
   options,correctIndices:options.flatMap((o,i)=>o.correct?[i]:[]),detail:item.note};
 }
@@ -130,8 +140,8 @@ function buildGrammarQ(words,items,filter,recent=[]){
 }
 function availableCount(words,grammar,synonyms,filter,mode){
  if(mode==='grammar'){const origins=grammarOrigins(words,grammar,filter);return grammar.filter(q=>origins.has(enKey(q.source))).length;}
- if(mode==='syn'){const names=new Set(pool(words,filter).map(w=>enKey(w.en)));return synonyms.filter(g=>g.answers.filter(x=>names.has(norm(x))).length>=(filter.include?1:2)).length;}
+ if(mode==='syn'){const chosen=byTerm(pool(words,filter));return synonyms.filter(g=>g.answers.filter(x=>synEntry(chosen,g,x)).length>=(filter.include?1:2)).length;}
  return pool(words,filter).length;
 }
-global.WordEngine={norm,shuffle,overlap,match,pool,makeFamilies,bookSequence,bookRuns,buildWordQ,buildSynQ,buildGrammarQ,availableCount};
+global.WordEngine={norm,synFits,shuffle,overlap,match,pool,makeFamilies,bookSequence,bookRuns,buildWordQ,buildSynQ,buildGrammarQ,availableCount};
 })(typeof window!=='undefined'?window:globalThis);

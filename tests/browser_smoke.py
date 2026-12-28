@@ -51,6 +51,11 @@ with sync_playwright() as p:
  }''')
  # 單筆詞條也是第一層，無需另開資訊頁。
  page.locator('#dictSearch').fill('resume')
+ # 名詞「履歷」與動詞「繼續」分成兩組，內容不重複。
+ cards=page.locator('.family-card').filter(has=page.locator('.family-caption-name:text-is("resume")'))
+ assert cards.count()==2
+ assert 'restart' not in cards.nth(0).inner_text() and 'Flights will resume' in cards.nth(1).inner_text()
+ assert page.locator('a[href*="lingoland" i]').count()==0
  assert page.locator('.tree-entry').count()>=1
  assert page.locator('.tree-example p[lang="en"]').first.is_visible()
  page.locator('#dictSearch').fill('qualif')

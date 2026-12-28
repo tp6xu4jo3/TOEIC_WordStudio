@@ -1,6 +1,8 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const root=path.resolve(__dirname,'..'),ctx={window:{},Math,console};
-for(const file of ['data/words.js','data/examples_extra.js','data/examples.js','data/families.js','data/grammar.js','data/synonyms.js','js/preferences.js','js/engine.js'])vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),ctx,{filename:file});
+const loadDay=day=>JSON.parse(fs.readFileSync(path.join(root,'data','days',String(day).padStart(2,'0')+'.json'),'utf8'));
+ctx.window.WORDSTUDIO_WORDS=[1,2,3,4].flatMap(day=>loadDay(day).map(w=>({...w,day})));
+for(const file of ['data/examples_extra.js','data/examples.js','data/families.js','data/grammar.js','data/synonyms.js','js/preferences.js','js/engine.js'])vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),ctx,{filename:file});
 const {WORDSTUDIO_WORDS:words,WORDSTUDIO_FAMILIES:familyDefs,WORDSTUDIO_GRAMMAR:grammar,WORDSTUDIO_SYNONYMS:synonyms,WordEngine:E}=ctx.window;
 test('詞條與分類符合題庫；保留重複詞性與DAY',()=>{
  assert.equal(words.length,824);assert.equal(words.filter(w=>w.day===1).length,246);assert.equal(words.filter(w=>w.day===2).length,241);
@@ -219,4 +221,85 @@ test('審核刪除的錯配關係不會再出現；詞條與補充資料同步',
  assert.equal(zh('toxication'),undefined);assert.ok(zh('intoxication'));
  assert.match(rows.get('intoxication').example[0],/\bintoxication\b/);
  assert.ok(rows.get('forbid').phrases.some(i=>i.en==='forbid A to do'));
+});
+
+/* 以檔案系統代替網路，執行網站實際的載入流程。 */
+async function openSite(blocked=()=>false){
+ const window={},page={window,console:{warn(){},error:console.error},URL,AbortController,setTimeout,clearTimeout,Math};
+ window.document={currentScript:{src:'http://site.test/js/catalog.js'}};
+ page.fetch=async url=>{
+  const file=new URL(url).pathname.slice(1);
+  if(blocked(file))return {ok:false,status:503};
+  const text=fs.readFileSync(path.join(root,file),'utf8');
+  return {ok:true,json:async()=>JSON.parse(text),text:async()=>text};
+ };
+ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+ for(const [,file] of html.matchAll(/<script src="\.\/([^"]+)"/g))if(!/theme|vendor|account|study|app\.js/.test(file))vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),page,{filename:file});
+ const failed=await window.loadCatalog();window.enrichCatalog();
+ return {window,failed:[...failed],words:window.WORDSTUDIO_WORDS};
+}
+const plain=v=>JSON.parse(JSON.stringify(v));
+test('Day 1–4 的 id、row、標記、順序與學習紀錄鍵和搬移前完全相同',async()=>{
+ const {words:loaded,failed}=await openSite();
+ assert.deepEqual(failed,[]);assert.equal(loaded.length,5207);
+ assert.deepEqual(plain(loaded.map(w=>w.id)),Array.from({length:5207},(_,i)=>i+1));
+ const key=ctx.window.WordStudioPreferences.wordKey;
+ const text=loaded.slice(0,824).map(w=>JSON.stringify([w.id,w.row,w.day,w.en,w.zh,w.type,w.pos,w.level,w.unfamiliar,w.note,key(w)])).join('\n');
+ assert.equal(require('node:crypto').createHash('sha256').update(text).digest('hex'),'b730d38a462957918c62ad1450de0166578cbaa6c60fa4f4110d5788c2beea97');
+});
+test('Day 1–4 個別載入失敗時其他編號不變，重試後補回且不相撞',async()=>{
+ let down=true;
+ const {window,words:loaded,failed}=await openSite(file=>down&&/days\/(04|06)\.json/.test(file));
+ assert.deepEqual(failed,[4,6]);assert.equal(loaded.find(w=>w.day===5).id,825);
+ down=false;assert.equal((await window.loadCatalog()).length,0);
+ assert.equal(loaded.length,5207);assert.equal(new Set(loaded.map(w=>w.id)).size,5207);
+ assert.equal(loaded.find(w=>w.day===4).id,655);
+});
+test('載入不完整時儲存難字，不會遺失未載入詞條的標記',()=>{
+ const Pref=ctx.window.WordStudioPreferences,saved={'resume\u241f名詞':true},data=new Map([[Pref.STORAGE_KEY,JSON.stringify(saved)]]);
+ const some=words.filter(w=>w.en==='qualify').map(w=>({...w}));
+ const model=Pref.create(some,{getItem:k=>data.get(k)||null,setItem:(k,v)=>data.set(k,v)});
+ model.setMarked(some[0],!some[0].unfamiliar);
+ assert.equal(JSON.parse(data.get(Pref.STORAGE_KEY))['resume\u241f名詞'],true);
+});
+test('同拼不同詞性：每筆都有詞性相符的例句，所有關係都已標明詞性',async()=>{
+ const {window,words:loaded}=await openSite(),D=window.WordDetails,table=window.WORDSTUDIO_HOMOGRAPHS;
+ const by=new Map();for(const w of loaded){const k=D.norm(w.en);by.set(k,[...(by.get(k)||[]),w]);}
+ const mixed=[...by].filter(([,list])=>new Set(list.map(w=>[...D.kinds(w.pos)].sort().join()).filter(Boolean)).size>1).map(([k])=>k);
+ assert.deepEqual(mixed.sort(),Object.keys(table).sort());
+ for(const en of mixed){
+  const spec=table[en],used=new Set(),row=D.get(en);
+  const need=[...(row?['syn','ant','phrases','preps'].flatMap(f=>row[f].map(x=>x.en)):[]),...window.antonymFor(en),
+   ...loaded.filter(w=>w.type!=='單字'&&D.norm(w.en).split(/[^a-z0-9'-]+/).includes(en)).map(w=>w.en)];
+  for(const x of need)assert.ok(spec.items?.[D.norm(x)],`${en}：${x} 未標明詞性`);
+  for(const w of by.get(en)){
+   const bank=window.WORDSTUDIO_EXAMPLES[en]||window.WORDSTUDIO_EXTRA_EXAMPLES[en],found=D.exampleFor(w,bank);
+   assert.ok(found?.[0],en+' '+w.pos);
+   if(D.kinds(w.pos).length===1){assert.ok(!used.has(found[0]),en+' 不同詞性共用例句');used.add(found[0]);}
+  }
+ }
+});
+test('單字卡：resume 履歷與繼續、ban、permit 的內容依詞性分開',async()=>{
+ const {window,words:loaded}=await openSite(),L=window.WordCardLibrary,lib=L.makeLibrary(loaded),cards=L.makeCards(L.makeBook(loaded),new Set());
+ const view=(en,pos)=>{const card=cards.find(c=>c.entries[0].en===en&&c.entries[0].pos===pos);assert.ok(card,en+pos);const rel=lib.related(card),names=a=>plain(a.map(x=>x.en));
+  return {example:lib.example(card)[0],syn:names(lib.synonyms(card).flatMap(s=>[...s.items])),ant:names(lib.antonyms(card)),antZh:lib.antonyms(card).map(x=>x.zh).join(),forms:names(rel.forms),phrases:names([...rel.uses,...rel.preps])};};
+ const noun=view('resume','名詞'),both=view('resume','名詞／動詞');
+ assert.match(noun.example,/updated resume/);assert.deepEqual([noun.syn,noun.ant,noun.forms,noun.phrases],[[],[],[],['submit a resume']]);
+ assert.match(both.example,/Flights will resume/);assert.deepEqual(both.syn,['restart']);assert.deepEqual(both.forms,['resumption']);
+ assert.deepEqual(view('ban','名詞').ant,[]);assert.deepEqual(view('ban','名詞').syn,[]);
+ assert.deepEqual(view('ban','動詞').ant,['allow']);assert.ok(view('ban','動詞').syn.includes('prohibit'));
+ assert.deepEqual(view('permit','動詞').syn,['allow']);
+ assert.ok(!view('forbid','動詞').antZh.includes('執照'));
+ assert.deepEqual(view('access','動詞').phrases,['access the documents']);
+});
+test('字典：resume 兩種意思不同組；同義題作答記在詞性相符的詞條',async()=>{
+ const {window,words:loaded}=await openSite(),E=window.WordEngine;
+ const groups=E.makeFamilies(loaded,window.WORDSTUDIO_FAMILIES).filter(g=>g.head==='resume');
+ assert.deepEqual(plain(groups.map(g=>g.entries.map(w=>w.day))),[[1],[6]]);
+ const set=window.WORDSTUDIO_SYNONYMS.filter(g=>g.id==='prohibition');
+ for(let i=0;i<30;i++)for(const o of E.buildSynQ(loaded,set,{}).options)assert.ok(o.entry.pos.split('／').includes('動詞'),o.text+o.entry.pos);
+});
+test('網站與文件沒有 Lingoland 外連',()=>{
+ const files=['index.html','README.md','DATA_NOTES.md',...['js','data'].flatMap(d=>fs.readdirSync(path.join(root,d)).filter(f=>f.endsWith('.js')).map(f=>d+'/'+f))];
+ for(const file of files)assert.ok(!/lingolandedu|https?:[^\s"')]*lingoland/i.test(fs.readFileSync(path.join(root,file),'utf8')),file);
 });

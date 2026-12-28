@@ -11,10 +11,11 @@ function create(words,storage){
  try{
   const parsed=JSON.parse(storage?.getItem(KEY)||'{}');
   if(parsed&&typeof parsed==='object'&&!Array.isArray(parsed))for(const [id,value] of Object.entries(parsed)){
-   if(index.has(id)&&typeof value==='boolean')overrides[id]=value;
+   // 某些 DAY 載入失敗時，該日詞條的標記也要保留，不可在下次儲存時遺失。
+   if(typeof value==='boolean')overrides[id]=value;
   }
  }catch(error){available=false;}
- for(const [id,value] of Object.entries(overrides))for(const word of index.get(id))word.unfamiliar=value;
+ for(const [id,value] of Object.entries(overrides))for(const word of index.get(id)||[])word.unfamiliar=value;
  function isMarked(word){return (index.get(wordKey(word))||[]).some(entry=>entry.unfamiliar);}
  function setMarked(word,value){
   const id=wordKey(word),entries=index.get(id);if(!entries)return false;

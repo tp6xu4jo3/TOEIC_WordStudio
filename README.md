@@ -4,7 +4,7 @@
 
 ## 內容
 
-- **詞庫**：Day 1–30 的單字、片語與搭配。Day 1–4 共 824 筆，直接寫在 `data/words.js`；Day 5–30 每天一個 JSON，開站時載入。畫面上的詞條數與天數依實際載入結果顯示。
+- **詞庫**：Day 1–30 的單字、片語與搭配。每天一個 JSON，開站時載入；其中 Day 1–4 共 824 筆。畫面上的詞條數與天數依實際載入結果顯示。
 - **樹狀字典**：可搜尋，並依 DAY、難度、類型與難字篩選。已建立關係的母字、衍生字、介系詞用法與片語排在同一組，其餘詞條獨立顯示。
 - **單字卡**：先回想再揭曉，自評「記得」或「忘了」。可複選 DAY，並選擇依教材順序、錯最多優先、難字，或錯題加難字。有資料時會列出例句、同義字、反義字、字族與片語。
 - **刷題**：英選中、中選英、同義複選、搭配／文法填空，可只練錯題或難字。
@@ -15,6 +15,8 @@
 - Day 1–4 都有本站自編的英文例句，部分附中文翻譯。
 - Day 5–30 每個詞條都有本站自編的中英例句，並視詞條附上同義、反義、字族、片語與介系詞搭配。
 - 同義字、反義字、字族與文法題都是有限的整理資料，並非每個詞條都有；沒有把握的關係留空。單字卡查無同義或反義資料時會標示「題庫尚無資料」。
+- 拼法相同但詞性不同的詞條（如 resume「履歷」與「繼續」）只顯示符合該詞性的例句與關係；沒有標明詞性的項目不顯示。
+- 兼類詞條（如「名詞／動詞」）除 resume、prospect、permit 外，中文、同義與反義未逐項標示詞性。
 - 沒有朗讀功能。
 
 ## 帳號與學習紀錄
@@ -27,7 +29,7 @@
 
 ## 載入失敗時
 
-開站時會等 Day 5–30 載入後才開放操作。若有幾天載入失敗，頁面上方會列出那些 DAY 並提供重試，其餘 DAY 照常使用。重試成功後頁面會重新整理，目前的題目與單字卡進度會重新開始。
+開站時會等 Day 1–30 載入後才開放操作。若有幾天載入失敗，頁面上方會列出那些 DAY 並提供重試，其餘 DAY 照常使用。重試成功後頁面會重新整理，目前的題目與單字卡進度會重新開始。
 
 ## 目錄
 
@@ -38,8 +40,8 @@ assets/style.css           基本樣式
 assets/cards.css           單字卡樣式
 assets/study.css           帳號與學習標記樣式
 assets/theme.css           深色／淺色主題
-data/words.js              Day 1–4 詞條
-data/days/05.json–30.json  Day 5–30 詞條
+data/days/01.json–30.json  Day 1–30 詞條
+data/homographs.js         同拼不同詞性的例句與關係標示
 data/details/05.txt–30.txt Day 5–30 例句與字詞關係
 data/examples.js           中英對照例句
 data/examples_extra.js     英文例句
@@ -48,8 +50,8 @@ data/synonyms.js           同義題組
 data/antonyms.js           反義字
 data/grammar.js            搭配／文法題
 js/theme.js                主題切換
-js/catalog.js              載入 Day 5–30
-js/details.js              解析 Day 5–30 例句與字詞關係
+js/catalog.js              載入 Day 1–30
+js/details.js              解析 Day 5–30 例句與字詞關係，並依詞性過濾
 js/engine.js               字族整理與出題
 js/preferences.js          訪客難字標記
 js/account.js              帳號格式與密碼衍生
@@ -58,13 +60,15 @@ js/cards.js                單字卡
 js/app.js                  啟動流程、字典與刷題
 vendor/supabase.js         Supabase JavaScript SDK 2.121.0
 scripts/lingo.py           從本機來源頁產生 Day 5–30
+scripts/day_files.py       寫入 Day 1–4 並沿用原 id
+scripts/build_data*.py     從 xlsx／CSV 更新 Day 1–4
 scripts/check_details.cjs  檢查例句與字詞關係、統計覆蓋率
 tests/                     自動測試
 ```
 
 ## 本機使用
 
-Day 5–30 以 `fetch` 載入，直接雙擊 `index.html` 時瀏覽器通常會阻擋，只剩 Day 1–4 可用。請在專案目錄啟動本機伺服器：
+詞庫以 `fetch` 載入，直接雙擊 `index.html` 時瀏覽器通常會阻擋，無法使用。請在專案目錄啟動本機伺服器：
 
 ```bash
 python -m http.server 8000
@@ -90,12 +94,14 @@ publishable key 本來就會公開在前端，資料由資料列存取規則保�
 node --test tests/quiz.test.cjs
 ```
 
-這組測試檢查 30 天詞庫欄位、原有例句與出題邏輯，不包含 Day 5–30 載入、帳號與同步。`tests/browser_smoke.py` 是另外的瀏覽器檢查，需要 Playwright 與 Chromium。
+這組測試檢查 30 天詞庫欄位、原有例句與出題邏輯、30 天載入與同拼詞隔離，不包含帳號與同步。`tests/browser_smoke.py` 是另外的瀏覽器檢查，需要 Playwright 與 Chromium。
 
 ## 編輯資料
 
 - `data/examples_extra.tsv`：每行 `英文詞條<TAB>英文例句`，執行 `python scripts/build_examples.py` 重新產生 `examples_extra.js`。
 - `data/details/NN.txt`：Day 5–30 的例句與字詞關係，格式見 [data/details/README.md](data/details/README.md)，改完執行 `node scripts/check_details.cjs`。
+- `data/homographs.js`：同拼不同詞性的例句與關係標示；新增這類詞條或其關係時須一併標明，測試會列出缺漏。
+- `data/days/01.json`–`04.json`：可直接編輯，或執行 `python scripts/build_data_from_csv.py 題庫.csv`；`id` 與 `row` 請保留。
 - `data/examples.js`：直接維護中英對照例句；與前者重複時優先採用。
 - Day 5–30 的來源與產生方式見 [DATA_NOTES.md](DATA_NOTES.md)。
 

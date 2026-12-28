@@ -1,6 +1,7 @@
 /* 解析 data/details/NN.txt（Day 5–30 的例句、同反義、字族、片語與介系詞搭配）。
  * 每行八欄：詞條|英文例句|中文翻譯|同義|反義|字族|片語|介系詞
  * 後五欄可留空；多筆以分號隔開，每筆寫成「英文=中文」，字族為「英文=n. 中文」。
+ * 同拼不同詞性的詞條依 data/homographs.js 過濾，見 relationsFor 與 exampleFor。
  * 本檔不使用 DOM，網站、測試與 scripts/check_details.cjs 共用。 */
 (function(global){
 'use strict';
@@ -38,8 +39,55 @@ const store=new Map();
 function add(rows){for(const row of rows)if(!store.has(norm(row.en)))store.set(norm(row.en),row);}
 /* 相同拼法只寫一次，出現在其他 DAY 時共用。 */
 const get=en=>store.get(norm(en))||null;
-/* 已有中英對照的例句優先；只有英文例句時改用本表的中英對照。 */
-function exampleFor(en,existing){return existing?.[1]?existing:get(en)?.example||existing||null;}
+const WORD_CLASSES=new Set(['名詞','動詞','形容詞','副詞','介系詞','連接詞','代名詞','限定詞']);
+/* 詞條的詞性清單；片語、慣用語等類型不是詞性，不列入。 */
+const kinds=pos=>String(pos??'').split('／').map(x=>x.trim()).filter(x=>WORD_CLASSES.has(x));
+/* 任一方沒有明確詞性時不視為衝突。 */
+const compatible=(a,b)=>{const x=kinds(a),y=kinds(b);return !x.length||!y.length||x.some(k=>y.includes(k));};
+const homograph=en=>{const table=global.WORDSTUDIO_HOMOGRAPHS||{},key=norm(en);return Object.hasOwn(table,key)?table[key]:null;};
+/* 同拼不同詞性時只留下適用此詞條的項目；沒有標明詞性者不顯示，字族（isFamily）除外。
+ * 兼類詞條會在項目上註明所屬詞性。 */
+function scope(word,items,isFamily=false){
+ const table=homograph(word.en);if(!table)return items||[];
+ const own=kinds(word.pos);
+ return (items||[]).flatMap(item=>{
+  const pos=table.items?.[norm(item.en)];
+  if(!pos)return isFamily?[item]:[];
+  if(!compatible(word.pos,pos))return [];
+  return [isFamily||own.length<2?item:{...item,pos}];
+ });
+}
+/* 詞條可用的補充關係；沒有資料時為 null。 */
+function relationsFor(word){
+ const row=get(word.en);if(!row)return null;
+ return Object.fromEntries(FIELDS.map(field=>[field,scope(word,row[field],field==='family')]));
+}
+/* 已有中英對照的例句優先；只有英文例句時改用本表的中英對照。
+ * 同拼不同詞性時只用相符詞性的例句，Day 5 起的詞條優先用補充資料的例句。 */
+function exampleFor(word,existing){
+ const en=typeof word==='string'?word:word.en,detail=get(en)?.example,table=typeof word==='string'?null:homograph(en);
+ if(!table)return existing?.[1]?existing:detail||existing||null;
+ const found=Object.entries(table.examples).filter(([pos])=>compatible(word.pos,pos))
+  .flatMap(([,value])=>value==='bank'||value==='detail'?[value]:value.every(x=>x==='bank'||x==='detail')?value:[value]);
+ const pick=source=>source==='bank'?existing:source==='detail'?detail:source;
+ if(Number(word.day)>=5)found.sort((a,b)=>(b==='detail')-(a==='detail'));
+ return found.map(pick).find(Boolean)||null;
+}
+/* 兼類詞條依詞性分列的中文 [[詞性,中文]]；沒有分列資料時為 null。 */
+function sensesOf(word){
+ const senses=homograph(word.en)?.senses,own=kinds(word.pos);
+ return senses&&own.length>1?own.filter(k=>senses[k]).map(k=>[k,senses[k]]):null;
+}
+/* 從 words 中取出與 pos 相符的中文；全部不符時沿用全部。 */
+function meaningsFor(words,pos){
+ const fit=words.filter(w=>compatible(w.pos,pos)),want=kinds(pos);
+ return (fit.length?fit:words).flatMap(w=>{
+  const senses=sensesOf(w)?.filter(([k])=>want.includes(k));
+  return senses?.length?senses.map(x=>x[1]):[w.zh];
+ });
+}
+/* 意思無關的同拼詞條（separate）依詞性分成不同字族。 */
+function familyKey(word){return homograph(word.en)?.separate?norm(word.en)+'\u241f'+norm(word.pos):norm(word.en);}
 
-global.WordDetails={FIELDS,norm,parse,add,get,exampleFor};
+global.WordDetails={FIELDS,norm,parse,add,get,kinds,compatible,scope,relationsFor,exampleFor,sensesOf,meaningsFor,familyKey};
 })(typeof window!=='undefined'?window:globalThis);

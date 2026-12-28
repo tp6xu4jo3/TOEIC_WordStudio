@@ -36,7 +36,7 @@ POS = {
 SHORT = {"n": "noun", "v": "verb", "adj": "adjective", "adv": "adverb",
          "prep": "preposition", "conj": "conjunction", "pron": "pronoun",
          "phr": "phrase", "phr v": "phrasal verb"}
-# 多字詞條的詞性改用片語名稱，與 data/words.js 一致。
+# 多字詞條的詞性改用片語名稱，與 data/days/01.json–04.json 一致。
 AS_PHRASE = {"名詞": "名詞片語", "動詞": "動詞片語", "形容詞": "形容詞片語",
              "副詞": "副詞片語", "介系詞": "介系詞片語"}
 PREPOSITIONS = set(
