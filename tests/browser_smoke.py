@@ -1,28 +1,21 @@
 """Chromium + Playwright smoke test；需在開發環境安裝 playwright。"""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-import re
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from functools import partial
+from threading import Thread
+import os
 ROOT=Path(__file__).resolve().parents[1]
-html=(ROOT/'index.html').read_text('utf-8')
-html=html.replace('<link rel="stylesheet" href="./assets/style.css">','<style>'+ (ROOT/'assets/style.css').read_text('utf-8') +'</style>')
-html=re.sub(r'<script src="\./(.*?)"></script>',lambda m:'<script>'+ (ROOT/m.group(1)).read_text('utf-8') +'</script>',html)
-# Sandbox browser blocks file:// and 127.0.0.1 navigation; set_content is the
-# same app HTML with inlined local assets, with a persistent localStorage shim.
-mock_storage="""() => {
- const data = {};
- Object.defineProperty(window, 'localStorage', {configurable:true,value:{
-   getItem:key=>Object.prototype.hasOwnProperty.call(data,key)?data[key]:null,
-   setItem:(key,value)=>{data[key]=String(value)},
-   removeItem:key=>{delete data[key]}, clear:()=>{for(const key of Object.keys(data))delete data[key]}
- }});
-}"""
+server=ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory=str(ROOT)))
+Thread(target=server.serve_forever,daemon=True).start()
+url=f'http://127.0.0.1:{server.server_port}/'
 with sync_playwright() as p:
- browser=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
+ browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
  page=browser.new_page(viewport={'width':1440,'height':900},device_scale_factor=1)
  errors=[]
  page.on('pageerror',lambda err: errors.append(str(err)))
- page.evaluate(mock_storage)
- page.set_content(html,wait_until="load")
+
+ page.goto(url)
  page.wait_for_selector('.family-card')
  assert page.locator('.family-card').count()==18
  # 搜尋子字時，母字仍在首位，整個字族不拆開。
@@ -38,7 +31,7 @@ with sync_playwright() as p:
  page.locator('#loadMore').scroll_into_view_if_needed()
  page.wait_for_function("document.querySelectorAll('.family-card').length > 18",timeout=4000)
  assert page.locator('.family-card').count()>18
- assert page.locator('#allCount').inner_text() in ('487','824')
+ assert page.locator('#allCount').inner_text() == '5207'
  page.locator('#dictSearch').fill('qualif')
  page.wait_for_timeout(100)
  assert page.locator('.family-card').count()>=1
@@ -81,11 +74,11 @@ with sync_playwright() as p:
  star.click()
  assert page.locator('.unfamiliar-star').first.get_attribute('aria-pressed')!=initial
  assert page.evaluate('localStorage.getItem("wordstudio:unfamiliar:v1")') is not None
- page.set_content(html,wait_until='load')
+ page.goto(url); page.wait_for_selector('.family-card')
  page.locator('#dictSearch').fill('qualify')
  assert page.locator('.unfamiliar-star').first.get_attribute('aria-pressed')!=initial
  page.locator('.unfamiliar-star').first.click()  # restore original state
- page.set_content(html,wait_until='load')
+ page.goto(url); page.wait_for_selector('.family-card')
  page.locator('#dictSearch').fill('qualify')
  assert page.locator('.unfamiliar-star').first.get_attribute('aria-pressed')==initial
  # 篩選會隱藏不符合的子字；所有符合項目仍直接展開。
@@ -96,11 +89,25 @@ with sync_playwright() as p:
  page.locator('#dUnfamiliar').uncheck()
  page.locator('#dictSearch').fill('qualif')
  assert page.locator('.tree-example p[lang="en"]').count()>=4
+ assert page.locator('html').get_attribute('data-theme')=='dark'
+ page.locator('#themeToggle').click()
+ page.reload()
+ page.wait_for_selector('.family-card')
+ assert page.locator('html').get_attribute('data-theme')=='light'
+ page.locator('button[data-nav=cards]').click()
+ page.locator('[data-fc=days]').click()
+ page.locator('.fc-day-panel input[value="30"]').check()
+ page.locator('[data-fc=days]').click()
+ assert page.locator('.fc-card:not(.fc-ghost) .fc-word').inner_text()=='fatigue'
+ page.locator('[data-fc=reveal]').click()
+ page.locator('[data-fc=forgot]').click()
+ page.locator('[data-fc-value=wrong]').click()
+ page.locator('.fc-card:not(.fc-ghost) .fc-wrong').wait_for()
  # Mobile
  mobile=browser.new_page(viewport={'width':390,'height':844},device_scale_factor=1)
  mobile.on('pageerror',lambda err: errors.append(str(err)))
- mobile.evaluate(mock_storage)
- mobile.set_content(html,wait_until="load")
+
+ mobile.goto(url)
  mobile.wait_for_selector('.family-card')
  assert mobile.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1'),'Horizontal overflow'
  mobile.screenshot(path=str(ROOT.parent/'wordstudio_preview_mobile.png'),full_page=True)

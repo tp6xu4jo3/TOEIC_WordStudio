@@ -1,40 +1,85 @@
-# WORDSTUDIO｜多益字族字典與無限刷題
+# WORDSTUDIO｜多益字族字典、單字卡與刷題
 
-純靜態繁體中文學習網站，可直接使用GitHub Pages發布，不需要帳號、資料庫或打包工具。
+繁體中文的多益單字學習網站。詞庫是隨網站發布的靜態檔案，不需要打包工具，可用 GitHub Pages 發布。不登入也能使用全部學習功能；帳號只用來跨裝置保存錯題次數與難字，由 Supabase 提供。
 
 ## 內容
 
-- Day1～Day4共824筆單字、片語及搭配。字典預設依字族在教材首次出現的DAY與位置排序，字族內母字永遠排第一，其後依序顯示衍生字、介系詞用法及片語；難度、類型可額外篩選。
-- 母字、子字、介系詞與固定搭配直接在字典第一層顯示完整詞義、詞性與例句；所有節點字級一致，靠縮排和連線呈現樹狀層級。同一字族的所有詞條強制相連，即使橫跨不同DAY也放在同一組；搜尋符合一個子字會顯示整組詞條。
-- 每個詞條的自編英文例句直接顯示在該詞條下方，部分詞條另附繁體中文翻譯；不需展開或進入詳情彈窗。
-- 四種刷題：英文選中文、中文選英文、同義複選、片語／介系詞／文法填空。
-- ☆／★手動標記「不熟」，即時套用到字典與題目篩選。
-- 不熟狀態保存在當前瀏覽器`localStorage`，不跨裝置同步，也不保留答題紀錄。
-- 沒有朗讀功能，無需任何第三方API。
+- **詞庫**：Day 1–30 的單字、片語與搭配。Day 1–4 共 824 筆，直接寫在 `data/words.js`；Day 5–30 每天一個 JSON，開站時載入。畫面上的詞條數與天數依實際載入結果顯示。
+- **樹狀字典**：可搜尋，並依 DAY、難度、類型與難字篩選。已建立關係的母字、衍生字、介系詞用法與片語排在同一組，其餘詞條獨立顯示。
+- **單字卡**：先回想再揭曉，自評「記得」或「忘了」。可複選 DAY，並選擇依教材順序、錯最多優先、難字，或錯題加難字。有資料時會列出例句、同義字、反義字、字族與片語。
+- **刷題**：英選中、中選英、同義複選、搭配／文法填空，可只練錯題或難字。
+- **深色／淺色主題**：預設深色，選擇保存在瀏覽器。
+
+### 內容限制
+
+- Day 1–4 都有本站自編的英文例句，部分附中文翻譯。
+- Day 5–30 每天補充三組中英例句，共 78 組。其餘單字可按卡片上的 Lingoland 連結查詢。
+- 同義字、反義字、字族與文法題都是人工整理的有限資料，並非每個詞條都有。單字卡查無同義或反義資料時會標示「題庫尚無資料」。
+- 沒有朗讀功能。
+
+## 帳號與學習紀錄
+
+- 以帳號名稱和密碼註冊，不需要信箱。**沒有找回或重設密碼的功能**，忘記密碼就無法再登入該帳號。
+- 訪客的錯題次數與難字只存在目前瀏覽器的 `localStorage`。登入後使用獨立的雲端紀錄，不會把訪客紀錄上傳或合併；登出後會回到訪客紀錄。
+- 雲端只保存單字卡錯誤次數、刷題錯誤次數與難字標記。答對、每題作答內容和單字卡進度都不會保存。
+- 變更會先暫存在瀏覽器，約 12 秒後合併成一批送出，切到背景或恢復連線時也會嘗試送出。上方會顯示同步狀態，失敗時可點擊重試。
+- 密碼會先在瀏覽器以 PBKDF2 衍生，再交給 Supabase Auth。帳號內部使用 `.invalid` 網域的識別字，不會寄信。
+
+## 載入失敗時
+
+開站時會等 Day 5–30 載入後才開放操作。若有幾天載入失敗，頁面上方會列出那些 DAY 並提供重試，其餘 DAY 照常使用。重試成功後頁面會重新整理，目前的題目與單字卡進度會重新開始。
 
 ## 目錄
 
 ```text
-index.html
-assets/style.css
-data/words.js
-data/examples.js
-data/examples_extra.js
-data/families.js
-data/grammar.js
-data/synonyms.js
-js/app.js
-js/engine.js
-js/preferences.js
-tests/quiz.test.cjs
-tests/browser_smoke.py
+index.html                 頁面
+study-schema.sql           Supabase 資料表、存取規則與同步函式
+assets/style.css           基本樣式
+assets/cards.css           單字卡樣式
+assets/study.css           帳號與學習標記樣式
+assets/theme.css           深色／淺色主題
+data/words.js              Day 1–4 詞條
+data/days/05.json–30.json  Day 5–30 詞條
+data/examples.js           中英對照例句
+data/examples_extra.js     英文例句
+data/families.js           字族關係
+data/synonyms.js           同義題組
+data/antonyms.js           反義字
+data/grammar.js            搭配／文法題
+js/theme.js                主題切換
+js/catalog.js              載入 Day 5–30
+js/engine.js               字族整理與出題
+js/preferences.js          訪客難字標記
+js/account.js              帳號格式與密碼衍生
+js/study.js                訪客／雲端紀錄、登入與批次同步
+js/cards.js                單字卡
+js/app.js                  啟動流程、字典與刷題
+vendor/supabase.js         Supabase JavaScript SDK 2.121.0
+scripts/lingo.py           從本機來源頁產生 Day 5–30
+tests/                     自動測試
 ```
 
-## 使用
+## 本機使用
 
-在本地打開`index.html`或部署至GitHub Pages，所有詞條與例句均隨網站一併載入，不需要後端服務。字典向下捲動時會自動載入後續字族，不需要按「更多」。
+Day 5–30 以 `fetch` 載入，直接雙擊 `index.html` 時瀏覽器通常會阻擋，只剩 Day 1–4 可用。請在專案目錄啟動本機伺服器：
 
-GitHub Pages設定：進入儲存庫的Settings → Pages，選擇Deploy from a branch、main與/(root)。
+```bash
+python -m http.server 8000
+```
+
+再開啟 `http://localhost:8000`。登入與同步需要網路。
+
+## 發布
+
+**GitHub Pages**：Settings → Pages，選擇 Deploy from a branch、`main` 與 `/(root)`。
+
+**改用自己的 Supabase 專案**：
+
+1. 在新專案執行一次 `study-schema.sql`。
+2. 在 Auth 設定啟用 Email 登入，並關閉信箱驗證；本站的帳號識別字無法收信。
+3. 把 `js/study.js` 的專案網址與 publishable key 換成自己的。
+
+publishable key 本來就會公開在前端，資料由資料列存取規則保護。請勿把 secret 或 service role key 放進本專案。
 
 ## 測試
 
@@ -42,12 +87,12 @@ GitHub Pages設定：進入儲存庫的Settings → Pages，選擇Deploy from a 
 node --test tests/quiz.test.cjs
 ```
 
-`tests/browser_smoke.py`可在安裝Playwright與Chromium的開發環境額外檢查桌面與手機版介面。
+這組測試檢查 30 天詞庫欄位、原有例句與出題邏輯，不包含 Day 5–30 載入、帳號與同步。`tests/browser_smoke.py` 是另外的瀏覽器檢查，需要 Playwright 與 Chromium。
 
-## 編輯例句
+## 編輯資料
 
-- `data/examples_extra.tsv`：每行`英文詞條<TAB>英文例句`，可使用`python scripts/build_examples.py`重新產生英文例句資料。
-- `data/examples.js`：直接維護有中英對照的例句。
-- 兩者重複時，中英對照版本優先。新增或修改例句後請重新執行測試。
+- `data/examples_extra.tsv`：每行 `英文詞條<TAB>英文例句`，執行 `python scripts/build_examples.py` 重新產生 `examples_extra.js`。
+- `data/examples.js`：直接維護中英對照例句；與前者重複時優先採用。
+- Day 5–30 的來源與產生方式見 [DATA_NOTES.md](DATA_NOTES.md)。
 
-此網站為非官方練習工具。
+本網站為非官方練習工具，與 ETS、Hackers、Lingoland 無關。

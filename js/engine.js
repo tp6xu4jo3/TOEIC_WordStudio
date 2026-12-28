@@ -2,12 +2,29 @@
 (function(global){
 'use strict';
 const norm=s=>String(s??'').normalize('NFKC').trim().toLocaleLowerCase('en');
+// 詞庫文字固定且會重複比對；快取正規化與切詞結果，數千筆時不必每題重算。
+const memo=fn=>{const cache=new Map();return s=>{let value=cache.get(s);if(value===undefined)cache.set(s,value=fn(s));return value;};};
+const enKey=memo(norm);
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;};
-const tokens=s=>String(s??'').replace(/[（）()]/g,'').split(/[；;／/、，,]/).map(x=>x.replace(/[\s…\-・。！!]+/g,'').trim()).filter(x=>x.length>=2);
+const tokens=memo(s=>String(s??'').replace(/[（）()]/g,'').split(/[；;／/、，,]/).map(x=>x.replace(/[\s…\-・。！!]+/g,'').trim()).filter(x=>x.length>=2));
 const overlap=(a,b)=>tokens(a).some(x=>tokens(b).some(y=>x===y||(Math.min(x.length,y.length)>=3&&(x.includes(y)||y.includes(x)))));
 const posHead=p=>String(p||'').split(/[／\s]/)[0];
-const match=(w,f={})=>(!f.day||f.day==='all'||String(w.day)===String(f.day))&&(!f.level||f.level==='all'||w.level===f.level)&&(!f.type||f.type==='all'||w.type===f.type)&&(!f.unfamiliar||w.unfamiliar);
+// include 要查錯次，成本最高，放在最後判斷。
+const match=(w,f={})=> (!f.day||f.day==='all'||String(w.day)===String(f.day))&&(!f.level||f.level==='all'||w.level===f.level)&&(!f.type||f.type==='all'||w.type===f.type)&&(!f.unfamiliar||w.unfamiliar)&&(!f.include||f.include(w));
+function topPick(items,score){
+ let best=-Infinity,top=[];
+ for(const item of items){const value=score(item);if(value>best){best=value;top=[item];}else if(value===best)top.push(item);}
+ return pick(top);
+}
+// 先出近期沒出過的題。題池小到全部出過時，錯題優先模式改選最久沒出現的一題，
+// 整池依序輪替；若仍取最高錯次，會一直停在同一題。
+function reviewPick(items,filter,recent,keyOf,score){
+ const last=new Map(recent.map((key,index)=>[key,index]));
+ const fresh=items.filter(item=>!last.has(keyOf(item)));
+ if(!filter.priority)return pick(fresh.length?fresh:items);
+ return fresh.length?topPick(fresh,score):topPick(items,item=>-last.get(keyOf(item)));
+}
 const pool=(words,filter)=>words.filter(w=>match(w,filter));
 function makeFamilies(words,definitions){
  const byEn=new Map();for(const w of words){let k=norm(w.en);if(!byEn.has(k))byEn.set(k,[]);byEn.get(k).push(w);}
@@ -59,7 +76,8 @@ function bookRuns(words,families,filter={},search=''){
  return result;
 }
 function chooseFoils(words,correct,mode,count=3){
- const choices=shuffle(words.filter(x=>norm(x.en)!==norm(correct.en)&&!overlap(x.zh,correct.zh)&&x.zh!==correct.zh))
+ const own=enKey(correct.en);
+ const choices=shuffle(words.filter(x=>x.zh&&enKey(x.en)!==own&&!overlap(x.zh,correct.zh)&&x.zh!==correct.zh))
  .map(w=>({w,score:(posHead(w.pos)===posHead(correct.pos)?7:0)+(w.type===correct.type?3:0)+(w.level===correct.level?1:0)+Math.random()*3}))
  .sort((a,b)=>b.score-a.score);
  const picked=[];
@@ -69,8 +87,7 @@ function chooseFoils(words,correct,mode,count=3){
 function buildWordQ(words,filter,mode,recent=[]){
  const candidates=pool(words,filter).filter(w=>w.en&&w.zh);
  if(!candidates.length)return null;
- const fresh=candidates.filter(w=>!recent.includes(norm(w.en)+'::'+w.pos));
- const answer=pick(fresh.length?fresh:candidates);
+ const answer=reviewPick(candidates,filter,recent,w=>enKey(w.en)+'::'+w.pos,filter.priority);
  const wrong=chooseFoils(words,answer,mode,3);if(wrong.length<3)return null;
  const options=shuffle([answer,...wrong]).map(w=>({text:mode==='en-zh'?w.zh:w.en,entry:w,correct:w.id===answer.id}));
  return {mode,source:answer.en,answer,options,correctIndices:options.flatMap((o,i)=>o.correct?[i]:[]),
@@ -79,23 +96,32 @@ function buildWordQ(words,filter,mode,recent=[]){
   detail:answer.note?'原題庫補充：'+answer.note:''};
 }
 function buildSynQ(words,synonyms,filter,recent=[]){
- const selected=new Set(pool(words,filter).map(w=>norm(w.en)));
- const whole=new Map(words.map(w=>[norm(w.en),w]));
- const eligible=synonyms.map(g=>({...g,valid:g.answers.filter(a=>selected.has(norm(a)))}))
- .filter(g=>g.valid.length>=2&&g.foils.filter(x=>whole.has(norm(x))).length>=6-g.valid.length);
+ const selected=new Map(pool(words,filter).map(w=>[enKey(w.en),w]));
+ const whole=new Map(words.map(w=>[enKey(w.en),w]));
+ const eligible=synonyms.map(g=>({...g,valid:filter.include?g.answers:g.answers.filter(a=>selected.has(norm(a)))}))
+ .filter(g=>g.valid.length>=2&&g.valid.some(a=>selected.has(norm(a)))&&g.foils.filter(x=>whole.has(norm(x))).length>=6-g.valid.length);
  if(!eligible.length)return null;
- const fresh=eligible.filter(g=>!recent.includes(g.id));const item=pick(fresh.length?fresh:eligible);
+ const item=reviewPick(eligible,filter,recent,g=>g.id,g=>Math.max(...g.valid.map(a=>filter.priority(selected.get(norm(a))))));
  const terms=shuffle([...item.valid,...shuffle(item.foils.filter(x=>whole.has(norm(x))&&!item.valid.includes(x))).slice(0,6-item.valid.length)]);
- const options=terms.map(text=>({text,entry:whole.get(norm(text)),correct:item.valid.includes(text)}));
+ const options=terms.map(text=>({text,entry:selected.get(norm(text))||whole.get(norm(text)),correct:item.valid.includes(text)}));
  return {mode:'syn',source:item.id,sourceKey:item.id,clue:'請選出所有符合下列語境的詞彙',prompt:item.prompt,
   options,correctIndices:options.flatMap((o,i)=>o.correct?[i]:[]),detail:item.note};
 }
+// 一次掃過詞庫，取得每個搭配考點在目前範圍內的第一筆來源詞條。
+function grammarOrigins(words,items,filter){
+ const sources=new Set(items.map(p=>enKey(p.source))),origins=new Map();
+ for(const word of words){
+  const key=enKey(word.en);
+  if(sources.has(key)&&!origins.has(key)&&match(word,filter))origins.set(key,word);
+ }
+ return origins;
+}
 function buildGrammarQ(words,items,filter,recent=[]){
- const available=new Set(pool(words,filter).map(w=>norm(w.en)));
- const eligible=items.map((p,i)=>({...p,index:i})).filter(p=>available.has(norm(p.source)));
+ const origins=grammarOrigins(words,items,filter);
+ const eligible=items.filter(p=>origins.has(enKey(p.source)));
  if(!eligible.length)return null;
- const fresh=eligible.filter(p=>!recent.includes(p.source));const item=pick(fresh.length?fresh:eligible);
- const origin=pool(words,filter).find(w=>norm(w.en)===norm(item.source));
+ const item=reviewPick(eligible,filter,recent,p=>p.source,p=>filter.priority(origins.get(enKey(p.source))));
+ const origin=origins.get(enKey(item.source));
  const options=shuffle(item.choices).map(text=>({text,correct:text===item.answer}));
  return {mode:'grammar',source:item.source,sourceKey:item.source,answer:origin,
   kind:item.kind,clue:origin?.zh||'完成固定搭配',prompt:item.frame,
@@ -103,8 +129,8 @@ function buildGrammarQ(words,items,filter,recent=[]){
   detail:(item.explain?item.explain+'　':'')+(origin?.note?'原題庫補充：'+origin.note:'')};
 }
 function availableCount(words,grammar,synonyms,filter,mode){
- if(mode==='grammar')return grammar.filter(q=>pool(words,filter).some(w=>norm(w.en)===norm(q.source))).length;
- if(mode==='syn'){const names=new Set(pool(words,filter).map(w=>norm(w.en)));return synonyms.filter(g=>g.answers.filter(x=>names.has(norm(x))).length>=2).length;}
+ if(mode==='grammar'){const origins=grammarOrigins(words,grammar,filter);return grammar.filter(q=>origins.has(enKey(q.source))).length;}
+ if(mode==='syn'){const names=new Set(pool(words,filter).map(w=>enKey(w.en)));return synonyms.filter(g=>g.answers.filter(x=>names.has(norm(x))).length>=(filter.include?1:2)).length;}
  return pool(words,filter).length;
 }
 global.WordEngine={norm,shuffle,overlap,match,pool,makeFamilies,bookSequence,bookRuns,buildWordQ,buildSynQ,buildGrammarQ,availableCount};

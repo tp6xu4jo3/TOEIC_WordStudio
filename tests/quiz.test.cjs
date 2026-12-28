@@ -144,3 +144,29 @@ test('DAY 1–4全部詞條均有本網站原創例句，原本中英對照仍�
   assert.ok(page.includes('data/examples_extra.js'));
   for(const w of words)assert.ok(!Object.keys(w).some(k=>/url|external|origin|provenance|link/i.test(k)));
 });
+
+test('延伸字庫涵蓋 5–30 天，欄位完整、同日詞條唯一',()=>{
+ for(let day=5;day<=30;day++){
+   const data=JSON.parse(fs.readFileSync(path.join(root,'data','days',String(day).padStart(2,'0')+'.json'),'utf8'));
+   assert.ok(data.length>100);
+   const seen=new Set();
+   for(const w of data){
+     const k=ctx.window.WordStudioPreferences.wordKey(w);
+     assert.ok(w.en&&w.zh&&w.pos&&w.pos!=='未標示',day+' '+w.en);
+     assert.ok(!seen.has(k),day+' '+w.en);
+     assert.ok(['單字','片語','搭配／句型'].includes(w.type));
+     assert.ok(['核心','基礎','800','900'].includes(w.level));
+     seen.add(k);
+   }
+ }
+});
+test('錯題優先，同義題只標一字也能連同題組完整練習',()=>{
+ const f={include:w=>w.id<=2,priority:w=>w.id};
+ const first=E.buildWordQ(words,f,'en-zh');
+ assert.equal(first.answer.id,2);
+ assert.equal(E.buildWordQ(words,f,'en-zh',[first.sourceKey]).answer.id,1);
+ const focus=synonyms[0].answers[0];
+ const q=E.buildSynQ(words,synonyms,{include:w=>w.en===focus,priority:()=>1});
+ assert.ok(q.correctIndices.length>=2);
+ assert.ok(q.options.some(o=>o.correct&&o.text===focus));
+});
