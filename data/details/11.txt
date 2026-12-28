@@ -12,7 +12,6 @@ following|The following items may not be carried on board the aircraft.|下列�
 intend|The museum intends to digitize its entire map collection by 2030.|博物館打算在2030年前將館藏地圖全數數位化。|plan=打算;mean=意圖||intention=n. 意圖;intent=n./adj. 意圖；專注的;intentional=adj. 故意的|intend to do=打算做|be intended for=供…使用；針對
 grant|The foundation granted the clinic two million dollars for new equipment.|基金會撥給這家診所兩百萬美元添購新設備。|award=授予;subsidy=補助金|deny=拒絕給予;refuse=拒絕||grant permission=給予許可;take something for granted=視某事為理所當然|
 allow|The software allows several people to edit one document at the same time.|這款軟體可讓多人同時編輯一份文件。|permit=允許;let=讓|forbid=禁止;prohibit=禁止|allowance=n. 津貼；允許量;allowable=adj. 可允許的|allow access=允許進入；允許存取|allow for=考慮到；預留
-inspect|A technician inspects every elevator in the building twice a year.|技術人員每年檢查大樓內每部電梯兩次。|examine=檢查;check=檢查||inspection=n. 檢查;inspector=n. 檢查員|inspect the site=視察現場|inspect for=檢查是否有
 improve|Adding a second microphone greatly improved the sound of our recordings.|加裝第二支麥克風後，我們的錄音音質大幅改善。|enhance=提升;better=改善|worsen=惡化|improvement=n. 改善;improved=adj. 改良的|improve efficiency=提高效率|improve on=改進；超越
 increasingly|It is increasingly common for doctors to consult patients by video.|醫師透過視訊看診的情況越來越普遍。|more and more=越來越||increase=v./n. 增加;increasing=adj. 漸增的|increasingly popular=日益流行的|
 invest|The carmaker plans to invest heavily in battery technology.|這家車廠計劃大舉投資電池技術。||divest=出售（資產）；撤資|investment=n. 投資;investor=n. 投資人|invest time and money=投入時間與金錢|invest in=投資於
@@ -49,7 +48,6 @@ handmade|Each handmade notebook takes our craftsman about three hours to finish.
 in a row|Our app has been the top download for four weeks in a row.|我們的應用程式已連續四週高居下載排行榜冠軍。|consecutively=連續地|||three days in a row=連續三天|
 late|Because of a flat tire, the speaker was late for his own lecture.|講者因為車子爆胎，連自己的演講都遲到了。|tardy=遲到的;overdue=逾期的|early=早的；提早|lately=adv. 最近;lateness=n. 遲到|a late fee=滯納金;in the late afternoon=傍晚時分|late for=…遲到
 lid|Close the lid tightly to keep the coffee beans fresh.|請蓋緊蓋子，讓咖啡豆保持新鮮。|cover=蓋子|||a jar lid=罐蓋|lid of=…的蓋子
-sample|The laboratory tested a water sample from each of the five wells.|實驗室檢驗了五口井各一份的水樣本。|specimen=樣本||sampling=n. 抽樣|a free sample=免費試用品;a blood sample=血液樣本|sample of=…的樣本
 switch off|Remember to switch off the projector after your presentation.|簡報結束後，記得關掉投影機。|shut off=關掉|switch on=打開||switch off the lights=關燈|
 turn off|Someone forgot to turn off the heater before the long weekend.|連假前有人忘了關暖氣。|power down=關閉電源|turn on=打開||turn off the engine=熄火|
 be known for|The company is known for its quiet vacuum cleaners.|這家公司以靜音吸塵器聞名。|be famous for=以…聞名|||be best known for=最為人所知的是|
@@ -91,9 +89,7 @@ waterproof|These waterproof boots kept my feet dry in the stream.|這雙防水�
 well-prepared|The well-prepared presenter had an answer for every question.|那位準備充分的講者對每個問題都能對答如流。||unprepared=沒有準備的|||well-prepared for=為…做好充分準備
 with the lights on|The night guard always reads with the lights on in the control room.|夜班警衛總是開著控制室的燈看書。||with the lights off=關著燈||sleep with the lights on=開著燈睡覺|
 advancement|The course offers nurses a real chance of career advancement.|這門課程讓護理師有真正的升遷機會。|progress=進步;promotion=晉升||advance=v./n. 前進；進展;advanced=adj. 先進的|career advancement=職涯發展;technological advancement=科技進步|advancement in=…方面的進步
-appliance|Energy labels help buyers choose an efficient household appliance.|能源標章有助於消費者選購節能家電。||||a kitchen appliance=廚房電器;household appliances=家用電器|
 aside from|Aside from a weak battery, the phone performs very well.|除了電池較弱之外，這支手機表現很出色。|apart from=除了;except for=除了||||
-certified|Only a certified electrician may work on the main power supply.|只有合格的電工才能處理主電源。|qualified=合格的;licensed=有執照的|uncertified=未經認證的|certify=v. 證明；認證;certificate=n. 證書;certification=n. 認證|a certified public accountant=會計師;certified mail=掛號郵件|certified by=經…認證
 complementary|Their complementary skills make the programmer and the artist a great team.|這名程式設計師和藝術家技能互補，是絕佳的搭檔。|||complement=v./n. 補足；補充物|complementary colors=互補色|complementary to=與…互補
 composition|Scientists studied the chemical composition of the ancient glass.|科學家研究了這塊古老玻璃的化學成分。|makeup=構成;structure=結構||compose=v. 組成；作曲;composer=n. 作曲家|chemical composition=化學成分|composition of=…的成分
 consist of|The kit consists of a battery, two wires and a small motor.|這套組件包含一顆電池、兩條電線和一個小馬達。|be composed of=由…組成;comprise=包含|||consist mainly of=主要由…組成|

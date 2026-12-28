@@ -91,7 +91,6 @@ resist|A healthy diet helps the body resist illness.|健康的飲食有助於身
 sneeze|Cover your mouth and nose when you sneeze.|打噴嚏時請遮住口鼻。|||||
 surgical instrument|Every surgical instrument is counted before and after the procedure.|每件手術器械在手術前後都要清點。|||||
 tablet|Take one tablet with water after each meal.|每餐飯後配水服用一錠。|pill=藥丸|||a sleeping tablet=安眠藥;a tablet computer=平板電腦|
-take effect|The painkiller should take effect in about thirty minutes.|止痛藥大約三十分鐘後就會生效。|kick in=開始生效|wear off=逐漸失效|||
 take medication|Are you currently taking medication for any medical condition?|您目前有因任何疾病而服藥嗎？|||||take medication for=為治療…而服藥
 take some medicine|You should take some medicine and lie down for a while.|你應該吃點藥，躺下來休息一會兒。|||||
 terminal|The shuttle stops at both terminals of the airport.|接駁車在機場的兩座航廈都會停靠。|||termination=n. 終止;terminally=adv. 末期地|a bus terminal=公車總站;a terminal illness=末期疾病|
@@ -120,7 +119,6 @@ eradicate|Health workers hope to eradicate the disease within ten years.|醫護�
 exhale|Raise your arms, then exhale slowly as you lower them.|舉起雙臂，然後一邊慢慢吐氣，一邊放下。|breathe out=吐氣|inhale=吸氣|exhalation=n. 呼氣|exhale deeply=深深吐氣|
 first aid|Every flight attendant is trained in basic first aid.|每位空服員都受過基本急救訓練。||||a first aid kit=急救箱;give first aid=施行急救|
 food poisoning|Six guests got food poisoning from undercooked chicken.|六名客人因吃了沒煮熟的雞肉而食物中毒。||||get food poisoning=食物中毒|
-forbid|Hospital rules forbid visitors to use flash photography.|醫院規定禁止訪客使用閃光燈拍照。|prohibit=禁止;ban=禁止|permit=允許;allow=允許|forbidden=adj. 被禁止的;forbidding=adj. 令人生畏的|forbid A to do=禁止A做…|forbid A from doing=禁止A做…
 genetic research|Genetic research may help doctors predict certain illnesses earlier.|基因研究或許能幫助醫師更早預測某些疾病。|||||genetic research into=針對…的基因研究
 germ|Door handles are often covered with germs.|門把上往往布滿細菌。|microbe=微生物；細菌|||kill germs=殺菌;spread germs=散播病菌|
 hiccup|Apart from a small hiccup with the microphone, the event went smoothly.|除了麥克風出了點小狀況，活動進行得很順利。|glitch=小故障|||have the hiccups=打嗝|
@@ -151,7 +149,6 @@ insistent|The nurse was insistent that he rest for another day.|護理師堅持�
 intuitively|The app is so well designed that patients intuitively know what to tap.|這款應用程式設計得很好，病患憑直覺就知道該點哪裡。|instinctively=本能地||intuition=n. 直覺;intuitive=adj. 直覺的||
 plausible|Stress is a plausible explanation for his sudden weight loss.|壓力可以合理解釋他為何體重驟減。|credible=可信的;reasonable=合理的|implausible=難以置信的|plausibly=adv. 似乎合理地;plausibility=n. 可信度|a plausible explanation=合理的解釋|
 prolonged|Prolonged use of headphones at high volume can damage your hearing.|長時間以高音量使用耳機，可能損害聽力。|extended=延長的;lengthy=漫長的|brief=短暫的;short=短的|prolong=v. 延長;prolongation=n. 延長|a prolonged period=一段很長的時間|
-vocation|For Maria, nursing is not just a job but a vocation.|對瑪麗亞來說，護理不只是工作，更是一份使命。|calling=使命；天職;profession=職業||vocational=adj. 職業的|find one's vocation=找到天職|vocation for=從事…的使命感
 acute|He was taken to the hospital with acute stomach pain.|他因急性胃痛被送往醫院。|severe=劇烈的;keen=敏銳的|chronic=慢性的;mild=輕微的|acutely=adv. 劇烈地；敏銳地;acuteness=n. 劇烈；敏銳|acute pain=劇痛;an acute shortage=嚴重短缺|
 dehydration|Runners collapsed from dehydration in the afternoon heat.|午後高溫下，有跑者因脫水而倒下。||hydration=補水|dehydrate=v. 使脫水;dehydrated=adj. 脫水的|suffer from dehydration=脫水;severe dehydration=嚴重脫水|
 deter|High prices deter many people from seeing a dentist regularly.|高昂的費用讓許多人不願定期看牙醫。|discourage=使打消念頭;prevent=阻止|encourage=鼓勵|deterrent=n./adj. 威懾物；遏止的;deterrence=n. 威懾|deter crime=遏止犯罪|deter from=使…不敢；阻止

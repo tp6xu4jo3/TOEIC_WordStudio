@@ -26,7 +26,6 @@ preparation|Preparation for the annual trade show usually begins in January.|年
 area|The seating area near the window is reserved for a private party.|靠窗的座位區已保留給私人聚會。|region=地區;zone=區域|||a rural area=鄉村地區;a parking area=停車區|
 clearance|The store is holding a clearance sale to make room for winter coats.|這家店正在舉辦出清特賣，好騰出空間擺放冬季大衣。|||clear=v./adj. 清除；清楚的|a clearance sale=清倉特賣;customs clearance=通關;security clearance=安全許可|
 alter|The dressmaker altered the wedding gown to fit the bride perfectly.|裁縫師修改婚紗，讓它完全合新娘的身。|change=改變;modify=修改|preserve=保持原狀|alteration=n. 修改;alterable=adj. 可改變的|alter a plan=更改計畫|
-apply|The discount does not apply to items already on sale.|此折扣不適用於已特價的商品。|||application=n. 申請；應用;applicant=n. 申請人;applicable=adj. 適用的|apply pressure=施壓;apply sunscreen=擦防曬乳|apply for=申請;apply to=適用於；向…申請
 mutually|We finally settled on a mutually convenient date for the interview.|我們終於敲定一個雙方都方便的面試日期。|reciprocally=互相地||mutual=adj. 互相的|mutually beneficial=互惠互利的;mutually exclusive=互斥的|
 method|Bank transfer is the safest method of payment for overseas orders.|海外訂單採用銀行轉帳是最安全的付款方式。|way=方法;approach=方法||methodical=adj. 有條理的;methodology=n. 方法論|a payment method=付款方式;a teaching method=教學方法|method of=…的方法
 acceptable|A small scratch may be acceptable on a used table, but not on a new one.|二手桌有點小刮痕或許還能接受，但新桌子可不行。|satisfactory=令人滿意的;tolerable=可容忍的|unacceptable=無法接受的|accept=v. 接受;acceptance=n. 接受;acceptably=adv. 可接受地|an acceptable level=可接受的程度|acceptable to=為…所接受
@@ -34,7 +33,6 @@ desire|Customers' desire for healthier snacks has changed our product line.|顧�
 redeemable|These points are redeemable for flights, hotel stays or gift cards.|這些點數可兌換機票、飯店住宿或禮物卡。|exchangeable=可交換的||redeem=v. 兌換;redemption=n. 兌換；贖回|a redeemable coupon=可兌換的優惠券|redeemable for=可兌換成;redeemable at=可在…兌換
 officially|The renovated shopping mall will officially reopen on Saturday morning.|整修後的購物中心將於週六上午正式重新開幕。|formally=正式地|unofficially=非正式地|official=adj./n. 官方的；官員;office=n. 職務；辦公室|be officially announced=正式宣布|
 consumption|The label shows the electricity consumption of each air conditioner.|標籤上標示了每台冷氣機的耗電量。|usage=使用量;use=使用|production=生產|consume=v. 消耗;consumer=n. 消費者|energy consumption=能源消耗;fuel consumption=油耗|consumption of=…的消耗
-qualify|Orders placed before noon qualify for same-day shipping.|中午前下的訂單可享當日出貨。||disqualify=使喪失資格|qualification=n. 資格;qualified=adj. 有資格的|qualify as a doctor=取得醫師資格|qualify for=有資格獲得
 fabric|This fabric dries quickly, which makes it ideal for sportswear.|這種布料乾得快，非常適合做運動服。|cloth=布料;textile=紡織品|||a cotton fabric=棉布;the fabric of society=社會結構|
 valid|You must carry a valid driver's license to rent a car.|租車時必須攜帶有效的駕照。|legitimate=正當的；合法的|invalid=無效的;expired=過期的|validity=n. 有效性;validate=v. 使生效；驗證;validly=adv. 有效地|a valid passport=有效護照;a valid reason=正當理由|valid until=有效至
 vendor|A street vendor sells roasted chestnuts outside the station every winter.|每年冬天，都有一位小販在車站外賣烤栗子。|seller=賣方;supplier=供應商|buyer=買家|vend=v. 販賣|a street vendor=街頭小販;a software vendor=軟體供應商|

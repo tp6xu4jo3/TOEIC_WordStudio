@@ -11,14 +11,12 @@ withdrawal|Customers may make a cash withdrawal at any of our machines without a
 previously|Ms. Tanaka previously worked as an auditor for a large insurance company.|田中女士之前在一家大型保險公司擔任稽核人員。|formerly=以前;before=以前|subsequently=隨後|previous=adj. 先前的|previously owned=二手的;previously announced=先前公布的|
 due|The first payment on the new copier is due on the tenth of March.|新影印機的第一期款項在三月十日到期。|payable=應付的|||due date=到期日;membership dues=會費|due to=由於;due on=在…到期
 expect|We expect the new branch to become profitable within two years.|我們預期新分行在兩年內就會開始獲利。|anticipate=預期||expectation=n. 期望；預期;expected=adj. 預期的;expectancy=n. 預期|as expected=如預期;than expected=比預期|expect A of B=對B抱有A的期望
-certificate|Participants who finish all six sessions will receive a certificate of completion.|上完全部六堂課的學員將獲頒結業證書。|||certify=v. 證明；認證;certification=n. 認證;certified=adj. 經認證的|birth certificate=出生證明;gift certificate=禮券;certificate of deposit=定期存單|
 document|Please sign the last page of the document and return it by fax.|請在文件最後一頁簽名，並以傳真回傳。|paper=文件;record=記錄||documentation=n. 證明文件；文件紀錄;documentary=n. 紀錄片|legal document=法律文件;sign a document=簽署文件|
 bill|The electricity bill was higher than usual because of the heat wave.|因為熱浪來襲，電費帳單比平常高。|invoice=發票；帳單;charge=收費||billing=n. 開立帳單|pay a bill=付帳單;utility bill=水電費帳單;pass a bill=通過法案|bill A for B=就B向A收費
 study|A recent study shows that short breaks improve workers' concentration.|最近一項研究顯示，短暫休息有助於提升員工的專注力。|research=研究||student=n. 學生;studious=adj. 好學的|case study=個案研究;conduct a study=進行研究|study for=為（考試）讀書
 summary|The first page gives a summary of the main findings for busy readers.|第一頁為忙碌的讀者提供主要發現的摘要。|outline=概要;synopsis=概要||summarize=v. 總結|executive summary=執行摘要;in summary=總之|summary of=…的摘要
 lower|The central bank decided to lower interest rates to encourage borrowing.|中央銀行決定調降利率，以鼓勵民眾借貸。|reduce=降低;cut=削減|raise=提高;increase=增加;upper=上部的|low=adj./adv. 低的；低|lower the price=降價;lower costs=降低成本|
 transaction|Each transaction is recorded automatically, so you can review your spending anytime.|每筆交易都會自動記錄，您可以隨時檢視自己的消費。|deal=交易||transact=v. 交易；處理（業務）|business transaction=商業交易;complete a transaction=完成交易|
-identification|You must show photo identification when you pick up the tickets.|取票時必須出示附照片的身分證明文件。|||identify=v. 辨識;identity=n. 身分;identifiable=adj. 可辨識的|photo identification=附照片的證件;identification card=身分證；識別證;proof of identification=身分證明|
 dissatisfaction|Long waiting times are the main cause of customer dissatisfaction.|等候時間過長是顧客不滿的主因。|discontent=不滿;displeasure=不悅|satisfaction=滿意|dissatisfied=adj. 不滿的;dissatisfy=v. 使不滿|express dissatisfaction=表達不滿;customer dissatisfaction=顧客不滿|dissatisfaction with=對…的不滿
 in common|The two founders have a lot in common, including a love of sailing.|兩位創辦人有許多共同點，其中之一就是熱愛帆船。||||have in common=有共同點|in common with=與…一樣
 interest|This account pays two percent interest on balances over ten thousand dollars.|這個帳戶餘額超過一萬元的部分可享百分之二的利息。|attract=吸引|bore=使厭煩|interested=adj. 感興趣的;interesting=adj. 有趣的|interest rate=利率;conflict of interest=利益衝突;pay interest=支付利息|interest in=對…的興趣
@@ -50,7 +48,6 @@ credit card number|Never give your credit card number to someone who calls you u
 float|Small boats float beside the wooden pier, waiting for passengers.|小船漂浮在木造碼頭旁，等候乘客上船。|drift=漂流|sink=下沉|floating=adj. 漂浮的；浮動的||float on=漂浮在…上
 for a short time|The website will be unavailable for a short time while we upgrade the server.|我們升級伺服器時，網站會暫停服務一小段時間。|briefly=短暫地|for a long time=長時間|||
 gesture|Sending flowers to the retiring manager was a thoughtful gesture.|送花給即將退休的經理，是一番貼心的心意。|signal=示意；手勢||gesticulate=v. 做手勢|hand gesture=手勢;gesture of goodwill=善意的表示|gesture to=向…示意
-hand|Could you hand me the stapler on the top shelf, please?|可以請你把架子最上層的釘書機遞給我嗎？|pass=遞給||handful=n. 一把；少數;handy=adj. 方便的|give someone a hand=幫某人的忙;on the other hand=另一方面;shake hands=握手|hand in=繳交;hand out=分發
 next to|The printer next to the copy room is out of paper.|影印室旁邊的那台印表機沒紙了。|beside=在…旁邊;adjacent to=緊鄰…|far from=離…很遠||next to nothing=幾乎沒有|
 password|Employees must change their password every ninety days for security reasons.|基於安全考量，員工每九十天必須更換一次密碼。|passcode=密碼|||reset a password=重設密碼;enter a password=輸入密碼|
 coin|The vending machine rejected my coin because it was badly bent.|那枚硬幣彎得太厲害，自動販賣機不收。|invent=創造（新詞）||coinage=n. 硬幣；新創詞|coin a phrase=創造新詞語;commemorative coin=紀念幣|

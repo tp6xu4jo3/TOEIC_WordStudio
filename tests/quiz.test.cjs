@@ -173,8 +173,9 @@ test('錯題優先，同義題只標一字也能連同題組完整練習',()=>{
  assert.ok(q.options.some(o=>o.correct&&o.text===focus));
 });
 
-test('Day 5–30 每個詞條都有中英例句，字詞關係格式正確且互不矛盾',()=>{
+test('Day 1–30 每個詞條都有中英例句，字詞關係格式正確且互不矛盾',()=>{
  const {check,DAYS}=require('../scripts/check_details.cjs'),sentences=new Map();
+ assert.deepEqual(DAYS,Array.from({length:30},(_,i)=>i+1));
  for(const day of DAYS){
   const {rows,errors,missing}=check(day,sentences);
   assert.deepEqual(errors,[],'DAY '+day);
@@ -196,16 +197,16 @@ test('補充資料解析：空欄保留、字族帶詞性、格式錯誤會指�
 test('例句比對只認詞形變化，不把字首相同的字當成同一字',()=>{
  const {has}=require('../scripts/check_details.cjs');
  for(const [term,text] of [['expert','She has ten years of experience.'],['current','Pay in local currency.'],['base','It is in the basement.'],['tend','A tender offer was made.'],['organ','They organized a tour.']])assert.equal(has(term,text),false,term);
- for(const [term,text] of [['expert','Two experts agreed.'],['apply','He applied for the job.'],['stop','The bus stopped.'],['equip','A fully equipped gym.'],['make a decision','They are making a decision.'],['foresee','Nobody foresaw it.'],["cross one's arms",'He crossed his arms.'],['shelf','Fill the shelves.']])assert.equal(has(term,text),true,term);
+ for(const [term,text] of [['expert','Two experts agreed.'],['apply','He applied for the job.'],['concern about/over','They voiced concern over costs.'],['make a point of -ing','He makes a point of calling.'],['stop','The bus stopped.'],['equip','A fully equipped gym.'],['make a decision','They are making a decision.'],['foresee','Nobody foresaw it.'],["cross one's arms",'He crossed his arms.'],['shelf','Fill the shelves.']])assert.equal(has(term,text),true,term);
  assert.equal(has('early','Come earlier.','副詞'),true);assert.equal(has('early','Come earlier.','名詞'),false);
 });
 test('審核刪除的錯配關係不會再出現；詞條與補充資料同步',()=>{
  require('../js/details.js');
  const {parse,norm}=globalThis.WordDetails,rows=new Map(),bank=[];
- for(let day=5;day<=30;day++){
+ for(let day=1;day<=30;day++){
   const name=String(day).padStart(2,'0');
   for(const row of parse(fs.readFileSync(path.join(root,'data','details',name+'.txt'),'utf8')))rows.set(norm(row.en),row);
-  bank.push(...JSON.parse(fs.readFileSync(path.join(root,'data','days',name+'.json'),'utf8')));
+  if(day>4)bank.push(...JSON.parse(fs.readFileSync(path.join(root,'data','days',name+'.json'),'utf8')));
  }
  const page={window:{WORDSTUDIO_WORDS:[...words,...bank]}};
  for(const file of ['data/antonyms.js','data/enrichment.js'])vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),page);
@@ -255,6 +256,28 @@ test('Day 1–4 個別載入失敗時其他編號不變，重試後補回且不�
  assert.equal(loaded.length,5207);assert.equal(new Set(loaded.map(w=>w.id)).size,5207);
  assert.equal(loaded.find(w=>w.day===4).id,655);
 });
+test('Day 1–4 每筆都顯示中英例句，沿用原有英文例句；既有中英對照優先',async()=>{
+ const {window,words:loaded}=await openSite(),D=window.WordDetails,paired=window.WORDSTUDIO_EXAMPLES,extra=window.WORDSTUDIO_EXTRA_EXAMPLES;
+ const first=loaded.filter(w=>w.day<=4);assert.equal(first.length,824);let kept=0;
+ for(const w of first){
+  const k=D.norm(w.en),bank=paired[k]||extra[k],found=D.exampleFor(w,bank);
+  assert.ok(found?.[0]&&/[\u4e00-\u9fff]/.test(found[1]||''),w.day+' '+w.en);assert.ok(D.relationsFor(w),w.en);
+  if(paired[k]&&!window.WORDSTUDIO_HOMOGRAPHS[k])assert.deepEqual(plain(found),plain(paired[k]));
+  if(found[0]===bank[0])kept++;
+ }
+ assert.ok(kept>=750,'沿用原例句 '+kept);
+});
+test('Day 1–4 補充資料載入失敗：詞條不受影響、退回英文例句，重試後補齊',async()=>{
+ let down=true;
+ const {window,words:loaded,failed}=await openSite(file=>down&&/details\/0[1-4]\.txt/.test(file));
+ assert.deepEqual(failed,[]);assert.equal(loaded.length,5207);assert.deepEqual(plain(window.WORDSTUDIO_DETAILS_FAILED),[1,2,3,4]);
+ const D=window.WordDetails,show=w=>D.exampleFor(w,window.WORDSTUDIO_EXAMPLES[D.norm(w.en)]||window.WORDSTUDIO_EXTRA_EXAMPLES[D.norm(w.en)]);
+ for(const w of loaded.filter(w=>w.day<=4))assert.ok(show(w)?.[0],w.en);
+ const word=loaded.find(w=>w.en==='candidate');assert.equal(show(word)[1],undefined);assert.equal(D.relationsFor(word),null);
+ assert.ok(D.relationsFor(loaded.find(w=>w.en==='sophisticated')));
+ down=false;await window.loadCatalog();
+ assert.deepEqual(plain(window.WORDSTUDIO_DETAILS_FAILED),[]);assert.match(show(word)[1],/應徵者/);assert.equal(loaded.length,5207);
+});
 test('載入不完整時儲存難字，不會遺失未載入詞條的標記',()=>{
  const Pref=ctx.window.WordStudioPreferences,saved={'resume\u241f名詞':true},data=new Map([[Pref.STORAGE_KEY,JSON.stringify(saved)]]);
  const some=words.filter(w=>w.en==='qualify').map(w=>({...w}));
@@ -274,7 +297,7 @@ test('同拼不同詞性：每筆都有詞性相符的例句，所有關係都�
   for(const x of need)assert.ok(spec.items?.[D.norm(x)],`${en}：${x} 未標明詞性`);
   for(const w of by.get(en)){
    const bank=window.WORDSTUDIO_EXAMPLES[en]||window.WORDSTUDIO_EXTRA_EXAMPLES[en],found=D.exampleFor(w,bank);
-   assert.ok(found?.[0],en+' '+w.pos);
+   assert.ok(found?.[0]&&found[1],en+' '+w.pos);
    if(D.kinds(w.pos).length===1){assert.ok(!used.has(found[0]),en+' 不同詞性共用例句');used.add(found[0]);}
   }
  }
@@ -286,8 +309,8 @@ test('單字卡：resume 履歷與繼續、ban、permit 的內容依詞性分開
  const noun=view('resume','名詞'),both=view('resume','名詞／動詞');
  assert.match(noun.example,/updated resume/);assert.deepEqual([noun.syn,noun.ant,noun.forms,noun.phrases],[[],[],[],['submit a resume']]);
  assert.match(both.example,/Flights will resume/);assert.deepEqual(both.syn,['restart']);assert.deepEqual(both.forms,['resumption']);
- assert.deepEqual(view('ban','名詞').ant,[]);assert.deepEqual(view('ban','名詞').syn,[]);
- assert.deepEqual(view('ban','動詞').ant,['allow']);assert.ok(view('ban','動詞').syn.includes('prohibit'));
+ assert.deepEqual(view('ban','名詞').ant,[]);assert.deepEqual(view('ban','名詞').syn,['prohibition']);
+ assert.deepEqual(view('ban','動詞').ant,['allow']);assert.ok(view('ban','動詞').syn.includes('prohibit'));assert.ok(!view('ban','動詞').syn.includes('prohibition'));
  assert.deepEqual(view('permit','動詞').syn,['allow']);
  assert.ok(!view('forbid','動詞').antZh.includes('執照'));
  assert.deepEqual(view('access','動詞').phrases,['access the documents']);

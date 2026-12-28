@@ -13,10 +13,8 @@ remain|Please remain seated until the aircraft has come to a complete stop.|飛�
 limited|Seating is limited, so register early for the tax workshop.|座位有限，欲參加稅務研習請及早報名。|restricted=受限制的|unlimited=無限的|limit=v./n. 限制;limitation=n. 限制|a limited edition=限量版;for a limited time=限時|limited to=僅限於
 costly|Skipping routine maintenance proved to be a costly mistake for the factory.|事實證明，省略例行保養讓工廠付出了高昂的代價。|expensive=昂貴的;pricey=價格高的|inexpensive=不貴的;cheap=便宜的|cost=n./v. 成本；花費|a costly mistake=代價高昂的錯誤|
 particular|Mr. Ito is very particular about how his coffee is brewed.|伊藤先生對咖啡的沖煮方式非常講究。|specific=特定的;fussy=挑剔的|general=一般的|particularly=adv. 尤其|in particular=尤其;pay particular attention to=特別注意|particular about=對…很講究
-drastic|The airline took drastic measures, cutting half of its routes overnight.|該航空公司採取激烈手段，一夕之間砍掉半數航線。|extreme=極端的;radical=徹底的|moderate=溫和的|drastically=adv. 大幅地|take drastic measures=採取激烈手段;a drastic change=劇烈的改變|
 evenly|Spread the glue evenly across the back of the tile.|將黏著劑均勻塗抹在磁磚背面。|uniformly=均勻地;equally=平均地|unevenly=不均勻地|even=adj. 平均的；平坦的;evenness=n. 均勻|be evenly distributed=平均分布;evenly matched=勢均力敵的|
 evidence|Investigators found no evidence that the fire was started deliberately.|調查人員並未發現任何蓄意縱火的證據。|proof=證據||evident=adj. 明顯的;evidently=adv. 顯然|gather evidence=蒐集證據;a piece of evidence=一項證據|evidence of=…的證據
-prospect|Job prospects for skilled welders look excellent this year.|今年熟練焊工的就業前景看來一片大好。|outlook=前景;likelihood=可能性||prospective=adj. 預期的；潛在的|job prospects=就業前景;have good prospects=前景看好|prospect of=…的可能性
 lead|Dr. Shah will lead the research team while the director is abroad.|主任出國期間，將由沙阿博士帶領研究團隊。|guide=引導;head=帶領；主管|follow=跟隨|leader=n. 領導者;leadership=n. 領導力;leading=adj. 領先的；主要的|take the lead=帶頭；取得領先|lead to=導致；通往
 fall|Share prices fell sharply after the company recalled its best-selling car.|該公司召回最暢銷車款後，股價應聲重挫。|drop=下降；落下;decline=下降|rise=上升||fall asleep=睡著;fall behind schedule=進度落後|fall by=下跌（幅度）;fall into=陷入；落入
 period|New employees must complete a three-month probation period.|新進員工必須完成三個月的試用期。|||periodic=adj. 定期的;periodically=adv. 定期地;periodical=n. 期刊|a trial period=試用期;a grace period=寬限期|
@@ -130,7 +128,6 @@ surge|A surge in ticket sales crashed the theater's website.|門票銷量暴增�
 synergy|The merger created synergy between their software and our hardware business.|這樁合併案讓他們的軟體事業和我們的硬體事業發揮了綜效。|||synergistic=adj. 協同的|create synergy=創造綜效|synergy between=…之間的協同效應
 synthesis|The report is a synthesis of data from twelve separate surveys.|這份報告綜合了十二項不同調查的資料。|combination=結合|analysis=分析|synthesize=v. 綜合；合成;synthetic=adj. 合成的|protein synthesis=蛋白質合成|synthesis of=…的綜合
 tactics|High-pressure sales tactics often drive customers away.|強迫推銷的手法往往會把顧客嚇跑。|strategies=策略||tactical=adj. 戰術的;tactically=adv. 戰術上;tactician=n. 戰術家|sales tactics=銷售手法;delaying tactics=拖延戰術|
-unemployment|Unemployment rose slightly after the shipyard laid off 500 workers.|造船廠裁員500人後，失業率略微上升。|joblessness=失業|employment=就業|unemployed=adj. 失業的|the unemployment rate=失業率;unemployment benefits=失業救濟金|
 variable|Mountain weather is highly variable, so bring a waterproof jacket.|山區天氣變化多端，請攜帶防水外套。|changeable=易變的;inconsistent=不一致的|constant=固定的；不變的|vary=v. 變化;variation=n. 變化;variability=n. 易變性|a variable interest rate=浮動利率|
 vicious circle|Borrowing to repay old loans soon becomes a vicious circle.|借新還舊很快就會陷入惡性循環。|vicious cycle=惡性循環|virtuous circle=良性循環||be caught in a vicious circle=陷入惡性循環|
 without a doubt|This is without a doubt the best noodle shop in town.|這無疑是鎮上最好吃的麵店。|undoubtedly=無疑地;definitely=肯定地||||
@@ -138,7 +135,6 @@ billing address|Your billing address must match the one on your credit card stat
 government grant|The laboratory bought new microscopes with a government grant.|實驗室用政府補助金添購了新的顯微鏡。|government subsidy=政府補貼|||apply for a government grant=申請政府補助|
 market value|The house sold for well above its market value.|這棟房子的成交價遠高於市場價值。||||fair market value=合理市價|
 pull down|The city will pull down the abandoned theater to build a park.|市府將拆除那座廢棄戲院，興建公園。|demolish=拆除;tear down=拆毀|put up=搭建||pull down the blinds=拉下百葉窗|
-stationary|The truck hit a stationary car parked beside the road.|卡車撞上一輛停在路邊靜止不動的車。|motionless=靜止的;immobile=不動的|moving=移動的;mobile=可移動的||a stationary bike=健身腳踏車;remain stationary=保持不動|
 abate|The ferry will leave as soon as the strong winds abate.|強風一減弱，渡輪就會啟航。|subside=平息；減弱;ease=緩和|intensify=增強|abatement=n. 減輕|noise abatement=減少噪音|
 cease|The factory will cease production at the end of June.|這家工廠將於六月底停產。|stop=停止;halt=停止|begin=開始;continue=繼續|cessation=n. 停止;ceaseless=adj. 不停的|cease operations=停止營運|
 conspicuously|The new price list was conspicuously displayed beside the cash register.|新的價目表醒目地擺在收銀機旁。|noticeably=明顯地;prominently=顯眼地|inconspicuously=不顯眼地|conspicuous=adj. 顯眼的|be conspicuously absent=缺席得很顯眼|
@@ -162,7 +158,6 @@ parent company|The parent company has agreed to cover its subsidiary's debts.|�
 privatization|Critics fear that the privatization of the railway will raise fares.|批評者擔心鐵路民營化會導致票價上漲。||nationalization=國有化|privatize=v. 使民營化;private=adj. 私人的||privatization of=…的民營化
 rebound|Tourism is expected to rebound once travel restrictions are lifted.|一旦旅遊限制解除，觀光業可望回溫。|recover=恢復;bounce back=反彈；恢復|||a strong rebound=強勁反彈|rebound from=從…中恢復
 runner-up|The runner-up in the design contest received a new laptop.|設計比賽的亞軍獲得一台新筆電。|second-place winner=第二名||||
-secondary effect|Reduced traffic noise was a welcome secondary effect of the new subway.|交通噪音減少，是新捷運帶來的可喜附帶效應。|side effect=附帶作用|primary effect=主要影響|||
 sluggish|Sluggish sales forced the retailer to close six branches.|銷售低迷，迫使這家零售商關閉六間分店。|slow=緩慢的;stagnant=停滯的|brisk=興隆的；輕快的|sluggishly=adv. 遲緩地;sluggishness=n. 遲緩|sluggish growth=成長遲緩;feel sluggish=感到懶洋洋的|
 stagnation|Years of economic stagnation drove many young workers overseas.|多年的經濟停滯迫使許多年輕勞工出走海外。|slump=不景氣|growth=成長|stagnate=v. 停滯;stagnant=adj. 停滯的|economic stagnation=經濟停滯|
 volatile|Oil prices remain volatile because of tension in the region.|由於該地區局勢緊張，油價仍然劇烈波動。|unstable=不穩定的;unpredictable=難以預測的|stable=穩定的|volatility=n. 波動性|a volatile market=動盪的市場|

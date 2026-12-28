@@ -150,7 +150,8 @@ async function loadDays(){
 }
 function showCatalogStatus(failed,lacking){
  const box=$('#catalogStatus');box.hidden=!failed.length&&!lacking.length;if(box.hidden)return;
- const describe=(days,extra)=>!WORDS.length?'詞庫載入失敗，請檢查網路；在本機使用時須透過本機伺服器開啟。':[days.length?`DAY ${days.join('、')} 載入失敗，其他 DAY 可正常使用。`:'',extra.length?`DAY ${extra.join('、')} 的例句與字詞關係載入失敗，單字仍可使用。`:''].join('');
+ // 詞條本身沒載入的 DAY 不再重複說明例句；Day 1–4 另有隨頁面載入的英文例句。
+ const describe=(days,lost)=>{const extra=lost.filter(d=>!days.includes(d));return !WORDS.length?'詞庫載入失敗，請檢查網路；在本機使用時須透過本機伺服器開啟。':[days.length?`DAY ${days.join('、')} 載入失敗，其他 DAY 可正常使用。`:'',extra.length?`DAY ${extra.join('、')} 的例句翻譯與字詞關係載入失敗，單字仍可使用${extra.some(d=>d<=4)?'，DAY 1–4 暫時顯示英文例句':''}。其他 DAY 的相同單字也可能受影響。`:''].join('');};
  box.innerHTML=`<span>${describe(failed,lacking)}</span> <button type="button" class="clear-filter">重試</button>`;
  const [text,button]=box.children;
  // 刷題頁會在 document 攔截 Enter；焦點在此按鈕時只執行重試。

@@ -9,7 +9,7 @@ const root=path.resolve(__dirname,'..');
 require(path.join(root,'js','details.js'));
 const {parse,norm,FIELDS}=globalThis.WordDetails;
 const pad=d=>String(d).padStart(2,'0');
-const DAYS=Array.from({length:26},(_,i)=>i+5);
+const DAYS=Array.from({length:30},(_,i)=>i+1);
 
 const owner=new Map(),plan=new Map(),bank=new Map();
 for(const day of DAYS){
@@ -24,7 +24,7 @@ const SIMPLIFIED=/[们这个来时为国会说对学过还没东车长门问间�
 const MAINLAND=/反饋|信息|軟件|硬件|互聯網|網絡|視頻|打印|服務器|出租車|公交|合同|保修|擁堵|志願者|帶薪|運營|定制|錄像|營銷|解僱|搜索|質量(?!單位)|鼠標|屏幕|默認|文件夾|公文包|報銷|簡歷|酒店|早上好|土豆|西紅柿|冰箱貼|幾率|激光|數碼|快餐盒|復印|複印/;
 const PREP=/\b(?:about|above|across|after|against|ahead|along|amid|among|around|as|aside|at|away|back|before|behind|below|beneath|beside|between|beyond|by|despite|down|during|except|for|forward|from|in|inside|into|like|near|of|off|on|onto|out|over|past|per|round|since|than|through|throughout|to|toward|towards|under|until|up|upon|via|with|within|without)\b/i;
 const IRREGULAR={be:'is are was were am been being',bear:'bore born borne',beat:'beaten',begin:'began begun',child:'children',foresee:'foresaw foreseen',kneel:'knelt',man:'men',person:'people',woman:'women',foot:'feet',tooth:'teeth',undertake:'undertook undertaken',oversee:'oversaw overseen',mislead:'misled',forbid:'forbade forbidden',spread:'spread',bend:'bent',bid:'bid',bind:'bound',bite:'bit bitten',blow:'blew blown',break:'broke broken',bring:'brought',build:'built',buy:'bought',catch:'caught',choose:'chose chosen',come:'came',deal:'dealt',dig:'dug',do:'did does done',draw:'drew drawn',drink:'drank drunk',drive:'drove driven',eat:'ate eaten',fall:'fell fallen',feed:'fed',feel:'felt',fight:'fought',find:'found',fly:'flew flown flies',forget:'forgot',freeze:'froze frozen',get:'got gotten',give:'gave given',go:'went gone goes',grow:'grew grown',hang:'hung',have:'has had having',hear:'heard',hide:'hid hidden',hold:'held',keep:'kept',know:'knew known',lay:'laid',lead:'led',leave:'left',lend:'lent',lie:'lay lain lying',light:'lit',lose:'lost losing',make:'made making',mean:'meant',meet:'met',pay:'paid',ride:'rode ridden',ring:'rang rung',rise:'rose risen',run:'ran',say:'said',see:'saw seen',seek:'sought',sell:'sold',send:'sent',set:'set',shake:'shook shaken',shine:'shone',show:'shown',shrink:'shrank shrunk',sing:'sang sung',sink:'sank sunk',sit:'sat',sleep:'slept',speak:'spoke spoken',spend:'spent',spill:'spilt',stand:'stood',steal:'stole stolen',stick:'stuck',strike:'struck',sweep:'swept',swell:'swollen',swim:'swam swum',take:'took taken',teach:'taught',tear:'tore torn',tell:'told',think:'thought',throw:'threw thrown',tie:'tying',undergo:'underwent undergone',understand:'understood',uphold:'upheld',overcome:'overcame',overtake:'overtook',wear:'wore worn',win:'won',wind:'wound',withdraw:'withdrew withdrawn',withhold:'withheld',write:'wrote written',my:'our his her their your'};
-const SKIP=/^(?:a|b|the|an|one's|oneself|someone|someone's|something|somebody|doing|sb|sth|that|be|do|my|and|or|of\/for|ing)$/;
+const SKIP=/^(?:-ing|a|b|the|an|one's|oneself|someone|someone's|something|somebody|doing|sb|sth|that|be|do|my|and|or|of\/for|ing)$/;
 const words=v=>norm(v).replace(/[’]/g,"'").split(/[^a-z0-9'-]+/).filter(Boolean);
 /* 只接受規則變化形與上表的不規則變化；不比對字首，以免把 experience 當成 expert。 */
 const inflections=(w,graded)=>{
@@ -37,7 +37,9 @@ const inflections=(w,graded)=>{
  return graded?out:out.filter(x=>!/(?:er|est|ier|iest)$/.test(x.slice(w.length-1)));
 };
 const same=(want,got,graded)=>want===got||(IRREGULAR[want]||'').split(' ').includes(got)||inflections(want,graded).includes(got);
-const has=(term,text,pos='')=>{const tokens=words(text).flatMap(t=>[t,...t.split(/[-']/)]);return words(term.replace(/\(.*?\)/g,' ')).every(w=>SKIP.test(w)||tokens.some(t=>same(w,t,/形容詞|副詞/.test(pos))));};
+const has=(term,text,pos='')=>{const tokens=words(text).flatMap(t=>[t,...t.split(/[-']/)]);const found=w=>SKIP.test(w)||tokens.some(t=>same(w,t,/形容詞|副詞/.test(pos)));
+ // 斜線代表任選其一，如 concern about/over。
+ return norm(term).replace(/\(.*?\)/g,' ').split(/\s+/).every(part=>part.split('/').some(option=>words(option).every(found)));};
 
 function check(day,sentences){
  const errors=[],warnings=[],todo=new Map(plan.get(day).map(w=>[norm(w.en),w]));

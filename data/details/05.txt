@@ -2,7 +2,6 @@ sophisticated|The factory uses sophisticated sensors that detect even the tinies
 timely|Thanks to your timely reminder, I renewed my passport before the trip.|多虧你及時提醒，我才在出發前換好了護照。|prompt=及時的|untimely=不合時宜的|timeliness=n. 及時|in a timely manner=及時地|
 realistically|Realistically, we cannot finish the renovation before the end of June.|說實在的，我們不可能在六月底前完成整修。||unrealistically=不切實際地|realistic=adj. 實際的;reality=n. 現實;realism=n. 寫實主義|realistically speaking=實際來說|
 promptly|The support team replied promptly and solved my login problem within minutes.|客服團隊很快就回覆，幾分鐘內便解決了我的登入問題。|immediately=立即;quickly=迅速地|belatedly=延遲地|prompt=adj. 迅速的;promptness=n. 迅速|respond promptly=迅速回應|
-accessible|The new museum is easily accessible by subway from the city center.|從市中心搭地鐵就能輕鬆抵達這座新博物館。|reachable=可到達的|inaccessible=無法進入的|access=n./v. 進入；取得;accessibility=n. 可達性|easily accessible=容易到達的|accessible to=可供…使用；易於…理解
 implement|Management plans to implement the new safety rules at every branch next month.|管理階層打算下個月在各分店實施新的安全規定。|carry out=實施；執行;execute=執行||implementation=n. 實施|implement a plan=執行計畫;farm implements=農具|
 feedback|We collected feedback from two hundred diners before changing the menu.|我們蒐集了兩百位用餐顧客的意見，才更動菜單。||||positive feedback=正面的意見;customer feedback=顧客意見|feedback on=對…的意見
 outstanding|Ms. Rivera received a bonus for her outstanding performance in overseas sales.|里維拉女士在海外業務上表現傑出，因此獲得一筆獎金。|excellent=優秀的;exceptional=卓越的|mediocre=平庸的|outstandingly=adv. 傑出地|outstanding achievement=傑出的成就|
@@ -11,7 +10,6 @@ replacement|The store sent me a replacement because the first blender arrived br
 announcement|Passengers rushed to Gate 12 after hearing the final boarding announcement.|旅客一聽到最後登機廣播，便趕往12號登機門。|||announce=v. 宣布;announcer=n. 播報員|make an announcement=宣布；發布公告|announcement about=關於…的公告
 department|Our legal department must review every contract before it is signed.|每份合約簽署前，都必須先由我們的法務部門審閱。|division=部門||departmental=adj. 部門的|department store=百貨公司;department head=部門主管|
 permanently|The downtown branch closed permanently after forty years of business.|市區那家分店營業四十年後永久歇業了。||temporarily=暫時地|permanent=adj. 永久的;permanence=n. 永久|permanently closed=永久停業|
-fulfill|The supplier failed to fulfill its promise to deliver the chairs by Friday.|供應商沒有履行在週五前送達椅子的承諾。|satisfy=滿足||fulfillment=n. 實現；履行;fulfilling=adj. 令人滿足的|fulfill an order=完成訂單出貨;fulfill a requirement=符合要求|
 outline|At the kickoff meeting, the director will outline our goals for the year.|在啟動會議上，總監將概述我們今年的目標。|summarize=概述|||a brief outline=簡短的大綱;outline a plan=概述計畫|outline of=…的大綱
 explain|Could you explain how this expense form should be filled out?|可以請你說明這張費用申請表該怎麼填嗎？|clarify=闡明||explanation=n. 解釋;explanatory=adj. 說明的|explain the reason=說明原因|explain A to B=向B解釋A
 contain|This envelope contains your room key and two breakfast vouchers.|這個信封裡裝有您的房間鑰匙和兩張早餐券。|include=包含||container=n. 容器；貨櫃;containment=n. 控制；遏止|contain ingredients=含有成分|
@@ -26,7 +24,6 @@ remainder|Pay half now and the remainder when the furniture is delivered.|請先
 essential|Clear communication is essential when team members work in different time zones.|團隊成員身處不同時區時，清楚的溝通不可或缺。|necessary=必要的;vital=極重要的|unnecessary=不必要的;nonessential=非必要的|essentially=adv. 本質上;essence=n. 本質|play an essential role=扮演不可或缺的角色|essential for=對…必要的;essential to=對…不可或缺的
 divide|Let's divide the work so that each of us calls ten customers.|我們把工作分一分，每人各打電話給十位客戶吧。|split=分開；劃分|unite=使結合;combine=合併|division=n. 劃分；部門;divisible=adj. 可除盡的|divide equally=平均分配|divide A into B=將A分成B
 major|Traffic noise is a major complaint among guests staying on the lower floors.|交通噪音是低樓層住客的主要抱怨之一。|main=主要的|minor=次要的|majority=n. 大多數|a major problem=重大問題;play a major role=扮演重要角色|major in=主修
-compliance|Inspectors visited the plant to check its compliance with fire regulations.|稽查人員到工廠視察，確認其是否符合消防法規。|conformity=符合；遵從|noncompliance=不遵守;violation=違反|comply=v. 遵守;compliant=adj. 符合規定的|in compliance with=遵照|compliance with=對…的遵守
 clarify|I emailed the landlord to clarify who pays for the water.|我寫電子郵件給房東，釐清水費該由誰支付。|explain=說明;make clear=釐清|confuse=使混淆|clarification=n. 澄清;clarity=n. 清晰|clarify a point=釐清某一點|
 face|Small bookstores face strong competition from online retailers.|小型書店面臨網路零售商的激烈競爭。|confront=面對|avoid=迴避|facial=adj. 臉部的|face a challenge=面對挑戰;face to face=面對面|be faced with=面臨
 follow|Visitors must follow the guide and stay on the marked path.|訪客必須跟著導覽員，並走在有標示的步道上。|obey=遵從|lead=帶領;ignore=忽視|follower=n. 追隨者;following=adj./n. 接下來的；追隨者|follow instructions=遵照指示;as follows=如下|follow up on=對…進行後續追蹤
@@ -36,7 +33,6 @@ aware|Few employees were aware that the parking fee had gone up.|沒幾個員工
 extended|The library offers extended hours during the final exam period.|圖書館在期末考期間延長開放時間。|prolonged=延長的|shortened=縮短的|extend=v. 延長;extension=n. 延長；分機;extensive=adj. 廣泛的|extended warranty=延長保固;extended family=大家庭|
 accidentally|I accidentally deleted the photos from last week's company picnic.|我不小心刪掉了上週公司野餐的照片。|unintentionally=無意地;by accident=不小心|deliberately=故意地;intentionally=故意地|accident=n. 意外;accidental=adj. 意外的||
 advisable|It is advisable to book a table in advance on weekends.|週末用餐最好提前訂位。|wise=明智的;sensible=明智的|inadvisable=不明智的|advise=v. 建議;advice=n. 忠告;adviser=n. 顧問|it is advisable to do=最好做…|
-concerned|Residents are concerned that the airport expansion will bring more noise.|居民擔心機場擴建會帶來更多噪音。|worried=擔心的;anxious=焦慮的|unconcerned=不擔心的|concern=n./v. 擔憂;concerning=prep. 關於|as far as I'm concerned=就我而言;the parties concerned=相關各方|concerned about=擔心;concerned with=與…有關
 speak|Dr. Lin will speak about sleep and productivity at Thursday's seminar.|林博士將在週四的研討會上談睡眠與工作效率。|talk=說話||speaker=n. 講者；喇叭;speech=n. 演講;spoken=adj. 口語的|speak up=大聲說；直言|speak to=和…說話;speak about=談論
 briefcase|He left his briefcase on the train with all the contracts inside.|他把公事包忘在火車上，所有合約都在裡面。||||carry a briefcase=提著公事包|
 business trip|Keep every receipt from your business trip so you can be reimbursed.|出差的收據請全部留好，以便報帳。||||go on a business trip=去出差|
@@ -114,7 +110,6 @@ followed by|The ceremony begins at ten, followed by lunch in the garden.|典禮�
 interruption|The violinist played for an hour without interruption.|小提琴家一口氣演奏了一小時，中間沒有停頓。|disruption=中斷；擾亂||interrupt=v. 打斷;interrupted=adj. 中斷的|without interruption=不間斷地|interruption to=…的中斷
 make sure|Make sure all the windows are closed before you set the alarm.|設定保全前，請確認所有窗戶都已關好。|ensure=確保;see to it that=務必使…|||make sure that=確保…|make sure of=確定
 mislabeled|Several boxes were mislabeled, so the medicine went to the wrong hospital.|有幾個箱子貼錯標籤，結果藥品送錯了醫院。|||label=n./v. 標籤；貼標籤;mislabel=v. 貼錯標籤|a mislabeled package=標示錯誤的包裹|
-observant|An observant guard noticed that the back door had been forced open.|一名細心的警衛發現後門有被撬開的痕跡。|perceptive=觀察敏銳的;attentive=留意的|unobservant=不留意的|observe=v. 觀察;observation=n. 觀察;observer=n. 觀察者||
 persuade|The agent persuaded us to buy travel insurance for the ski trip.|業務員說服我們為滑雪之旅購買旅遊保險。|convince=說服|dissuade=勸阻|persuasion=n. 說服;persuasive=adj. 有說服力的;persuasively=adv. 有說服力地|persuade someone to do=說服某人做…|persuade A into B=說服A做B
 proposed|The proposed bridge would cut the drive to the coast by half.|擬建的橋樑可讓前往海岸的車程縮短一半。|suggested=建議的||propose=v. 提議;proposal=n. 提案;proposition=n. 主張；提議|proposed budget=預算草案;proposed changes=擬議的變更|
 rephrase|Could you rephrase the question? I'm not sure what you mean.|可以請您換個方式問嗎？我不太確定您的意思。|reword=改寫措辭||phrase=n./v. 片語；措辭|rephrase a question=換個方式問問題|
@@ -143,13 +138,11 @@ put down|Put down your pen when the examiner says time is up.|監考人員宣布
 reach the solution|After hours of debate, the two sides finally reached the solution together.|經過數小時的辯論，雙方終於一起找到了解決方案。|||||
 recharge|A week at the beach helped me rest and recharge.|在海邊待了一週，讓我得到休息、恢復了活力。|||charge=n./v. 費用；充電;rechargeable=adj. 可充電的|recharge a battery=替電池充電;recharge one's batteries=養精蓄銳|
 smock|The painter wore a smock to protect her clothes from splashes.|畫家穿上罩衫，以免衣服被顏料濺到。|||||
-accessibility|Ramps were added to improve accessibility for wheelchair users.|為了讓輪椅使用者更方便進出，現場增設了坡道。||inaccessibility=難以進入|access=n./v. 進入；取得;accessible=adj. 可進入的|improve accessibility=改善無障礙環境|accessibility to=…的可及性
 coordinator|The event coordinator checked the seating plan one last time.|活動協調員最後一次確認了座位表。|organizer=組織者||coordinate=v. 協調;coordination=n. 協調|event coordinator=活動協調員|
 customary|It is customary to leave a tip for the housekeeper in this country.|在這個國家，給房務人員小費是一種慣例。|usual=通常的;traditional=傳統的|unusual=不尋常的|custom=n. 習俗;customarily=adv. 習慣上|it is customary to do=按慣例會做…|customary for=對…而言是慣例
 disrupt|Heavy snow disrupted train service across the northern region.|大雪打亂了整個北部地區的火車營運。|interrupt=中斷;disturb=擾亂||disruption=n. 中斷；擾亂;disruptive=adj. 造成干擾的|disrupt service=使服務中斷|
 elevate|The nurse told him to elevate his injured foot on a pillow.|護理師要他把受傷的腳墊高放在枕頭上。|raise=提高;lift=抬起|lower=降低|elevation=n. 提高；海拔;elevator=n. 電梯;elevated=adj. 升高的||elevate A to B=將A提升到B
 formality|The final interview is just a formality; you already have the job.|最後一場面試只是走個形式，這份工作已經是你的了。||informality=非正式|formal=adj. 正式的;formally=adv. 正式地;formalize=v. 使正式化|customs formalities=通關手續;a mere formality=純屬形式|
-restraint|With sales falling, the company must show restraint in its spending.|由於銷售下滑，公司在支出上必須有所節制。|limitation=限制;self-control=自制||restrain=v. 抑制;restrained=adj. 克制的|show restraint=展現克制;without restraint=毫無節制地|restraint on=對…的限制
 sign out|Visitors should return their badges and sign out at the security desk.|訪客離開時應歸還識別證，並在警衛櫃檯簽退。|log out=登出|sign in=簽到；登入||sign out a book=登記借出書籍|sign out of=從…登出
 undeniable|There is undeniable evidence that the filter reduces dust in the workshop.|有不容置疑的證據顯示，這種濾網能減少工作間裡的粉塵。|indisputable=無可爭辯的;unquestionable=毋庸置疑的|questionable=有疑問的|undeniably=adv. 無可否認地;deny=v. 否認|undeniable fact=不可否認的事實|
 violation|Parking here is a violation of city rules and carries a fine.|在這裡停車違反市府規定，會被罰款。|breach=違反;infringement=侵犯|compliance=遵守|violate=v. 違反;violator=n. 違反者|traffic violation=交通違規;in violation of=違反|violation of=對…的違反

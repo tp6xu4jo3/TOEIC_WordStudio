@@ -60,7 +60,7 @@ function makeLibrary(words){
  const details=global.WordDetails,detailOf=card=>details?.relationsFor(card.entries[0])||null;
  // 同拼不同詞性的詞條只取適用的項目；字族表的衍生字除非另有標明，否則保留。
  const scoped=(word,items,isFamily)=>details?details.scope(word,items,isFamily):items;
- // 併入 Day 5–30 補充資料；已列出的同一詞不重複。
+ // 併入 details 補充資料；已列出的同一詞不重複。
  const append=(target,items,known=target)=>{
   const seen=new Set(known.map(x=>norm(x.en)));
   for(const item of items||[])if(!seen.has(norm(item.en))){seen.add(norm(item.en));target.push(item);}

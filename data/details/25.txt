@@ -4,7 +4,6 @@ divert|Police had to divert traffic around the accident scene for three hours.|�
 detour|Because the coastal road was flooded, our driver took a detour through the hills.|由於濱海公路淹水，我們的司機繞道走山路。||||take a detour=繞道;make a detour=繞路|
 fuel|Rising fuel prices have forced several airlines to increase their fares.|燃料價格上漲，迫使數家航空公司調高票價。||||fuel efficiency=燃油效率;fuel consumption=耗油量;fuel growth=帶動成長|
 malfunction|A malfunction in the ticket machine left dozens of passengers waiting at the gate.|售票機故障，害得數十名乘客在閘門前等候。|breakdown=故障||function=n./v. 功能；運作|equipment malfunction=設備故障|
-permit|You need a permit from the city to park a delivery truck here overnight.|貨車要在這裡停放過夜，必須先取得市府核發的許可證。|allow=允許;license=許可證；執照|prohibit=禁止;forbid=禁止|permission=n. 許可;permissible=adj. 可允許的|building permit=建築許可;parking permit=停車證;work permit=工作許可|
 transportation|The conference fee covers meals and transportation between the airport and the hotel.|會議費用包含餐點以及機場與飯店之間的交通。|||transport=v./n. 運送；運輸;transportable=adj. 可運送的|transportation costs=運輸成本;ground transportation=地面交通|
 opportunity|Working at the Singapore branch gave Mina an opportunity to lead her own team.|在新加坡分公司工作，讓米娜有機會帶領自己的團隊。|chance=機會||opportune=adj. 適時的;opportunist=n. 投機者|job opportunity=工作機會;seize an opportunity=把握機會|opportunity for=…的機會
 clearly|Please write your account number clearly at the top of the form.|請在表格最上方清楚寫上您的帳號。|plainly=清楚地;obviously=顯然|vaguely=含糊地|clear=adj. 清楚的;clarity=n. 清晰;clarify=v. 闡明|clearly defined=明確界定的;clearly visible=清晰可見的|

@@ -13,7 +13,6 @@ determine|Engineers are trying to determine what caused the power failure.|工�
 report|Employees must report any injury to their supervisor immediately.|員工若有任何受傷情形，必須立刻向主管報告。|||reporter=n. 記者;reportedly=adv. 據報導|annual report=年度報告;submit a report=提交報告|report to=向…報告；隸屬於;report on=報告…的情況
 comment|Several guests left positive comments about the hotel's breakfast buffet.|好幾位房客對飯店的自助早餐留下好評。|remark=評論||commentary=n. 評論；解說;commentator=n. 評論員|make a comment=發表意見;no comment=不予置評|comment on=對…發表意見
 phase|The first phase of the subway project will be finished by December.|地鐵工程的第一階段將於十二月前完工。|stage=階段|||in phases=分階段;initial phase=初期階段|phase in=逐步採用;phase out=逐步淘汰
-approve|The bank approved our loan application within a week.|銀行在一週內就核准了我們的貸款申請。|authorize=批准;endorse=贊同|reject=否決;disapprove=不贊成|approval=n. 批准;approved=adj. 經核准的|approve a budget=核准預算|approve of=贊成
 enclosed|Please sign the enclosed form and return it in the envelope provided.|請在隨信附上的表格上簽名，並用所附信封寄回。|||enclose=v. 隨信附上;enclosure=n. 附件|enclosed document=隨信附上的文件;enclosed space=密閉空間|
 easy|The new software is so easy that nobody needed any training.|這套新軟體非常簡單，沒有人需要受訓。|simple=簡單的;effortless=不費力的|difficult=困難的;hard=困難的|ease=n./v. 容易；減輕;easily=adv. 容易地|easy to use=容易使用;take it easy=放輕鬆|
 record|The museum recorded its highest number of visitors last summer.|這座博物館去年夏天創下參觀人數的最高紀錄。|||recorder=n. 錄音機;recording=n. 錄音；錄製|keep a record=留下紀錄;break a record=打破紀錄;on record=有紀錄的|record of=…的紀錄

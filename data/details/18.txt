@@ -1,5 +1,4 @@
 check in|Guests may check in any time after three o'clock.|房客可於三點後隨時辦理入住。|register=登記|check out=退房||check in luggage=託運行李|check in at=在…辦理入住（報到）;check in with=向…報到；與…聯繫
-compensate|The airline compensated passengers for their lost luggage.|航空公司賠償了乘客遺失的行李。|make up for=彌補;reimburse=補償；償還||compensation=n. 補償；薪酬;compensatory=adj. 補償性的|compensate a victim=賠償受害者|compensate A for B=就B賠償A;compensate for=彌補…
 complimentary|Each room comes with complimentary tea and bottled water.|每間客房都附有免費的茶包和瓶裝水。|free=免費的;flattering=讚美的|critical=批評的|compliment=n./v. 讚美|complimentary breakfast=免費早餐;complimentary ticket=贈票|complimentary about=對…表示讚美
 chef|The chef buys vegetables at the morning market every day.|主廚每天都到早市買菜。||||head chef=主廚;pastry chef=甜點主廚|
 container|Store the leftover soup in an airtight container.|把剩下的湯放進密封容器裡保存。|||contain=v. 包含；容納|a plastic container=塑膠容器;container ship=貨櫃船|
@@ -115,7 +114,6 @@ explain to|The guide explained to us how the cheese is aged.|導覽員向我們�
 organizer|The organizers of the wine fair expect 5,000 visitors.|葡萄酒展的主辦單位預計會有五千人次參觀。|planner=策劃者||organize=v. 籌辦；整理;organization=n. 組織;organized=adj. 有條理的|an event organizer=活動主辦人;a desk organizer=桌上收納盒|
 progressively|The dishes on the tasting menu become progressively richer.|品味套餐的菜色，味道一道比一道濃郁。|gradually=逐漸地;increasingly=日益||progress=n./v. 進步；進展;progressive=adj. 漸進的；進步的;progression=n. 進展|progressively worse=越來越糟|
 recognized|Chef Tanaka is a recognized expert on fermented foods.|田中主廚是公認的發酵食品專家。|acknowledged=公認的|unrecognized=未獲認可的|recognize=v. 認出；認可;recognition=n. 認可;recognizable=adj. 可辨認的|a recognized expert=公認的專家|recognized as=被公認為…;recognized for=因…受到肯定
-refer|My doctor referred me to a specialist in food allergies.|我的醫師把我轉介給一位食物過敏專科醫師。|||reference=n. 參考；提及;referral=n. 轉介|refer a patient=轉介病患|refer to=提及；參考;refer A to B=將A轉介給B
 seemingly|The chef solved a seemingly impossible problem in minutes.|主廚幾分鐘內就解決了看似不可能的問題。|apparently=看來||seem=v. 似乎;seeming=adj. 表面上的|seemingly endless=看似無止境的|
 thickly|Spread the butter thickly on both slices of bread.|在兩片麵包上都塗上厚厚的奶油。||thinly=薄薄地|thick=adj. 厚的;thickness=n. 厚度;thicken=v. 使變厚；使變濃|thickly sliced=切成厚片的|
 accommodation|The price includes flights and accommodation in a beach resort.|價格包含機票和海灘度假村的住宿。|lodging=住宿||accommodate=v. 容納；提供住宿;accommodating=adj. 樂於助人的；隨和的|hotel accommodation=飯店住宿;overnight accommodation=過夜住宿|

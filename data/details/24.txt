@@ -3,7 +3,6 @@ appraisal|An independent appraisal valued the painting at half a million dollars
 promote|After only two years, Jason was promoted to assistant manager.|傑森才進公司兩年，就升為副理。|advance=晉升;advertise=宣傳|demote=降職|promotion=n. 升遷；促銷;promotional=adj. 促銷的;promoter=n. 推廣者；主辦人|promote a product=推廣產品|promote A to B=把 A 升為 B
 skilled|It takes a skilled carpenter about a week to build this staircase.|熟練的木工大約要花一週才能做好這座樓梯。|expert=熟練的;proficient=精通的|unskilled=無專業技能的|skill=n. 技能;skillful=adj. 熟練的;skillfully=adv. 熟練地|skilled worker=技術工人|skilled in=擅長;skilled at=擅長
 radically|Smartphones have radically changed the way people shop for groceries.|智慧型手機徹底改變了人們採買食品雜貨的方式。|drastically=徹底地;fundamentally=根本上|slightly=稍微|radical=adj. 徹底的；激進的|radically different=截然不同的|
-exceptional|The hotel is known for its exceptional service and quiet location.|這家飯店以卓越的服務和清靜的地點聞名。|outstanding=傑出的;extraordinary=非凡的|ordinary=普通的;average=一般的|exception=n. 例外;exceptionally=adv. 格外地|exceptional service=卓越的服務;exceptional circumstances=特殊情況|
 appreciation|As a token of our appreciation, please accept this gift card.|為表達我們的謝意，請收下這張禮物卡。|gratitude=感謝;thankfulness=感激||appreciate=v. 感謝；欣賞;appreciative=adj. 感激的;appreciatively=adv. 感激地|show appreciation=表達感謝;a token of appreciation=一點心意|appreciation for=對…的感謝；欣賞
 evaluate|Judges will evaluate each dish on taste, appearance, and originality.|評審將依味道、外觀和創意來評定每道菜。|assess=評估;appraise=評估||evaluation=n. 評估;evaluator=n. 評估者|evaluate performance=評估績效|
 suggest|The waiter suggested a lighter wine to go with the fish.|服務生建議搭配口感較清淡的葡萄酒來配魚。|recommend=建議;propose=提議||suggestion=n. 建議;suggestive=adj. 引起聯想的||suggest A to B=向 B 建議 A
@@ -25,7 +24,6 @@ dedication|Thanks to the nurses' dedication, the clinic stayed open during the f
 unanimously|The city council unanimously approved funding for a new library.|市議會一致通過興建新圖書館的經費。|||unanimous=adj. 全體一致的;unanimity=n. 全體一致|unanimously approve=一致通過;unanimously elected=全票當選|
 progress|The architect sends us weekly photos showing the progress of the renovation.|建築師每週都會寄照片給我們，讓我們看到整修的進度。|advancement=進展;headway=進展|regress=退步|progressive=adj. 漸進的；進步的;progression=n. 進展;progressively=adv. 逐漸地|make progress=取得進展;in progress=進行中;progress report=進度報告|progress in=在…方面的進步
 congratulate|Colleagues lined up to congratulate Emma on her new position.|同事們排隊恭喜艾瑪升任新職。|||congratulation=n. 恭喜;congratulatory=adj. 祝賀的||congratulate A on B=恭喜 A 某事 B
-dismiss|The company dismissed an accountant who had hidden serious errors.|公司解雇了一名隱瞞重大錯誤的會計。|fire=解雇;discharge=解雇;sack=開除|hire=雇用|dismissal=n. 解雇;dismissive=adj. 輕視的|dismiss a class=下課;dismiss an idea=不考慮某個想法|dismiss A from B=解除 A 的 B 職務
 independence|Owning a car gave the teenager a new sense of independence.|有了自己的車，讓這名青少年體會到前所未有的獨立感。|autonomy=自主|dependence=依賴|independent=adj. 獨立的;independently=adv. 獨立地|Independence Day=獨立紀念日;financial independence=經濟獨立|independence from=脫離…獨立
 participation|Participation in the customer survey is voluntary and takes five minutes.|顧客問卷採自願參加，只需五分鐘即可完成。|involvement=參與||participate=v. 參與;participant=n. 參加者;participatory=adj. 參與式的|active participation=積極參與|participation in=對…的參與
 praise|Reviewers praised the camera for its long battery life.|評論者稱讚這台相機的電池續航力持久。|commend=讚揚;compliment=稱讚|criticize=批評;criticism=批評|praiseworthy=adj. 值得讚揚的|win praise=贏得讚賞;highly praised=備受讚揚的|praise A for B=因 B 稱讚 A
@@ -92,7 +90,6 @@ take early retirement|He took early retirement at fifty-five to travel around th
 take note|Drivers should take note that Pine Street will be closed on Sunday.|駕駛人請注意，松樹街星期日將封閉。|pay attention=注意||||take note of=注意；記下
 take one's place|The musicians took their places on stage as the lights went down.|燈光暗下來時，樂手們在舞台上就位。|||||take one's place as=取得…的地位
 take over|Her son will take over the family business when she retires.|她退休後，兒子將接手家族事業。|assume control of=接管|hand over=移交|takeover=n. 收購；接管|take over a company=收購公司|take over from=從…手中接替;take over as=接任
-achiever|As a high achiever, Rosa set herself a new sales target every month.|羅莎是個表現出色的人，每個月都會為自己訂下新的銷售目標。|||achieve=v. 達成;achievement=n. 成就|high achiever=成就優異者|
 admired|The founder is admired for treating every worker with respect.|這位創辦人因尊重每一位員工而受人欽佩。|respected=受尊敬的;esteemed=受敬重的|despised=受鄙視的|admire=v. 欽佩;admiration=n. 欽佩;admirable=adj. 令人欽佩的|widely admired=廣受推崇的|admired for=因…受到欽佩
 as a result of|As a result of the storm, dozens of flights were canceled.|由於暴風雨，數十個航班被取消。|because of=因為;due to=由於;owing to=由於||||
 elect|Members elect a new club president every two years.|會員每兩年選出一位新會長。|vote in=選出||election=n. 選舉;elective=adj. 選修的；選舉的;elector=n. 選舉人|newly elected=新當選的|elect A as B=選舉 A 為 B;elect to=選入（機構）
@@ -118,7 +115,6 @@ immigrant|The restaurant was founded by an immigrant from Vietnam in 1982.|這�
 initiative|Without being asked, Leo took the initiative and reorganized the stockroom.|里歐沒等人吩咐，就主動重新整理了庫房。|enterprise=進取心||initiate=v. 發起;initiation=n. 開始|take the initiative=採取主動;on one's own initiative=主動地|initiative to=…的行動方案
 inter-department|The annual inter-department softball game is a chance to meet new people.|一年一度的跨部門壘球賽是認識新朋友的好機會。|interdepartmental=跨部門的;cross-departmental=跨部門的||department=n. 部門||
 job cutback|Rumors of a job cutback have made the factory workers nervous.|裁員的傳言讓工廠員工人心惶惶。|job cut=裁員;downsizing=縮編||||
-lay off|The shipyard had to lay off ninety workers when orders dried up.|訂單枯竭時，造船廠不得不裁掉九十名工人。|let go=解雇|hire=雇用;take on=聘用|layoff=n. 裁員|lay off workers=裁員|lay off from=從…裁掉
 named representative|Only the named representative on the account may request a password change.|只有帳戶上的指定代表才能要求變更密碼。|designated representative=指定代表||||
 new appointment|The dentist's office called to offer me a new appointment on Tuesday.|牙醫診所打電話來，幫我重新約在星期二。|||||
 official title|Her official title is "coordinator," but she actually runs the whole program.|她的正式頭銜是「協調員」，但其實整個計畫都由她主導。|formal title=正式頭銜||||
@@ -131,7 +127,6 @@ push back|The release date was pushed back a month because of software bugs.|由
 ritual|Reading the newspaper over tea is part of his morning ritual.|邊喝茶邊看報紙是他每天早上的例行習慣。|ceremony=儀式;routine=例行習慣||ritualistic=adj. 儀式性的;ritually=adv. 儀式上;rite=n. 儀式|religious ritual=宗教儀式|
 run for|A former teacher is running for mayor in the November election.|一位當過老師的人將在十一月的選舉中競選市長。|||||
 speck|There wasn't a speck of dust anywhere in the hotel room.|飯店房間裡一塵不染。|spot=斑點;particle=微粒||speckled=adj. 有斑點的||speck of=一點點（灰塵等）
-supervisory|She has three years of supervisory experience in a call center.|她在客服中心有三年的管理經驗。|managerial=管理的||supervise=v. 監督;supervisor=n. 主管;supervision=n. 監督|supervisory role=管理職務;supervisory board=監事會|
 turn away|The concert hall was full, and hundreds of fans were turned away.|音樂廳已經客滿，數百名歌迷被擋在門外。|refuse entry to=拒絕…進入|let in=讓…進入;admit=准許進入|||turn away from=轉身離開；背棄
 underestimate|Never underestimate how long it takes to clear customs.|千萬別低估了通關所需的時間。|undervalue=低估|overestimate=高估|estimate=v./n. 估計;underestimation=n. 低估||
 understaffed|The hospital is so understaffed that nurses often skip their breaks.|這家醫院人手嚴重不足，護理師常常沒時間休息。|short-staffed=人手不足的;shorthanded=人手不足的|overstaffed=人員過多的|staff=n./v. 全體員工；配置人員;understaffing=n. 人手不足||

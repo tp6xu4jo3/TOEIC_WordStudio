@@ -2,11 +2,11 @@
  * 用法：const failedDays = await window.loadCatalog();  // 例如 [7,19]；全部成功為 []
  * 不會 reject；單日失敗只略過該日。已載入的 DAY 不會重複加入，再呼叫一次只重試失敗的 DAY。
  * Day 1–4 的檔案自帶 id、row、unfamiliar 與 note，原樣保留；其餘 DAY 依順序接續編號。
- * 同時載入 data/details/NN.txt（Day 5–30） 到 WordDetails；失敗的 DAY 列在 window.WORDSTUDIO_DETAILS_FAILED，不影響詞條本身。 */
+ * 同時載入 data/details/NN.txt（Day 1–30）到 WordDetails；失敗的 DAY 列在 window.WORDSTUDIO_DETAILS_FAILED，不影響詞條本身。 */
 (function(global){
 'use strict';
 // FIXED_LAST：自帶 id 的最後一天；LAST_FIXED_ID：其最大 id，任一天載入失敗時其餘編號也不會改變或相撞。
-const FIRST=1,LAST=30,FIXED_LAST=4,LAST_FIXED_ID=824,DETAILS_FIRST=5,LIMIT=4,TIMEOUT=15000;
+const FIRST=1,LAST=30,FIXED_LAST=4,LAST_FIXED_ID=824,LIMIT=4,TIMEOUT=15000;
 // 以本檔位置推算資料夾，部署在 GitHub Pages 子路徑時也正確。
 const BASE=new URL('../data/days/',global.document.currentScript.src),DETAILS=new URL('../details/',BASE);
 // 中文與詞性可暫為空字串（資料待補），其餘欄位必須有內容。
@@ -44,7 +44,7 @@ const fetchDetails=day=>fetchFile(new URL(pad(day)+'.txt',DETAILS),async r=>glob
 const detailed=new Set();
 async function loadDetails(){
  const queue=[],loaded=new Map(),failed=[];
- for(let day=DETAILS_FIRST;day<=LAST;day++)if(!detailed.has(day))queue.push(day);
+ for(let day=FIRST;day<=LAST;day++)if(!detailed.has(day))queue.push(day);
  async function worker(){
   while(queue.length){
    const day=queue.shift();

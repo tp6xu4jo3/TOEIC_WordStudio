@@ -14,7 +14,6 @@ required|A valid driver's license is required for this delivery position.|這個
 succeed|After two failed attempts, the climbers finally succeeded in reaching the summit.|兩度失敗後，登山隊終於成功登頂。||fail=失敗|success=n. 成功;successful=adj. 成功的;successor=n. 繼任者|succeed someone as=接替某人擔任|succeed in=在…方面成功
 rest|Drivers should stop and rest every two hours on long trips.|長途開車時，駕駛人應每兩小時停下來休息一次。|relax=休息;remainder=其餘||restful=adj. 使人放鬆的;restless=adj. 坐立不安的|take a rest=休息一下;the rest of=其餘的|rest on=依靠；取決於
 fundraising|The school's fundraising concert brought in enough money for new computers.|學校的募款音樂會籌到了足以添購新電腦的經費。|||fundraiser=n. 募款活動；募款者|fundraising campaign=募款活動|
-resume|Flights will resume as soon as the fog clears.|霧一散，航班就會恢復起降。|restart=重新開始|suspend=暫停;discontinue=中止|resumption=n. 重新開始|submit a resume=遞交履歷;resume work=恢復工作|
 issue|The magazine's June issue includes a guide to hiking trails in Hualien.|這本雜誌的六月號收錄了花蓮登山步道指南。|problem=問題;publish=發行|||address an issue=處理問題;latest issue=最新一期;issue a statement=發表聲明|issue with=…的問題
 subscription|Your subscription will renew automatically unless you cancel it by May 1.|除非您在五月一日前取消，否則訂閱將自動續期。|||subscribe=v. 訂閱;subscriber=n. 訂戶|annual subscription=年度訂閱;cancel a subscription=取消訂閱|subscription to=…的訂閱
 appear|A warning message appeared on the screen when I opened the file.|我開啟檔案時，螢幕上出現了一則警告訊息。|emerge=出現;seem=似乎|disappear=消失;vanish=消失|appearance=n. 外表；出現|appear on television=上電視|appear to=似乎

@@ -1,4 +1,4 @@
-# Day 5–30 補充資料格式
+# Day 1–30 補充資料格式
 
 每個 DAY 一個 `NN.txt`（UTF-8），每行一個詞條，固定八欄：
 
@@ -23,4 +23,4 @@ wary of|Investors are wary of companies with high debt.|投資人對高負債的
 - **介系詞**：詞條與介系詞的固定搭配，如 `comply with`。單純表示時間地點的介系詞不算。
 - 每欄至多 3 筆，寧缺勿濫；具體名詞（如 stool、smock）與長片語常常全部留空。同一個英文不要重複出現在兩欄。
 
-撰寫後執行 `node scripts/check_details.cjs 5`；`--todo 5` 可列出尚未撰寫的詞條。
+撰寫後執行 `node scripts/check_details.cjs 1`；`--todo 1` 可列出尚未撰寫的詞條。

@@ -1,0 +1,233 @@
+attire|All staff members must wear appropriate attire at the awards ceremony.|所有員工出席頒獎典禮時都必須穿著得體。|clothing=服裝;apparel=服裝|||business attire=商務服裝;formal attire=正式服裝|in formal attire=穿著正式服裝
+professional business attire|Professional business attire is required for the client presentation.|向客戶簡報時必須穿著專業商務服裝。||casual wear=休閒服|||
+dress code|The company will update its dress code before the annual conference.|公司將在年度會議前更新服裝規定。||||follow the dress code=遵守服裝規定;a strict dress code=嚴格的服裝規定|
+dress|Employees should dress appropriately when meeting international clients.|員工與國際客戶會面時應穿著得體。|clothe=給…穿衣|undress=脫衣服|dressy=adj. 講究的；正式的|dress casually=穿著休閒;a formal dress=禮服|dress in black=穿著黑色衣服
+protective smock|Wear a protective smock before entering the painting workshop.|進入噴漆工作間前，請先穿上防護工作服。|||||
+code|The building code requires clear emergency exits on every floor.|建築法規要求每層樓都要有清楚的緊急出口。|rules=規則|||a code of conduct=行為準則;an access code=通行碼;a building code=建築法規|
+policy|Please read the updated security policy.|請閱讀更新後的安全政策。|guideline=指導方針|||company policy=公司政策;return policy=退貨規定;an insurance policy=保單|policy on=關於…的政策
+regulation|The new regulation takes effect next month.|新規定將於下個月生效。|rule=規則||regulate=v. 規範;regulatory=adj. 監管的;regulator=n. 監管機構|safety regulations=安全規定;comply with regulations=遵守規定|regulation of=對…的管制;regulations on=關於…的規定
+regulate|The agency will regulate the disposal of hazardous office waste.|該機關將規範有害辦公廢棄物的處理。|control=管制|deregulate=解除管制|regulation=n. 規定;regulatory=adj. 監管的;regulator=n. 監管機構|regulate the temperature=調節溫度|
+safety regulations|All contractors must follow the factory's safety regulations.|所有承包商都必須遵守工廠的安全規定。|safety rules=安全規則||||
+customs regulations|The shipping team reviews customs regulations before exporting goods.|貨運團隊在出口貨物前會查閱海關規定。|||||
+procedure|Follow the standard procedure when filing a claim.|提出申請時請遵循標準程序。|process=程序;protocol=規程||procedural=adj. 程序上的;proceed=v. 進行|follow a procedure=遵循程序;standard procedure=標準程序|procedure for=…的程序
+procedural|The manager provided procedural guidance for processing refund requests.|經理針對退款申請的處理提供了程序上的指引。|||procedure=n. 程序;procedurally=adv. 程序上|a procedural error=程序錯誤|
+according to|According to the revised schedule, the meeting begins at nine.|根據修訂後的時程表，會議九點開始。|in accordance with=依照;as stated in=如…所述|contrary to=與…相反||according to plan=按照計畫|
+standard|Our service team follows the same standard at every branch.|我們的服務團隊在每家分店都遵循相同的標準。|criterion=標準;benchmark=基準||standardize=v. 使標準化;standardization=n. 標準化|meet a standard=達到標準;high standards=高標準|standard of=…的標準;below standard=未達標準
+standardize|The company plans to standardize its online order forms.|公司計劃將線上訂購單標準化。|||standard=n./adj. 標準；標準的;standardization=n. 標準化;standardized=adj. 標準化的|standardize a process=使流程標準化|
+employee benefit policy|The employee benefit policy explains eligibility for paid leave.|員工福利政策說明了請領有薪假的資格。|||||
+health insurance policy|Please review your health insurance policy before submitting a claim.|提出理賠前，請先詳閱您的健康保險保單。|||||
+in accordance with|The documents were processed in accordance with company policy.|文件已依公司政策處理。|in compliance with=遵照;in keeping with=與…一致|in violation of=違反|||
+accordance|All payments must be made in accordance with company policy.|所有付款都必須依照公司政策辦理。|conformity=符合;compliance=遵守||accordingly=adv. 照著；因此|in accordance with the law=依照法律|
+company regulations|New employees receive a copy of the company regulations.|新進員工會拿到一份公司規定。|||||
+principle|Our department operates on the principle of transparent communication.|我們部門以透明溝通為運作原則。|rule=準則;tenet=信條||principled=adj. 有原則的|basic principles=基本原則|in principle=原則上;on principle=基於原則
+comply|Every branch must comply with the new reporting requirements.|每家分公司都必須遵守新的申報規定。|conform=遵守;obey=服從|disobey=違抗|compliance=n. 遵守;compliant=adj. 符合規定的||comply with=遵守
+compliance|Inspectors visited the plant to check its compliance with fire regulations.|稽查人員到工廠視察，確認其是否符合消防法規。|conformity=符合；遵從|noncompliance=不遵守;violation=違反|comply=v. 遵守;compliant=adj. 符合規定的|in compliance with=遵照|compliance with=對…的遵守
+comply with|All contractors must comply with safety rules.|所有承包商都必須遵守安全規則。|adhere to=遵守;abide by=遵守|violate=違反||comply with the law=遵守法律|
+adhere|Staff members must adhere to the approved maintenance schedule.|員工必須遵守經核准的維修時程。|stick=堅持；黏住||adherence=n. 遵守;adherent=n. 擁護者;adhesive=n./adj. 黏著劑；有黏性的||adhere to=遵守；黏附於
+adherence|Strict adherence to the deadline is required for every applicant.|每位申請人都必須嚴格遵守截止期限。|compliance=遵守|violation=違反|adhere=v. 遵守;adherent=n. 擁護者|strict adherence=嚴格遵守|adherence to=對…的遵守
+adhere to|All suppliers must adhere to the terms of their contracts.|所有供應商都必須遵守合約條款。|comply with=遵守;stick to=堅持|depart from=背離||adhere to the rules=遵守規則|
+enforce|Supervisors will enforce the updated workplace safety rules.|主管將執行更新後的職場安全規則。|implement=實施||enforcement=n. 執行;enforceable=adj. 可強制執行的|enforce a rule=執行規定;enforce the law=執法|
+enforcement|Consistent enforcement of the policy helps prevent repeated violations.|持續一致地執行政策有助於防止一再違規。|implementation=實施||enforce=v. 執行;enforceable=adj. 可強制執行的|law enforcement=執法|enforcement of=…的執行
+enforce regulations|Inspectors visit the facility twice a year to enforce regulations.|稽查人員每年到廠兩次，以確保規定確實執行。|||||
+disobedient|A disobedient employee repeatedly ignored the supervisor's direct instructions.|一名不服從的員工屢次無視主管的直接指示。|defiant=違抗的|obedient=服從的|disobey=v. 違抗;disobedience=n. 不服從;disobediently=adv. 不服從地||disobedient to=不服從…
+obey|Visitors must obey all posted safety instructions.|訪客必須遵守所有張貼的安全指示。|follow=遵循;comply with=遵守|disobey=違抗;violate=違反|obedient=adj. 服從的;obedience=n. 服從;obediently=adv. 順從地|obey the rules=遵守規則;obey an order=服從命令|
+observance|The office will close early in observance of the national holiday.|為紀念國定假日，辦公室將提早下班。|adherence=遵守;commemoration=紀念|violation=違反|observe=v. 遵守；慶祝;observant=adj. 遵守規定的|religious observance=宗教儀式|observance of=對…的遵守；對…的紀念
+in observance of|The headquarters will remain closed in observance of the holiday.|總公司將因該節日休息。|in celebration of=為慶祝…||||
+observant|An observant guard noticed that the back door had been forced open.|一名細心的警衛發現後門有被撬開的痕跡。|perceptive=觀察敏銳的;attentive=留意的|unobservant=不留意的|observe=v. 觀察;observation=n. 觀察;observer=n. 觀察者||
+permission|You need written permission to access the confidential files.|您必須取得書面許可，才能取用機密檔案。|authorization=授權;consent=同意|prohibition=禁止|permit=v. 允許;permissible=adj. 可允許的;permissive=adj. 寬容的|ask for permission=請求許可;written permission=書面許可|without permission=未經許可;permission from=來自…的許可
+permit|You need a permit from the city to park a delivery truck here overnight.|貨車要在這裡停放過夜，必須先取得市府核發的許可證。|allow=允許;license=許可證；執照|prohibit=禁止;forbid=禁止|permission=n. 許可;permissible=adj. 可允許的|building permit=建築許可;parking permit=停車證;work permit=工作許可|
+access|Only authorized staff have access to the financial records.|只有獲授權的員工才能取用財務紀錄。|entry=進入||accessible=adj. 可進入的;accessibility=n. 可及性|Internet access=網路連線;restricted access=限制進入|access to=使用…的權利
+accessible|The new museum is easily accessible by subway from the city center.|從市中心搭地鐵就能輕鬆抵達這座新博物館。|reachable=可到達的|inaccessible=無法進入的|access=n./v. 進入；取得;accessibility=n. 可達性|easily accessible=容易到達的|accessible to=可供…使用；易於…理解
+accessibility|Ramps were added to improve accessibility for wheelchair users.|為了讓輪椅使用者更方便進出，現場增設了坡道。||inaccessibility=難以進入|access=n./v. 進入；取得;accessible=adj. 可進入的|improve accessibility=改善無障礙環境|accessibility to=…的可及性
+gain access to|New hires must complete security training to gain access to the network.|新進人員必須完成資安訓練，才能取得網路使用權限。|obtain access to=取得…的使用權||||
+have access to|Remote employees have access to the shared project calendar.|遠距員工可以使用共用的專案行事曆。|||||
+access the documents|Please sign in to the secure portal to access the documents.|請登入安全入口網站以存取文件。|||||
+approval|We need written approval before placing the order.|下單之前我們需要書面核准。|authorization=批准;consent=同意|disapproval=不贊成;rejection=駁回|approve=v. 批准;approved=adj. 經核准的|final approval=最終核准;seek approval=尋求批准|approval of=對…的批准;approval from=來自…的批准
+approve|The bank approved our loan application within a week.|銀行在一週內就核准了我們的貸款申請。|authorize=批准;endorse=贊同|reject=否決;disapprove=不贊成|approval=n. 批准;approved=adj. 經核准的|approve a budget=核准預算|approve of=贊成
+obtain approval for|The team must obtain approval for any additional spending.|任何額外支出，團隊都必須先取得批准。|get approval for=取得對…的批准||||
+authorize|Only the director can authorize payments above the stated limit.|只有總監可以批准超過規定上限的付款。|approve=批准;empower=授權|prohibit=禁止|authorization=n. 授權;authorized=adj. 獲授權的;authority=n. 權力|authorize a payment=批准付款|authorize A to do=授權A做…
+authorized|An authorized technician will repair the damaged equipment.|獲授權的技術人員將維修受損設備。|approved=經核准的;official=正式的|unauthorized=未經授權的|authorize=v. 授權;authorization=n. 授權;authority=n. 權力|an authorized dealer=授權經銷商|
+authorization|Written authorization is required before sharing the report.|分享這份報告前必須取得書面授權。|permission=許可;approval=批准|prohibition=禁止|authorize=v. 授權;authorized=adj. 獲授權的;authority=n. 權力|prior authorization=事先授權|authorization for=…的授權;without authorization=未經授權
+authority|Only the finance director has the authority to approve large purchases.|只有財務主任有權核准大額採購。|power=權力;jurisdiction=管轄權||authorize=v. 授權;authorization=n. 授權;authoritative=adj. 權威的|the local authorities=地方當局;have the authority=有權力|authority over=對…的管轄權;authority on=…方面的權威
+unauthorized|Unauthorized visitors are not permitted beyond the reception area.|未經授權的訪客不得越過接待區。|unapproved=未經核准的|authorized=獲授權的|authorize=v. 授權;authorization=n. 授權|unauthorized access=未經授權的存取;unauthorized use=未經授權的使用|
+authorized personnel|Only authorized personnel may enter the server room.|只有獲授權人員可以進入伺服器機房。|||||
+be allowed to do|Employees will be allowed to work remotely on designated days.|員工將可在指定日期遠距工作。|be permitted to do=獲准做…|be forbidden to do=被禁止做…|||
+have permission to do|You have permission to use the training room after lunch.|您獲准在午餐後使用訓練教室。|||||
+at the discretion of|Additional leave may be granted at the discretion of the director.|額外休假可由主管酌情核准。|||||
+illegal|It is illegal to copy licensed software without permission.|未經許可複製授權軟體是違法的。|unlawful=不合法的|legal=合法的;lawful=合法的|illegally=adv. 非法地;illegality=n. 違法|illegal parking=違規停車|
+ban|The company will ban personal deliveries to the warehouse.|公司將禁止把私人包裹寄送到倉庫。|prohibit=禁止;prohibition=禁令|allow=允許||lift a ban=解除禁令;impose a ban=頒布禁令|a ban on=對…的禁令;ban A from doing=禁止A做…
+prohibit|Safety rules prohibit food and drinks in the laboratory.|安全規定禁止在實驗室飲食。|forbid=禁止;ban=禁止|allow=允許;permit=允許|prohibition=n. 禁止;prohibitive=adj. 過高的；禁止的;prohibited=adj. 被禁止的|strictly prohibit=嚴格禁止|prohibit A from B=禁止A做B
+prohibition|The prohibition on smoking applies to every company vehicle.|禁菸規定適用於每一輛公司車。|ban=禁令|permission=許可|prohibit=v. 禁止;prohibitive=adj. 過高的；禁止的||prohibition on=對…的禁止;prohibition against=對…的禁令
+forbid|Hospital rules forbid visitors to use flash photography.|醫院規定禁止訪客使用閃光燈拍照。|prohibit=禁止;ban=禁止|permit=允許;allow=允許|forbidden=adj. 被禁止的;forbidding=adj. 令人生畏的|forbid A to do=禁止A做…|forbid A from doing=禁止A做…
+prohibit A from -ing|The policy prohibits employees from disclosing client information.|這項政策禁止員工透露客戶資訊。|ban A from -ing=禁止A做…;prevent A from -ing=阻止A做…|allow A to do=允許A做…|||
+restrict|The administrator will restrict access during the system upgrade.|系統升級期間，管理員將限制存取。|limit=限制||restriction=n. 限制;restrictive=adj. 限制性的;restricted=adj. 受限制的|restrict access=限制進入；限制存取|restrict A to B=將A限制在B
+restrictive|The restrictive deadline left little time for additional revisions.|嚴苛的期限讓人沒有多少時間再作修改。|limiting=限制性的||restrict=v. 限制;restriction=n. 限制;restrictively=adv. 限制性地|restrictive rules=限制性的規定|
+restriction|The new restriction applies only to international deliveries.|新的限制只適用於國際配送。|limitation=限制;constraint=約束|freedom=自由|restrict=v. 限制;restrictive=adj. 限制性的;restricted=adj. 受限制的|travel restrictions=旅行限制;without restriction=不受限制地|restriction on=對…的限制
+restrict A to B|The supervisor will restrict access to the storage room to trained staff.|主管將只允許受過訓練的員工進入儲藏室。|limit A to B=將A限制在B||||
+restricted area|Visitors must wear identification badges in a restricted area.|訪客在管制區內必須佩戴識別證。|off-limits area=禁止進入的區域||||
+against the law|Disposing of chemical waste in ordinary trash is against the law.|將化學廢棄物丟進一般垃圾是違法的。|illegal=違法的|within the law=合法的|||
+off-limits|The maintenance room is off-limits to unauthorized visitors.|未經授權的訪客不得進入維修室。|prohibited=被禁止的|open=開放的|||off-limits to=禁止…進入
+trespass|Signs warn visitors not to trespass on the construction site.|告示牌警告訪客不得擅自進入工地。|intrude=侵入||trespasser=n. 擅自進入者;trespassing=n. 擅自進入||trespass on=擅自進入
+violate|A contractor could violate the agreement by sharing confidential data.|承包商若洩露機密資料，就可能違反協議。|breach=違反;break=違反|comply with=遵守;obey=遵守|violation=n. 違反;violator=n. 違規者|violate a contract=違反合約;violate the rules=違反規則|
+circumscribe|The revised agreement will circumscribe the contractor's responsibilities.|修訂後的協議將限制承包商的職責範圍。|limit=限制;restrict=限制|expand=擴大|||
+infringement|The legal team is investigating a possible trademark infringement.|法務團隊正在調查一起疑似商標侵權的案件。|violation=違反;breach=違反|compliance=遵守|infringe=v. 侵犯|copyright infringement=侵害著作權|infringement of=對…的侵害
+testimony|The witness provided testimony during the contract dispute.|證人在合約糾紛中提供了證詞。|statement=陳述||testify=v. 作證;testimonial=n. 推薦文；推薦信|give testimony=作證|testimony against=不利於…的證詞
+act|The director asked the staff to act promptly on customer complaints.|董事要求員工迅速處理顧客投訴。|law=法律;take action=採取行動||action=n. 行動;active=adj. 積極的;activity=n. 活動|act promptly=迅速行動|act on=依照…行動;act as=擔任
+legislation|The proposed legislation may affect how companies manage employee data.|這項擬議中的法規可能影響企業管理員工資料的方式。|law=法律;statute=法規||legislate=v. 立法;legislative=adj. 立法的;legislator=n. 立法者|pass legislation=通過法案;new legislation=新法規|legislation on=關於…的法規
+legislator|A local legislator met with business owners to discuss the proposal.|一位地方議員與企業主會面，討論這項提案。|lawmaker=立法者||legislate=v. 立法;legislation=n. 立法;legislative=adj. 立法的||
+accuse|The customer did not accuse the courier of intentionally damaging the parcel.|顧客並未指控快遞員故意損壞包裹。|charge=指控;blame=責怪|clear=證明…無罪|accusation=n. 指控;accused=adj. 被控告的||accuse A of B=指控A做了B
+ministry|The ministry published new guidance for overseas businesses.|該部會為海外企業發布了新的指引。|||minister=n. 部長;ministerial=adj. 部長的|the Ministry of Labor=勞動部|
+legal counsel|The company consulted legal counsel before signing the contract.|公司在簽約前諮詢了法律顧問。|legal adviser=法律顧問|||seek legal counsel=尋求法律諮詢|
+legal|Our legal department is reviewing the proposed partnership agreement.|我們的法務部門正在審查擬議中的合夥協議。|lawful=合法的|illegal=非法的|legally=adv. 合法地；法律上;legality=n. 合法性;legalize=v. 使合法化|legal advice=法律意見;take legal action=採取法律行動|
+law firm|The law firm specializes in intellectual property disputes.|這家律師事務所專門處理智慧財產權糾紛。|||||
+witness|A witness confirmed that the package arrived before noon.|一名目擊者證實包裹在中午前送達。|onlooker=旁觀者;eyewitness=目擊者|||a key witness=關鍵證人|witness to=…的目擊者
+declaration|Applicants must sign a declaration confirming the accuracy of their information.|申請人必須簽署聲明，確認所填資料正確無誤。|statement=聲明;announcement=宣布||declare=v. 宣布；申報|a customs declaration=海關申報單;sign a declaration=簽署聲明|declaration of=…的宣告
+attorney|The attorney reviewed the service agreement on behalf of the client.|律師代表客戶審閱了服務合約。|lawyer=律師|||hire an attorney=聘請律師;power of attorney=授權書|attorney for=…的律師
+judicial|The judicial review may delay the implementation of the rule.|司法審查可能會延後該規定的實施。|||judicially=adv. 司法上;judiciary=n. 司法機構;judge=n./v. 法官；判斷|the judicial system=司法制度|
+lawsuit|The supplier filed a lawsuit over unpaid invoices.|供應商因發票款項未付而提起訴訟。|legal action=法律訴訟;suit=訴訟|||file a lawsuit=提起訴訟;settle a lawsuit=就訴訟達成和解|lawsuit against=對…的訴訟;lawsuit over=因…引起的訴訟
+ordinance|The municipal ordinance limits construction noise after eight in the evening.|市政府條例限制晚上八點以後的施工噪音。|bylaw=地方法規;regulation=法規|||a city ordinance=市政條例|
+resolution|The board passed a resolution approving the office relocation.|董事會通過決議，核准辦公室搬遷。|decision=決定;settlement=解決||resolve=v. 解決；決心;resolute=adj. 堅決的|pass a resolution=通過決議|resolution to=…的解決辦法
+substantiate|Please provide receipts to substantiate your reimbursement request.|請提供收據以證明您的費用核銷申請屬實。|verify=證實;prove=證明|disprove=證明為誤;refute=駁斥|substantiation=n. 證實|substantiate a claim=證實某項主張|
+enactment|The enactment of the new regulation will affect delivery procedures.|新法規的制定將影響配送程序。|passage=通過|repeal=廢除|enact=v. 制定（法律）||enactment of=…的制定
+legitimate|The auditor confirmed that the expense was a legitimate business cost.|稽核人員確認這筆費用是正當的業務支出。|lawful=合法的;valid=正當的|illegitimate=不合法的|legitimately=adv. 正當地;legitimacy=n. 合法性|a legitimate reason=正當理由|
+petition|Employees submitted a petition requesting more flexible working hours.|員工提交請願書，要求更彈性的工時。|||petitioner=n. 請願人|sign a petition=簽署請願書;file a petition=提出請願|petition for=要求…的請願;petition against=反對…的請願
+exception|The deadline applies to everyone, with one approved exception.|這個截止期限適用於所有人，只有一個經核准的例外。|||except=prep. 除了;exceptional=adj. 例外的；傑出的;exceptionally=adv. 格外地|without exception=無一例外;make an exception=破例|exception to=…的例外
+exceptional|The hotel is known for its exceptional service and quiet location.|這家飯店以卓越的服務和清靜的地點聞名。|outstanding=傑出的;extraordinary=非凡的|ordinary=普通的;average=一般的|exception=n. 例外;exceptionally=adv. 格外地|exceptional service=卓越的服務;exceptional circumstances=特殊情況|
+with the exception of|With the exception of Mr. Diaz, everyone on the team speaks French.|除了迪亞茲先生，團隊裡每個人都會說法語。|except for=除了;apart from=除了||||
+with very few exceptions|With very few exceptions, invoices must be submitted electronically.|除極少數例外，發票都必須以電子方式提交。|||||
+make an exception to|The manager agreed to make an exception to the usual attendance rule.|經理同意對平常的出勤規定破例一次。|||||
+without respect to|The company evaluates applications without respect to an applicant's age.|公司評估申請時不考慮應徵者的年齡。|regardless of=不論||||
+concern|The main concern is whether the supplier can meet the delivery deadline.|主要的問題是供應商能否趕上交貨期限。|worry=擔憂;anxiety=焦慮|unconcern=漠不關心|concerned=adj. 擔心的;concerning=prep. 關於|a growing concern=日益增加的擔憂;raise a concern=提出疑慮|concern for=對…的關心;concern over=對…的擔憂
+concerning|Please contact the finance department concerning your latest invoice.|關於您最近的發票，請聯絡財務部。|about=關於;regarding=關於||concern=n./v. 關切;concerned=adj. 擔心的||
+concern about/over|Several customers expressed concern about the revised return policy.|幾位顧客對修訂後的退貨政策表示擔憂。|worry about=對…的擔心||||
+voice concerns about|Employees may voice concerns about safety at the monthly meeting.|員工可以在每月會議上表達對安全的疑慮。|express concerns about=表達對…的擔憂||||
+be concerned about|Clients may be concerned about changes to the shipping schedule.|客戶可能會擔心出貨時程的變動。|be worried about=擔心||||
+with respect to|With respect to the budget, we have identified three possible savings.|關於預算，我們已找出三個可能節省開支的地方。|with regard to=關於;in terms of=就…而言||||
+consideration|Cost is an important consideration when choosing a new supplier.|選擇新供應商時，成本是重要的考量。|factor=因素;thought=考慮||consider=v. 考慮;considerate=adj. 體貼的;considerable=adj. 相當大的|take into consideration=納入考量;careful consideration=審慎考慮|under consideration=考慮中;in consideration of=考慮到
+when it comes to|When it comes to customer service, prompt responses matter.|談到顧客服務，迅速回應很重要。|as for=至於||||
+punishment|The handbook outlines the possible punishment for serious misconduct.|手冊概述了嚴重不當行為可能受到的處罰。|penalty=處罰|reward=獎賞|punish=v. 處罰;punishable=adj. 應受處罰的;punitive=adj. 懲罰性的|severe punishment=嚴厲的處罰|punishment for=對…的處罰
+penalty|Late payments may result in a financial penalty.|逾期付款可能會被罰款。|fine=罰款;punishment=處罰|reward=獎勵|penalize=v. 處罰|a late payment penalty=逾期付款罰金;pay a penalty=繳罰款|penalty for=對…的處罰
+in a strict way (= strictly)|The new manager enforces the dress code in a strict way.|新任經理嚴格執行服裝規定。|rigorously=嚴格地|leniently=寬鬆地|||
+severely|The unexpected outage severely disrupted online reservations.|突如其來的服務中斷嚴重影響了線上預訂。|seriously=嚴重地;harshly=嚴厲地|mildly=輕微地|severe=adj. 嚴重的；嚴厲的;severity=n. 嚴重性|severely damaged=嚴重受損的;severely limited=嚴重受限的|
+negative|The product launch received negative feedback from some customers.|這項產品上市後收到部分顧客的負面意見。|unfavorable=不利的|positive=正面的|negatively=adv. 負面地;negativity=n. 負面態度|a negative impact=負面影響;a negative response=否定的回應|negative about=對…持負面態度
+strict approach to|The organization takes a strict approach to protecting customer information.|該組織對保護顧客資訊採取嚴格的做法。|||||
+negative feedback|The team used negative feedback to improve its booking process.|團隊利用負面意見改善了預訂流程。||positive feedback=正面的意見|||
+alert|The security system will alert staff if a door is left unlocked.|若有門未上鎖，保全系統會通知員工。|warn=警告;watchful=警覺的|inattentive=不留意的|alertness=n. 警覺|stay alert=保持警覺|alert A to B=提醒A注意B;alert to=對…有所警覺
+warn|The supervisor will warn employees about the scheduled power outage.|主管會提醒員工注意預定的停電。|caution=警告;alert=警示||warning=n. 警告||warn A about B=警告A注意B;warn A of B=警告A有B;warn against=告誡不要
+pointed|The reviewer raised a pointed question about the project's cost.|評審對專案成本提出了尖銳的問題。|sharp=尖銳的;direct=直接的|blunt=鈍的|point=n./v. 重點；指向;pointedly=adv. 尖銳地|a pointed remark=尖銳的評論|
+reprimand|The manager may reprimand staff members who repeatedly disregard instructions.|經理可能會訓斥一再無視指示的員工。|rebuke=斥責;scold=責罵|praise=稱讚;commend=表揚||a written reprimand=書面申誡|reprimand A for B=因B訓斥A
+stiff|The vendor faces a stiff penalty for failing to meet its obligations.|這家廠商因未履行義務而面臨高額罰款。|rigid=僵硬的;harsh=嚴厲的|flexible=有彈性的;lenient=寬大的|stiffly=adv. 僵硬地;stiffen=v. 使變硬;stiffness=n. 僵硬|stiff competition=激烈的競爭;a stiff neck=脖子僵硬|
+refrain|Attendees should refrain from using mobile phones during the briefing.|簡報期間，與會者應避免使用手機。|abstain=戒除；避免||||refrain from=避免；克制
+refrain from|Please refrain from printing confidential documents on shared machines.|請勿使用共用印表機列印機密文件。|abstain from=戒除；避免||||
+suppress|The ventilation system helps suppress dust in the production area.|通風系統有助於抑制生產區的粉塵。|curb=抑制;restrain=抑制||suppression=n. 抑制;suppressive=adj. 抑制的|suppress information=封鎖消息|
+restraint|With sales falling, the company must show restraint in its spending.|由於銷售下滑，公司在支出上必須有所節制。|limitation=限制;self-control=自制||restrain=v. 抑制;restrained=adj. 克制的|show restraint=展現克制;without restraint=毫無節制地|restraint on=對…的限制
+revise|The editor will revise the brochure before it goes to print.|小冊子付印前，編輯會先修訂。|amend=修正;modify=修改||revision=n. 修訂;revised=adj. 修訂過的|revise a contract=修訂合約;a revised edition=修訂版|
+abolish|The board voted to abolish the outdated approval requirement.|董事會投票決定廢除過時的核准規定。|do away with=廢除;eliminate=取消|establish=設立|abolition=n. 廢除|abolish a rule=廢除規定|
+abolition|The abolition of the fee will take effect next quarter.|取消這項費用將自下一季生效。|elimination=消除|establishment=設立|abolish=v. 廢除||abolition of=…的廢除
+assess|The auditor will assess the risks associated with the new process.|稽核人員將評估新流程的相關風險。|evaluate=評估;appraise=評估||assessment=n. 評估;assessor=n. 評估員|assess the damage=評估損害;assess performance=評估績效|
+assessment|The assessment covers security, costs, and staff training.|這項評估涵蓋安全、成本和員工訓練。|evaluation=評估;appraisal=評估||assess=v. 評估;assessor=n. 評估員|a risk assessment=風險評估;make an assessment=進行評估|assessment of=對…的評估
+inspection|The warehouse will undergo a safety inspection next week.|倉庫下週將接受安全檢查。|examination=檢查;check=檢查||inspect=v. 檢查;inspector=n. 檢查員|a routine inspection=例行檢查;pass an inspection=通過檢查|inspection of=對…的檢查
+inspect|A technician inspects every elevator in the building twice a year.|技術人員每年檢查大樓內每部電梯兩次。|examine=檢查;check=檢查||inspection=n. 檢查;inspector=n. 檢查員|inspect the site=視察現場|inspect for=檢查是否有
+facility inspection|The facility inspection is scheduled for Thursday morning.|設施檢查安排在星期四上午。|||||
+safety inspection|A safety inspection must be completed before the site reopens.|工地重新開放前，必須完成安全檢查。|safety check=安全檢查||||
+arrangement|Please confirm the travel arrangements by Friday.|請在星期五前確認旅行安排。|preparation=準備;plan=計畫||arrange=v. 安排|travel arrangements=旅行安排;seating arrangement=座位安排|arrangement with=與…的約定
+arrange|Could you arrange a meeting with the suppliers for Thursday?|你可以安排星期四和供應商開會嗎？|organize=安排；籌備;set up=安排||arrangement=n. 安排；布置|arrange an interview=安排面試|arrange for=安排；為…做準備
+make arrangements to do|We will make arrangements to collect the equipment tomorrow.|我們會安排明天去取回設備。|arrange to do=安排做…||||
+make arrangements for|The coordinator will make arrangements for the visiting speakers.|協調人員會為來訪的講者做好安排。|arrange for=為…做安排||||
+registration confirmation|A registration confirmation will be sent to your email address.|報名確認信將寄到您的電子郵件信箱。|||||
+form|Please complete the reimbursement form before Friday.|請在星期五前填寫費用核銷表。|type=種類;document=文件||formation=n. 形成|fill out a form=填寫表格;an order form=訂購單|a form of=一種…;in the form of=以…的形式
+formation|The formation of the new team was announced at the meeting.|新團隊的成立已在會議上宣布。|creation=創立;establishment=成立|dissolution=解散|form=n./v. 形式；形成;formative=adj. 形成的||formation of=…的形成
+a form of identification|Visitors must present a form of identification at reception.|訪客必須在接待處出示一種身分證明文件。|||||
+detailed job description|The recruiter provided a detailed job description to each applicant.|招募人員向每位應徵者提供詳細的職務說明。|||||
+write|Please write your employee number at the top of the document.|請在文件最上方寫下您的員工編號。|||writer=n. 作家;writing=n. 寫作;written=adj. 書面的|write a report=寫報告|write down=寫下;write to=寫信給
+at all times|Staff members must wear their identification badges at all times.|員工必須隨時佩戴識別證。|always=總是;constantly=始終|at no time=從不|||
+date|The date of the annual conference has not been confirmed yet.|年度會議的日期尚未確定。|||dated=adj. 註明日期的；過時的|due date=到期日;set a date=訂定日期;expiration date=有效期限|date of=…的日期;to date=迄今;up to date=最新的
+from this day onward|From this day onward, all orders must be approved electronically.|從今天起，所有訂單都必須以電子方式核准。|from now on=從現在起|until now=直到現在|||
+immediately|Please contact reception immediately after arrival.|抵達後請立即聯絡櫃檯。|right away=馬上;at once=立刻|later=稍後|immediate=adj. 立即的;immediacy=n. 立即性|respond immediately=立即回應|
+immediately after|The technician called the manager immediately after the inspection.|技術人員在檢查後立即打電話給經理。|right after=就在…之後|immediately before=就在…之前|||
+immediately upon arrival|Please check in at reception immediately upon arrival.|抵達後請立即到接待處報到。|||||
+constant|The shipping department requires constant communication with its carriers.|貨運部門需要與貨運業者不斷溝通。|continuous=持續的;steady=穩定的|variable=多變的;occasional=偶爾的|constantly=adv. 不斷地;constancy=n. 恆久不變|constant change=不斷的變化;a constant temperature=恆溫|
+constantly|Our service team constantly reviews customer satisfaction ratings.|我們的服務團隊不斷檢視顧客滿意度評分。|continually=不斷地;always=總是|occasionally=偶爾|constant=adj. 持續的;constancy=n. 恆久不變|constantly changing=不斷變化的|
+seldom|The director seldom schedules meetings outside regular office hours.|總監很少在正常上班時間以外安排會議。|rarely=很少|often=經常;frequently=經常||seldom if ever=極少|
+punctuality|Punctuality is especially important for the morning delivery team.|準時對早班配送團隊尤其重要。|promptness=準時|lateness=遲到;tardiness=遲到|punctual=adj. 準時的;punctually=adv. 準時地||
+compel|The circumstances may compel the company to postpone the launch.|情況可能會迫使公司延後推出。|force=強迫;oblige=迫使||compelling=adj. 令人信服的;compulsion=n. 強迫;compulsory=adj. 強制的|feel compelled to do=覺得非做…不可|
+mandate|The new policy will mandate annual training for all employees.|新政策將規定所有員工每年都要受訓。|require=要求;order=命令;authorization=授權||mandatory=adj. 強制的|a legal mandate=法律授權;a government mandate=政府命令|mandate for=…的授權
+obligation|The contractor has an obligation to maintain the equipment safely.|承包商有義務安全地維護設備。|duty=義務;responsibility=責任|option=選擇|oblige=v. 使有義務;obligatory=adj. 有義務的|fulfill an obligation=履行義務;a contractual obligation=合約義務|obligation to=對…的義務;under no obligation=沒有義務
+give directions|The receptionist can give directions to the conference room.|接待員可以指引您前往會議室。|show the way=指路||||
+bound|Both parties are bound by the terms of the signed contract.|雙方都受所簽合約的條款約束。|obligated=有義務的;certain=一定的||||bound by=受…約束;bound for=前往
+put into effect|The board will put the revised policy into effect next month.|董事會將於下個月實施修訂後的政策。|implement=實施;carry out=執行||||
+effect|The new scheduling system had a positive effect on productivity.|新的排班系統對生產力有正面影響。|impact=影響;influence=影響;bring about=促成|cause=原因|effective=adj. 有效的;effectively=adv. 有效地;effectiveness=n. 效力|a positive effect=正面影響|effect on=對…的影響
+effective|Lemon juice is surprisingly effective at removing coffee stains.|檸檬汁去除咖啡漬的效果出奇地好。|efficacious=有效的|ineffective=無效的|effect=n. 效果；影響;effectively=adv. 有效地;effectiveness=n. 效力|effective immediately=即刻生效|effective against=對抗…有效
+effectively|The new filter effectively removes dust and pollen from the air.|新濾網能有效去除空氣中的灰塵與花粉。|efficiently=有效率地;successfully=成功地|ineffectively=無效地|effective=adj. 有效的;effectiveness=n. 有效性;effect=n. 效果|communicate effectively=有效溝通|
+in effect|The revised safety rules are now in effect at every branch.|修訂後的安全規則現已在各分店生效。|in force=生效中|no longer valid=不再有效|||
+come into effect|The new requirements will come into effect on January first.|新規定將於一月一日生效。|take effect=生效;go into effect=生效|expire=到期；失效|||
+take effect|The painkiller should take effect in about thirty minutes.|止痛藥大約三十分鐘後就會生效。|kick in=開始生效|wear off=逐漸失效|||
+have an effect on|Changes in demand may have an effect on delivery schedules.|需求變化可能會影響交貨時程。|have an impact on=對…產生影響;affect=影響||||
+secondary effect|Reduced traffic noise was a welcome secondary effect of the new subway.|交通噪音減少，是新捷運帶來的可喜附帶效應。|side effect=附帶作用|primary effect=主要影響|||
+drastically|The company will drastically reduce paper usage next year.|公司明年將大幅減少用紙量。|dramatically=大幅地;substantially=大幅地|slightly=稍微地|drastic=adj. 激烈的|drastically reduce=大幅減少|
+drastic|The airline took drastic measures, cutting half of its routes overnight.|該航空公司採取激烈手段，一夕之間砍掉半數航線。|extreme=極端的;radical=徹底的|moderate=溫和的|drastically=adv. 大幅地|take drastic measures=採取激烈手段;a drastic change=劇烈的改變|
+enable|The update will enable employees to access reports remotely.|這次更新將讓員工能夠遠端存取報告。|allow=使能夠;empower=使能夠|prevent=阻止;disable=使停用|able=adj. 能夠的;ability=n. 能力|enable a feature=啟用功能|enable A to do=使A能夠做…
+compensate|The airline compensated passengers for their lost luggage.|航空公司賠償了乘客遺失的行李。|make up for=彌補;reimburse=補償；償還||compensation=n. 補償；薪酬;compensatory=adj. 補償性的|compensate a victim=賠償受害者|compensate A for B=就B賠償A;compensate for=彌補…
+compensation for|Customers can request compensation for damaged goods.|顧客可以就受損商品要求賠償。|reimbursement for=對…的補償||||
+get used to|New employees usually get used to the filing system within a week.|新進員工通常一週內就會習慣檔案管理系統。|become accustomed to=習慣於;adjust to=適應||||
+habit|Checking the calendar each morning is a useful work habit.|每天早上查看行事曆是很有用的工作習慣。|routine=例行習慣||habitual=adj. 習慣性的;habitually=adv. 習慣性地|break a habit=戒除習慣;form a habit=養成習慣|out of habit=出於習慣;in the habit of=有…的習慣
+habitual|Habitual lateness may affect an employee's performance review.|經常遲到可能會影響員工的績效考核。|customary=慣常的;usual=平常的|occasional=偶爾的|habit=n. 習慣;habitually=adv. 習慣性地;habituate=v. 使習慣於|a habitual latecomer=經常遲到的人|
+regular habit|Taking brief notes is a regular habit of the project coordinator.|做簡短筆記是專案協調員的固定習慣。|||||
+approach|The manager suggested a different approach to solving the problem.|經理建議用不同的方法解決問題。|method=方法;come near=接近||approachable=adj. 平易近人的;approaching=adj. 即將到來的|a new approach=新方法;an approaching deadline=逼近的期限|approach to=…的方法
+defensive|The representative remained calm instead of becoming defensive.|這位代表保持冷靜，並未急著替自己辯解。|protective=防護的|offensive=攻擊性的|defend=v. 防衛;defense=n. 防禦;defensively=adv. 防衛地|become defensive=變得有戒心|defensive about=對…急於辯解
+protect|The company uses encryption to protect customer information.|公司使用加密技術保護顧客資訊。|safeguard=保護;guard=守護|endanger=危及;expose=使暴露於|protection=n. 保護;protective=adj. 保護的;protector=n. 保護者|protect the environment=保護環境|protect A from B=保護A免受B;protect against=防範
+self-defense|The training course includes basic self-defense techniques.|這門訓練課程包含基本防身術。|||defend=v. 防衛;defense=n. 防禦||in self-defense=出於自衛
+stand over|The supervisor did not stand over the trainee during the assessment.|評量期間，主管並未站在受訓者旁邊盯著看。|||||
+under control|The maintenance team brought the electrical problem under control.|維修團隊控制住了電力問題。|in hand=在掌控中|out of control=失控||keep costs under control=控制成本|
+under the supervision of|The intern will work under the supervision of a senior accountant.|實習生將在資深會計師的監督下工作。|under the direction of=在…的指導下||||
+distrust|Persistent errors can create distrust between clients and suppliers.|一再出錯可能造成客戶與供應商互不信任。|mistrust=不信任;suspicion=懷疑|trust=信任|distrustful=adj. 不信任的||distrust of=對…的不信任
+suspect|Investigators suspect that a faulty sensor caused the alarm.|調查人員懷疑是感應器故障觸發了警報。|doubt=懷疑|trust=信任|suspicion=n. 懷疑;suspicious=adj. 可疑的|a prime suspect=主要嫌疑人|suspect A of B=懷疑A做了B
+if I'm not mistaken|If I'm not mistaken, the presentation begins at ten o'clock.|如果我沒記錯，簡報十點開始。|if I remember correctly=如果我沒記錯||||
+by mistake|The invoice was sent to the wrong address by mistake.|發票被誤寄到錯誤的地址。|by accident=意外地;mistakenly=錯誤地|on purpose=故意|||
+in progress|The renovation is still in progress, so please use the side entrance.|整修仍在進行中，請走側門。|under way=進行中|completed=已完成的||work in progress=進行中的工作|
+endure|The delivery equipment must endure extreme temperatures in winter.|配送設備在冬天必須承受極端低溫。|withstand=承受;tolerate=忍受||endurance=n. 耐力;enduring=adj. 持久的;endurable=adj. 可忍受的|endure hardship=忍受艱苦|
+proceed|We can proceed with the launch once the contract is approved.|合約一經核准，我們就能著手進行產品上市。|continue=繼續;move ahead=前進|stop=停止;retreat=後退|procedure=n. 程序;proceedings=n. 會議紀錄；訴訟程序|proceed as planned=按計畫進行;proceed with caution=謹慎進行|proceed to=前往;proceed with=繼續進行
+hold up|Customs checks may hold up delivery of the imported materials.|海關檢查可能會耽擱進口原料的交貨。|delay=延誤|speed up=加速||be held up in traffic=塞在車陣中|
+come to an end|The training session will come to an end at five o'clock.|培訓課程將於五點結束。|end=結束;conclude=結束|begin=開始||come to an abrupt end=突然結束|
+stop|The technician will stop the machine before replacing the filter.|技術人員更換濾網前會先停下機器。|halt=停止;cease=停止|start=開始;continue=繼續|stoppage=n. 停工；中止|come to a stop=停下來|stop A from doing=阻止A做…;stop by=順道拜訪
+finish|We expect to finish the annual report by Thursday.|我們預計在星期四前完成年度報告。|complete=完成;conclude=結束|begin=開始;start=開始|finished=adj. 完成的|finish on time=準時完成|finish with=用完；結束
+make clear|The director will make clear who is responsible for each task.|總監會說明每項任務由誰負責。|clarify=闡明;explain=說明||||
+keep in mind|Keep in mind that the office will be closed on Friday.|請記得辦公室星期五不開放。|bear in mind=牢記;remember=記住|forget=忘記|||
+take one's advice|The new manager decided to take her mentor's advice.|新任經理決定聽從導師的建議。|follow one's advice=聽從某人的建議|ignore one's advice=不理會某人的建議|||
+abuse|Misuse of company equipment may constitute an abuse of privileges.|不當使用公司設備可能構成濫用權限。|misuse=濫用;mistreat=虐待||abusive=adj. 辱罵的；虐待的;abuser=n. 濫用者|abuse of power=濫用權力|an abuse of=對…的濫用
+theft|The company installed cameras to reduce the risk of theft.|公司裝設了攝影機，以降低失竊的風險。|stealing=偷竊||thief=n. 小偷|identity theft=身分盜用|theft of=…的失竊
+tensely|The team waited tensely for news of the contract decision.|團隊緊張地等候合約決定的消息。|nervously=緊張地;anxiously=焦慮地|calmly=冷靜地|tense=adj. 緊張的;tension=n. 緊張|wait tensely=緊張地等待|
+thoroughly|Please review the safety checklist thoroughly before signing.|簽名前請仔細檢查安全檢核表。|completely=徹底地;carefully=仔細地|superficially=粗略地|thorough=adj. 徹底的;thoroughness=n. 徹底|thoroughly enjoy=非常喜歡;clean thoroughly=徹底清潔|
+loudly|The alarm rang loudly throughout the warehouse.|警報聲響徹整座倉庫。|noisily=吵鬧地|quietly=安靜地;softly=輕聲地|loud=adj./adv. 大聲的；大聲地;loudness=n. 響度|speak loudly=大聲說話|
+by all means|By all means, contact the support desk if you need assistance.|如需協助，請務必聯絡服務台。|certainly=當然|by no means=絕不|||
+effortlessly|The upgraded software allows users to switch between screens effortlessly.|升級後的軟體讓使用者輕鬆切換畫面。|easily=輕易地|laboriously=費力地|effortless=adj. 不費力的;effort=n. 努力||
+keenly|The directors keenly observed changes in overseas demand.|董事們密切觀察海外需求的變化。|intensely=強烈地;acutely=敏銳地||keen=adj. 敏銳的；熱中的;keenness=n. 熱切|keenly aware of=深切意識到|
+bend over|Please bend over carefully when lifting the small box from the floor.|從地上搬起小箱子時，請小心彎腰。|stoop=彎腰;lean over=俯身|stand up straight=站直|||
+exemplary|The team was recognized for exemplary performance during the audit.|這個團隊因稽核期間的模範表現而受到表揚。|model=模範的;commendable=值得讚揚的||exemplify=v. 作為…的典範;example=n. 例子；榜樣|exemplary performance=模範表現|
+on-site|An on-site technician will assist with the installation.|駐場技術人員會協助安裝。||off-site=不在現場的|site=n. 地點；場地|on-site inspection=現場檢查;on-site training=現場培訓|
+busy|The reception desk is particularly busy on Monday mornings.|接待櫃檯在星期一早上特別忙碌。|occupied=忙碌的|idle=閒置的;free=有空的|busily=adv. 忙碌地|a busy schedule=忙碌的行程;the line is busy=電話忙線中|busy with=忙於
+newly established|The newly established branch hired ten additional employees.|新成立的分店又僱用了十名員工。|newly founded=新創立的|long-established=歷史悠久的|||
+commonplace|Video meetings have become commonplace across the company's offices.|視訊會議在公司各辦公室已十分普遍。|ordinary=平凡的;common=常見的|unusual=不尋常的;rare=罕見的|commonly=adv. 通常|become commonplace=變得普遍|
+by oneself|The assistant completed the inventory check by himself.|助理獨自完成了庫存盤點。|alone=獨自;on one's own=獨自|together=一起|||
+crucial|Accurate stock records are crucial for successful order processing.|準確的庫存紀錄對順利處理訂單至關重要。|vital=極重要的;critical=關鍵的|trivial=微不足道的|crucially=adv. 至關重要地|a crucial role=關鍵角色|crucial to=對…至關重要;crucial for=對…至關重要
+precious|The team has limited time and must use every precious minute wisely.|團隊時間有限，必須善用寶貴的每一分鐘。|valuable=寶貴的|worthless=毫無價值的||precious metals=貴金屬;precious time=寶貴的時間|precious to=對…很珍貴
+in rows|The chairs were arranged in rows before the presentation.|簡報開始前，椅子已排成數列。|in lines=成排地||||
+by way of|The replacement parts will arrive by way of the regional warehouse.|更換零件將經由地區倉庫送達。|via=經由;by means of=以…方式||||
+item|Please check each item against the packing list.|請依照裝箱單核對每件物品。|article=物品;object=物件||itemize=v. 逐項列出;itemized=adj. 逐項列出的|an agenda item=議程項目;a sale item=特價品|
+to one's advantage|The applicant used her previous experience to her advantage.|這位應徵者善用過去的經驗，為自己加分。|to one's benefit=對某人有利|to one's disadvantage=對某人不利||use A to one's advantage=善用A使自己獲益|
+be absent from|Employees must notify their supervisor if they will be absent from work.|員工若無法上班，必須通知主管。|miss=缺席|be present at=出席|||
+try|The development team will try a new approach next week.|開發團隊下週會嘗試新的方法。|attempt=嘗試|||try hard=努力嘗試;try one's best=盡力|try on=試穿;try out=試用
+if it's okay with you|If it's okay with you, we can move the call to Thursday.|如果您不介意，我們可以把通話改到星期四。|if you don't mind=如果你不介意||||
+in case of|In case of an emergency, use the nearest marked exit.|如遇緊急情況，請使用最近的標示出口。|in the event of=萬一發生||||
+let go|Please let go of the handle before the machine starts.|機器啟動前，請放開把手。|release=放開|hold on=抓住|||let go of=放開
+ruler|The technician used a ruler to measure the space between the panels.|技術人員用尺測量面板之間的空隙。|leader=統治者||rule=n./v. 規則；統治||
+curriculum|The training curriculum includes customer service and data security.|培訓課程包含顧客服務和資料安全。|||curricular=adj. 課程的;extracurricular=adj. 課外的|a school curriculum=學校課程;develop a curriculum=設計課程|
+enough|We have enough spare parts to finish the repairs.|我們有足夠的備用零件來完成維修。|sufficient=足夠的;sufficiently=充分地|insufficient=不足的||more than enough=綽綽有餘;good enough=夠好|enough for=足以供…
+have a problem (in) -ing|If you have a problem accessing the portal, contact support.|如果您在登入入口網站時遇到問題，請聯絡支援人員。|have difficulty (in) -ing=做…有困難|have no trouble (in) -ing=做…毫無困難|||
+large|The company plans to open a large distribution center next year.|公司計劃明年啟用一座大型配送中心。|big=大的;sizable=相當大的|small=小的|largely=adv. 主要地;enlarge=v. 擴大|a large amount=大量;a large audience=眾多觀眾|
+plus|The quoted price is five hundred dollars plus tax.|報價是五百美元，稅金另計。|in addition to=除…之外還有|minus=減去||plus tax=另加稅金|
+depiction|The brochure includes a depiction of the planned office layout.|這本小冊子附有規劃中的辦公室配置圖。|portrayal=描繪;representation=描繪||depict=v. 描繪|an accurate depiction=準確的描繪|depiction of=對…的描繪
+ignore|Do not ignore warning messages from the security software.|請勿忽視安全軟體的警告訊息。|disregard=忽視;overlook=忽略|notice=注意|ignorance=n. 無知;ignorant=adj. 無知的|ignore a warning=無視警告|
+indecisive|An indecisive approach can delay important purchasing decisions.|猶豫不決的做法可能會延誤重要的採購決定。|hesitant=猶豫的|decisive=果斷的|indecision=n. 優柔寡斷;indecisively=adv. 猶豫不決地;indecisiveness=n. 優柔寡斷||indecisive about=對…猶豫不決
+pulled|The pulled advertisement was removed from the website immediately.|被撤下的廣告立即從網站移除。|withdrawn=撤回的||pull=v. 拉；撤回||
+impeccable|The inspector praised the facility for its impeccable cleanliness.|檢查員稱讚該設施一塵不染。|flawless=無瑕的;faultless=完美的|flawed=有缺陷的|impeccably=adv. 無可挑剔地|impeccable service=無可挑剔的服務|

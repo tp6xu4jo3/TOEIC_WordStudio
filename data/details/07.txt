@@ -14,7 +14,6 @@ appreciate|I really appreciate your staying late to help me finish the report.|�
 demonstration|A chef gave a cooking demonstration in the kitchenware section.|一位主廚在廚具區進行烹飪示範。|presentation=展示||demonstrate=v. 示範；證明;demonstrator=n. 示範者|product demonstration=產品示範|demonstration of=…的示範
 buy|If you buy two shirts, the third one is half price.|買兩件襯衫，第三件半價。|purchase=購買|sell=賣|buyer=n. 買家|a good buy=划算的東西|buy A for B=花B買A；買A給B
 examine|The mechanic examined the brakes and found a small leak.|技師檢查煞車，發現有輕微漏油。|inspect=檢查;check=檢查||examination=n. 檢查；考試;examiner=n. 主考官；檢查人員|examine closely=仔細檢查|
-effective|Lemon juice is surprisingly effective at removing coffee stains.|檸檬汁去除咖啡漬的效果出奇地好。|efficacious=有效的|ineffective=無效的|effect=n. 效果；影響;effectively=adv. 有效地;effectiveness=n. 效力|effective immediately=即刻生效|effective against=對抗…有效
 like|Like many small inns, ours does not have an elevator.|就像許多小旅館一樣，我們這裡沒有電梯。|enjoy=喜歡|dislike=不喜歡;unlike=不像|likeness=n. 相似;liking=n. 喜好;likable=adj. 討人喜歡的|would like to=想要;feel like=想要；感覺像|
 especially|The rooftop bar gets crowded, especially on summer evenings.|這家屋頂酒吧常常人很多，夏天晚上尤其如此。|particularly=尤其;specially=專門地||especial=adj. 特別的||
 closely|Doctors are closely monitoring the patient's blood pressure.|醫師正密切監測病人的血壓。|carefully=仔細地|loosely=鬆散地|close=adj./v./adv. 接近的；關閉;closeness=n. 親近|work closely with=與…密切合作;closely related=密切相關的|
@@ -41,7 +40,6 @@ after all|We decided not to move after all, since the landlord lowered the rent.
 answer the phone|Whoever answers the phone should write down the caller's name.|不管誰接電話，都應該記下來電者的姓名。|pick up the phone=接起電話||||
 as it is|Leave the table as it is; the photographer hasn't finished yet.|桌子維持原樣就好，攝影師還沒拍完。|||||
 be based on|The film is based on a true story about two rival chefs.|這部電影改編自兩位互為對手的主廚的真實故事。|||||
-be familiar with|Are you familiar with the software we use for payroll?|你熟悉我們用來處理薪資的軟體嗎？|be acquainted with=熟悉|be unfamiliar with=不熟悉|||
 concrete|The committee asked for concrete examples, not general promises.|委員會要的是具體的例子，不是空泛的承諾。|specific=具體的;tangible=實際的|abstract=抽象的;vague=模糊的|concretely=adv. 具體地|concrete evidence=具體證據;concrete floor=混凝土地板|
 conflict with|Tuesday's training session conflicts with my dental appointment.|週二的培訓課程和我的牙醫預約撞期了。|clash with=與…衝突|agree with=與…一致|||
 on display|Forty vintage cars are on display in the convention hall.|會展大廳裡展出了四十輛古董車。|on show=展出中;on exhibit=展出中|||put on display=陳列出來|
@@ -131,7 +129,6 @@ trademark|The company registered its owl logo as a trademark in 2015.|該公司�
 turn to|When the main supplier closed, we turned to a smaller firm for help.|主要供應商歇業後，我們轉而向一家較小的公司求助。|||||turn to A for B=為B求助於A
 unacceptable|Being forty minutes late for a client meeting is simply unacceptable.|和客戶開會竟然遲到四十分鐘，實在令人無法接受。|intolerable=無法忍受的|acceptable=可接受的|accept=v. 接受;unacceptably=adv. 無法接受地|unacceptable behavior=不可接受的行為|unacceptable to=對…而言無法接受
 verify|We will send you a code to verify your phone number.|我們會傳送一組驗證碼來驗證您的手機號碼。|confirm=確認;authenticate=驗證||verification=n. 驗證;verifiable=adj. 可證實的|verify an identity=驗證身分|
-with the exception of|With the exception of Mr. Diaz, everyone on the team speaks French.|除了迪亞茲先生，團隊裡每個人都會說法語。|except for=除了;apart from=除了||||
 without notice|Prices on this menu may change without notice.|本菜單價格如有變動，恕不另行通知。||||without prior notice=未事先通知|
 all-out|The staff made an all-out effort to reopen the store by Christmas.|員工全力以赴，力求在聖誕節前讓店面重新開張。|full-scale=全面的|halfhearted=不熱心的||an all-out effort=全力以赴|
 all walks of life|People from all walks of life attend our evening language classes.|來上我們夜間語言課的人來自各行各業。||||people from all walks of life=各界人士|

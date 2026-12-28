@@ -1,0 +1,164 @@
+accustomed|New employees soon become accustomed to the schedule.|新進員工很快就會習慣這個班表。|used=習慣的;customary=慣常的|unaccustomed=不習慣的|accustom=v. 使習慣|become accustomed=變得習慣|accustomed to=習慣於
+corporation|The corporation opened a regional office in Taipei.|這家企業在台北設立了區域辦公室。|company=公司;firm=公司||corporate=adj. 公司的;incorporate=v. 納入；成立公司|a multinational corporation=跨國企業|
+demanding|The project is demanding but achievable.|這個專案要求很高，但可以完成。|challenging=具挑戰性的;tough=艱難的|easy=輕鬆的;undemanding=要求不高的|demand=n./v. 需求；要求|a demanding job=吃力的工作;a demanding customer=要求很多的顧客|
+colleague|My colleague will cover the afternoon shift.|我的同事會代班下午的時段。|coworker=同事;associate=同事|||a former colleague=前同事|
+division|The marketing division is hiring two assistants.|行銷部門正在招募兩名助理。|department=部門;section=部門||divide=v. 劃分;divisional=adj. 部門的|the sales division=業務部門;division of labor=分工|
+request|Please submit your request through the online portal.|請透過線上入口提交申請。|ask for=要求;appeal=請求||requested=adj. 所要求的|make a request=提出請求;submit a request=提交申請|request for=對…的請求;on request=應要求;at the request of=應…的要求
+efficiently|The staff handled the requests efficiently.|工作人員有效率地處理了這些請求。|productively=有效率地|inefficiently=效率低落地|efficient=adj. 有效率的;efficiency=n. 效率|work efficiently=有效率地工作|
+submit|Please submit the completed form before five o'clock.|請在五點前提交填好的表格。|turn in=繳交;hand in=繳交|withdraw=撤回|submission=n. 提交|submit a report=提交報告;submit a proposal=提交提案|submit to=提交給；屈服於
+directly|Send any questions directly to the project manager.|任何問題請直接寄給專案經理。|straight=直接地;immediately=立即|indirectly=間接地|direct=adj./v. 直接的；指導;direction=n. 方向；指示|report directly to=直接隸屬於;contact directly=直接聯絡|
+remind|Please remind the team about tomorrow's inspection.|請提醒團隊明天有檢查。|prompt=提示|forget=忘記|reminder=n. 提醒||remind A of B=使A想起B;remind A about B=提醒A關於B的事
+instruct|The supervisor will instruct employees on emergency procedures.|主管會指導員工緊急應變程序。|direct=指示;teach=教導||instruction=n. 指示；教學;instructor=n. 講師;instructive=adj. 有教育意義的||instruct A to do=指示A做…;instruct A in B=教導A有關B
+deadline|The deadline for applications is next Tuesday.|申請截止日期是下週二。|due date=截止日|||meet a deadline=趕上期限;miss a deadline=錯過期限;extend a deadline=延長期限|deadline for=…的截止日期
+sample|The laboratory tested a water sample from each of the five wells.|實驗室檢驗了五口井各一份的水樣本。|specimen=樣本||sampling=n. 抽樣|a free sample=免費試用品;a blood sample=血液樣本|sample of=…的樣本
+notify|We will notify applicants of the results by email.|我們會以電子郵件通知應徵者結果。|inform=通知;advise=告知||notification=n. 通知;notice=n./v. 公告；注意到|notify the authorities=通報主管機關|notify A of B=通知A有關B
+perform|The technicians will perform routine maintenance tonight.|技術人員今晚將進行例行維護。|carry out=執行;conduct=進行||performance=n. 表現；績效;performer=n. 表演者|perform a task=執行任務;perform well=表現良好|
+monitor|The IT staff monitor network activity throughout the day.|資訊人員全天監控網路活動。|screen=螢幕;track=追蹤;supervise=監督|||a computer monitor=電腦螢幕;monitor progress=追蹤進度|monitor A for B=監測A是否有B
+deserve|All staff members deserve clear information about the changes.|所有員工都應獲得關於這些變動的清楚資訊。|merit=值得;be worthy of=值得||deserving=adj. 值得的;deservedly=adv. 理所當然地|deserve a raise=應獲加薪;deserve credit=值得肯定|
+assignment|The director gave her a challenging new assignment.|總監交給她一項富有挑戰性的新任務。|task=任務;duty=職務||assign=v. 指派|a writing assignment=寫作作業;complete an assignment=完成任務|assignment to=被派往…；派任…
+entire|The entire department attended the safety briefing.|整個部門都參加了安全簡報。|whole=整個的;complete=完整的|partial=部分的|entirely=adv. 完全地;entirety=n. 整體|the entire staff=全體員工|
+release|The company will release the updated software next week.|公司下週將發布更新版軟體。|launch=推出;issue=發布|withhold=保留；不發布||a press release=新聞稿;the release date=上市日期|release A from B=將A從B釋放
+extension|We requested an extension of the contract period.|我們要求延長合約期限。|prolongation=延長;addition=擴建部分|reduction=縮減|extend=v. 延長;extensive=adj. 廣泛的;extended=adj. 延長的|an extension number=分機號碼;request an extension=要求延期|extension of=…的延長;extension to=…的擴建部分
+electronically|Employees may sign the documents electronically.|員工可以用電子方式簽署文件。|digitally=以數位方式|manually=以人工方式|electronic=adj. 電子的;electronics=n. 電子產品；電子學|submit electronically=以電子方式提交|
+attendance|Attendance at the training session is mandatory.|所有人都必須出席這場培訓課程。|presence=出席;turnout=出席人數|absence=缺席|attend=v. 出席;attendee=n. 出席者;attendant=n. 服務員|perfect attendance=全勤;attendance record=出勤紀錄|attendance at=出席…;in attendance=在場
+absolutely|The director is absolutely certain about the schedule.|總監對時程十分確定。|completely=完全;totally=完全|partly=部分地|absolute=adj. 絕對的|absolutely necessary=絕對必要的;absolutely free=完全免費的|
+delegate|The supervisor decided to delegate routine tasks to the team.|主管決定把例行工作交給團隊。|representative=代表;assign=指派||delegation=n. 代表團；授權|delegate authority=授權;a conference delegate=會議代表|delegate A to B=將A委派給B
+attentively|The trainees listened attentively to the instructions.|實習人員專心聆聽指示。|carefully=仔細地|inattentively=漫不經心地;absentmindedly=心不在焉地|attentive=adj. 專心的;attention=n. 注意;attentiveness=n. 專注|listen attentively=專心聆聽|
+supervision|The installation must take place under qualified supervision.|安裝必須在合格人員監督下進行。|oversight=監督;management=管理||supervise=v. 監督;supervisor=n. 主管;supervisory=adj. 監督的|close supervision=嚴密監督|under supervision=在監督下;supervision of=對…的監督
+workshop|The company will host a workshop for new employees.|公司將為新進員工舉辦工作坊。|seminar=研討會|||attend a workshop=參加工作坊;a repair workshop=維修工作間|workshop on=關於…的工作坊
+draw|The designer will draw up a preliminary floor plan.|設計師會繪製初步的平面圖。|sketch=素描;attract=吸引;pull=拉|push=推|drawing=n. 圖畫;drawer=n. 抽屜|draw a conclusion=得出結論;draw attention=引起注意|draw up=草擬;draw on=利用
+revision|The report needs one final revision before publication.|這份報告在發表前還需要最後一次修訂。|amendment=修正;modification=修改||revise=v. 修訂;revised=adj. 修訂過的|make revisions=進行修訂;a major revision=大幅修訂|revision to=對…的修訂;revision of=…的修訂
+reluctantly|The supplier reluctantly agreed to revise its terms.|供應商勉強同意修改條件。|unwillingly=不情願地;grudgingly=勉強地|willingly=樂意地;eagerly=熱切地|reluctant=adj. 不情願的;reluctance=n. 不情願|reluctantly agree=勉強同意|
+acquaint|The orientation session will acquaint staff with the new system.|新人培訓課程會讓員工熟悉新系統。|familiarize=使熟悉;inform=告知||acquaintance=n. 熟人；相識;acquainted=adj. 熟悉的||acquaint A with B=使A熟悉B
+convey|The manager used a chart to convey the main findings.|經理用圖表傳達主要發現。|communicate=傳達;transport=運送||conveyor=n. 輸送帶;conveyance=n. 運輸|convey a message=傳達訊息;convey information=傳遞資訊|convey A to B=將A傳達給B
+check|Please check the figures before sending the invoice.|寄出發票前，請核對數字。|examine=檢查;verify=核對;inspection=檢查||checklist=n. 檢核表;checkup=n. 健康檢查|a security check=安全檢查|check for=檢查是否有;check with=向…確認
+headquarters|The annual conference will be held at company headquarters.|年度會議將在公司總部舉行。|head office=總公司;main office=總公司|branch office=分公司|headquartered=adj. 總部設於…的|corporate headquarters=企業總部|
+file|Please file these receipts in chronological order.|請將這些收據依時間順序歸檔。|document=文件;submit=提交||filing=n. 歸檔|file a complaint=提出申訴;a personnel file=人事檔案|on file=存檔備查;file for=申請
+oversee|The chief engineer will oversee the renovation.|總工程師將監督整修工程。|supervise=監督;manage=管理||overseer=n. 監督者|oversee a project=監督專案;oversee operations=監管營運|
+involved|Several departments are involved in the project.|有好幾個部門參與這項專案。|engaged=參與的;complicated=複雜的|uninvolved=未參與的;simple=簡單的|involve=v. 牽涉；包含;involvement=n. 參與|get involved=參與；介入|involved in=參與…
+concentrate|Please concentrate on the figures in the final report.|請專注檢查最終報告中的數據。|focus=專注|distract=使分心;dilute=稀釋|concentration=n. 專注；濃度;concentrated=adj. 濃縮的|orange juice concentrate=濃縮柳橙汁|concentrate on=專注於
+a sheet of|Please place a sheet of paper in the printer.|請在印表機裡放一張紙。|a piece of=一張||||
+business card|Bring your business card to the networking event.|參加交流活動時請帶名片。||||exchange business cards=交換名片|
+daily|The team holds a short daily meeting.|團隊每天舉行一場簡短會議。|everyday=每日的;every day=每天||day=n. 日子|daily routine=日常作息;on a daily basis=每天|
+edit|Please edit the document before sending it to the client.|將文件寄給客戶前請先編輯。|revise=修改||editor=n. 編輯;edition=n. 版本;editorial=adj./n. 編輯的；社論|edit a document=編輯文件;edit a video=剪輯影片|
+hand|Could you hand me the stapler on the top shelf, please?|可以請你把架子最上層的釘書機遞給我嗎？|pass=遞給||handful=n. 一把；少數;handy=adj. 方便的|give someone a hand=幫某人的忙;on the other hand=另一方面;shake hands=握手|hand in=繳交;hand out=分發
+in order to|We extended the deadline in order to improve quality.|我們延長期限以提高品質。|so as to=為了||||
+laptop|The IT team issued a laptop to each new hire.|資訊部門發給每位新進員工一台筆電。|notebook computer=筆記型電腦|desktop computer=桌上型電腦||a laptop bag=筆電包|
+name tag|Visitors must wear a name tag in the building.|訪客在大樓內必須佩戴名牌。|name badge=名牌|||wear a name tag=佩戴名牌|
+on vacation|The department head is on vacation this week.|部門主管這週正在休假。|on leave=休假中|at work=上班中||go on vacation=去度假|
+paper jam|The printer stopped because of a paper jam.|印表機因卡紙而停止運作。||||clear a paper jam=清除卡紙|
+paperwork|The new software reduced the amount of paperwork.|新軟體減少了文書工作量。||||fill out paperwork=填寫文件;complete the paperwork=完成文書作業|
+partition|A glass partition separates the conference rooms.|會議室之間以玻璃隔板隔開。|divider=隔板;divide=分隔||||partition off=隔開
+rush hour|Allow extra travel time during rush hour.|尖峰時段請預留更多交通時間。|peak hour=尖峰時段|off-peak hours=離峰時段||rush hour traffic=尖峰時段的車流|during rush hour=在尖峰時段
+section|Please read the final section of the contract carefully.|請仔細閱讀合約的最後一節。|part=部分;segment=區段|whole=整體|sectional=adj. 區段的|the business section=商業版;a non-smoking section=禁菸區|section of=…的一部分
+sheet|The clerk printed the figures on a separate sheet.|職員把數字印在另一張紙上。|page=紙頁|||a balance sheet=資產負債表;an information sheet=資料單|a sheet of=一張
+tabletop|The design team selected a durable tabletop material.|設計團隊選用了耐用的桌面材質。||||a tabletop fan=桌上型風扇|
+telephone call|I need to make a telephone call to our overseas office.|我需要打電話給我們的海外辦事處。|phone call=電話|||make a telephone call=打電話|
+trash bin|Please empty the trash bin after the event.|活動結束後，請清空垃圾桶。|garbage can=垃圾桶;wastebasket=廢紙簍||||
+upstairs|The training rooms are upstairs on the third floor.|訓練教室在樓上的三樓。||downstairs=樓下；在樓下||go upstairs=上樓|
+as if|The new system operates as if every user were on-site.|新系統運作起來，彷彿每位使用者都在現場。|as though=彷彿||||
+as well as|The package includes installation as well as maintenance.|這個方案包含安裝和維護。|in addition to=除…之外還有||||
+be aware of|Staff should be aware of the revised safety rules.|員工應了解修訂後的安全規則。|be conscious of=意識到|be unaware of=沒有意識到|||
+be known as|The new service will be known as Express Support.|這項新服務將稱為「快捷支援」。|be called=被稱為||||
+be likely to|Prices are likely to rise next quarter.|下一季價格很可能上漲。|be apt to=傾向於|be unlikely to=不太可能|||
+detail|Please confirm every detail of the delivery schedule.|請確認交貨時程的每項細節。|particular=細節;itemize=詳列||detailed=adj. 詳細的|further details=更多詳情;attention to detail=注重細節|in detail=詳細地;details of=…的細節
+offering|The company expanded its offering of consulting services.|公司擴大了所提供的諮詢服務。|donation=捐贈||offer=v./n. 提供；報價|product offerings=產品種類|offering of=提供的…
+on one's own|She completed the client report on her own.|她獨力完成了客戶報告。|by oneself=獨自;independently=獨立地|with help=在他人協助下|||
+adjust the mirror|Adjust the mirror before driving the company vehicle.|駕駛公司車前，請先調整後視鏡。|||||
+advance reservation|An advance reservation is required for the conference room.|使用會議室須事先預約。|advance booking=事先預訂|||make an advance reservation=事先預訂|
+arrange an appointment|Our assistant will arrange an appointment with the consultant.|我們的助理會為您安排與顧問會面。|make an appointment=預約;schedule an appointment=安排會面時間|cancel an appointment=取消預約|||
+bulletin board|The notice was posted on the staff bulletin board.|通知張貼在員工佈告欄上。|noticeboard=佈告欄||||on the bulletin board=在佈告欄上
+call back|Could you call back after the morning meeting?|您可以在上午的會議結束後回電嗎？|return a call=回電||||
+confused|Several customers were confused by the new invoice format.|幾位顧客看不懂新的發票格式。|puzzled=困惑的;bewildered=困惑的|clear=清楚的|confuse=v. 使困惑;confusing=adj. 令人困惑的;confusion=n. 困惑|get confused=搞糊塗|confused about=對…感到困惑;confused by=因…感到困惑
+errand|The assistant stepped out to run a quick errand.|助理出去跑腿辦點事。|||||on an errand=跑腿辦事中;run an errand for=為…跑腿
+extend an invitation|We would like to extend an invitation to all partners.|我們想向所有合作夥伴發出邀請。|send an invitation=發出邀請|decline an invitation=婉拒邀請|||
+get a permit|The contractor must get a permit before construction begins.|施工開始前，承包商必須取得許可證。|obtain a permit=取得許可證||||
+hand in|Please hand in your expense reports by Thursday.|請在星期四前繳交費用報告。|submit=提交;turn in=繳交|||hand in an assignment=交作業;hand in one's resignation=遞交辭呈|
+have a day off|Every employee may have a day off for the holiday.|每位員工都可以在該節日休假一天。|take a day off=請假一天||||
+have a long day|We had a long day preparing for the exhibition.|我們為了準備展覽忙了一整天。|||||
+head up|She will head up the new customer relations unit.|她將領導新的顧客關係部門。|lead=領導;be in charge of=負責||||
+in a hurry|I left the office in a hurry this morning.|我今天早上匆忙離開辦公室。|in a rush=匆忙|at leisure=從容地|||
+in alphabetical order|Please arrange the client files in alphabetical order.|請將客戶檔案按字母順序排列。|alphabetically=按字母順序||||
+be in luck|If you need an earlier appointment, you may be in luck.|如果您需要更早的預約時段，或許您運氣正好。|be lucky=幸運|be out of luck=運氣不好|||
+leave A up to B|We will leave the final decision up to the director.|我們會把最後的決定交給總監。|||||
+leave A with B|Leave the signed forms with the receptionist.|請把簽好的表格交給接待員。|entrust A to B=把A託付給B||||
+listing|The website includes a listing of available positions.|網站上有目前職缺的清單。|list=清單|||a job listing=職缺刊登;a property listing=房產刊登資訊|listing of=…的清單
+make a call|The supervisor must make a call on the proposed changes.|主管必須對提議的變更做出決定。|make a decision=做決定;place a call=打電話||||
+make a correction|Please make a correction to the invoice amount.|請更正發票金額。|correct an error=更正錯誤||||
+make a final change|We can make a final change before the document goes to print.|文件付印前，我們還能做最後的修改。|||||
+make a note of|Make a note of any questions raised during the presentation.|請記下簡報期間提出的任何問題。|write down=寫下;take note of=注意；記下||||
+make an impression|A well-organized presentation can make an impression on clients.|條理分明的簡報能讓客戶留下深刻印象。||||make a good impression=留下好印象|make an impression on=給…留下印象
+move ahead with|The board agreed to move ahead with the expansion.|董事會同意推動擴建計畫。|proceed with=繼續進行;go ahead with=著手進行|hold off on=暫緩|||
+on a business trip|Our director is on a business trip in Singapore.|我們總監正在新加坡出差。|on business=出差||||
+on a weekly basis|The team reviews its budget on a weekly basis.|團隊每週檢視預算。|weekly=每週;every week=每週||||
+on business|She traveled to Osaka on business last month.|她上個月到大阪出差。||for pleasure=為了休閒||travel on business=出差|
+on duty|A technician will be on duty throughout the night.|整晚都會有一名技術人員值班。|on call=待命|off duty=下班；不值班|||
+pick up the phone|Please pick up the phone when the reception line rings.|接待處的電話響起時，請接聽。|answer the phone=接電話|hang up the phone=掛斷電話|||
+scrub|The cleaning crew will scrub the tiled floor tonight.|清潔人員今晚將刷洗磁磚地板。|scour=刷洗||scrubber=n. 刷子；洗滌器|scrub the floor=刷地板|scrub off=刷掉
+seal|Please seal the package before placing it on the cart.|把包裹放上推車前，請先封好。|close=封上;stamp=印章|unseal=拆封;open=打開|sealant=n. 密封劑;sealed=adj. 密封的|a tight seal=密合的封口;seal an envelope=封信封|seal off=封鎖
+speak into the microphone|Speak into the microphone so everyone can hear you.|請對著麥克風說話，讓大家都能聽見。|||||
+speak on the phone|Visitors should not speak on the phone during the tour.|參觀期間，訪客不應講電話。|talk on the phone=講電話||||
+stand in a line|Please stand in a line near the registration desk.|請在報到桌附近排隊。|line up=排隊;stand in line=排隊||||
+take a message|Could you take a message while I am in a meeting?|我開會時，可以請您幫我記下留言嗎？||leave a message=留言|||
+take apart|The engineer will take apart the damaged machine.|工程師會拆開受損的機器。|disassemble=拆解;dismantle=拆除|put together=組裝;assemble=組裝|||
+utility provider|Contact the utility provider if the service stops.|如果服務中斷，請聯絡公用事業公司。|utility company=公用事業公司||||
+acquired|The course helps staff apply their newly acquired skills at work.|這門課程幫助員工將新學到的技能應用在工作上。|learned=習得的|innate=天生的;natural=天生的|acquire=v. 獲得；習得;acquisition=n. 獲得；收購|an acquired taste=後天養成的喜好;newly acquired=新獲得的|
+adapt|The department must adapt to changing customer needs.|這個部門必須適應不斷變化的顧客需求。|adjust=適應;modify=修改||adaptation=n. 適應；改編;adaptable=adj. 適應力強的;adaptability=n. 適應力|adapt quickly=迅速適應|adapt to=適應;adapt for=為…而修改
+administer|The coordinator will administer the employee survey.|協調人員將負責執行員工問卷調查。|manage=管理;run=經營||administration=n. 管理;administrative=adj. 行政的;administrator=n. 管理者|administer a test=施測;administer medicine=給藥|
+clerical|The position involves filing and other clerical tasks.|這個職位涉及歸檔和其他文書工作。|secretarial=文書的||clerk=n. 辦事員|clerical work=文書工作;a clerical error=文書錯誤|
+conclusive|The inspection provided conclusive evidence of the defect.|檢查結果提供了證明瑕疵的確鑿證據。|decisive=決定性的;definitive=確定性的|inconclusive=非決定性的|conclude=v. 斷定；結束;conclusion=n. 結論;conclusively=adv. 確鑿地|conclusive evidence=確鑿的證據|
+delete|Please delete the outdated version from the shared folder.|請從共用資料夾刪除過期的版本。|erase=清除;remove=移除|add=新增;insert=插入|deletion=n. 刪除|delete a file=刪除檔案|delete A from B=將A從B刪除
+editorial|The editorial team reviewed the newsletter before release.|編輯團隊在電子報發布前進行了審閱。|||edit=v. 編輯;editor=n. 編輯;editorially=adv. 編輯上|an editorial assistant=編輯助理;a newspaper editorial=報紙社論|editorial on=關於…的社論
+endless|The new procedure reduced endless email exchanges.|新程序減少了沒完沒了的電子郵件往返。|unlimited=無限的;infinite=無窮的|limited=有限的;finite=有限的|end=n./v. 結束;endlessly=adv. 無止境地|endless possibilities=無限可能|
+in one's absence|The assistant will approve routine requests in the manager's absence.|經理不在時，助理會核准例行申請。|while one is away=某人不在時|in one's presence=當著某人的面|||
+on purpose|The inspection date was changed on purpose.|檢查日期是刻意更改的。|deliberately=故意地;intentionally=故意地|by accident=意外地;accidentally=不小心地|||
+overseas|The firm sends its young engineers overseas for training.|這家公司會派年輕工程師到海外受訓。|abroad=在國外;foreign=國外的|domestic=國內的;at home=在國內||overseas market=海外市場;overseas branch=海外分公司|
+perceive|Customers may perceive the change as an improvement.|顧客可能會把這項改變視為改進。|notice=察覺;sense=感覺到|overlook=忽略|perception=n. 感知；看法;perceptive=adj. 觀察敏銳的;perceptible=adj. 可察覺的||perceive A as B=將A視為B
+reminder|The system sends a reminder before each appointment.|系統會在每次預約前寄出提醒。|||remind=v. 提醒|a friendly reminder=溫馨提醒;send a reminder=寄出提醒|reminder of=使人想起…的事物;reminder about=關於…的提醒
+strive|We strive to respond to all inquiries within one day.|我們力求在一天內回覆所有詢問。|endeavor=努力;try hard=努力|||strive to do=努力做…|strive for=努力爭取
+translate|The agency will translate the brochure into three languages.|這家公司會將小冊子翻譯成三種語言。|interpret=口譯；詮釋||translation=n. 翻譯;translator=n. 譯者|translate a document=翻譯文件|translate A into B=將A翻譯成B
+boardroom|The executives gathered in the boardroom at nine.|主管們九點在董事會會議室集合。|||||
+in person|The supplier asked to discuss the contract in person.|供應商要求當面討論合約。|face to face=面對面|remotely=遠端地||appear in person=親自到場|
+including|The fee covers all services, including delivery.|這筆費用涵蓋所有服務，包括運送。||excluding=不包括|include=v. 包括;inclusion=n. 包含;inclusive=adj. 包含的||
+on time|The shipment arrived on time despite the bad weather.|儘管天候惡劣，貨物仍準時抵達。|punctually=準時地;on schedule=按時|late=遲到地||arrive on time=準時抵達|
+panic|There is no need to panic if the alarm sounds during testing.|如果測試期間警報響起，不必驚慌。|alarm=驚慌;fear=恐懼|calm=冷靜|panicky=adj. 恐慌的|panic buying=恐慌性搶購|in a panic=驚慌地;panic over=因…而恐慌
+past due|The invoice is past due and requires immediate attention.|這張發票已逾期，須立即處理。|overdue=逾期的||||
+put forward|Several staff members put forward useful suggestions.|幾位員工提出了有用的建議。|propose=提議;suggest=建議|withdraw=撤回||put forward a proposal=提出提案|
+regard A as B|We regard customer satisfaction as a top priority.|我們將顧客滿意視為第一要務。|consider A as B=認為A是B;view A as B=將A視為B||||
+return one's call|I will return your call as soon as the meeting ends.|會議一結束，我就會回您電話。|call back=回電||||
+secretarial|The new hire has extensive secretarial experience.|這位新進人員有豐富的秘書工作經驗。|clerical=文書的||secretary=n. 秘書|secretarial work=秘書工作|
+take charge of|Mina will take charge of the training schedule.|米娜將負責培訓時程。|be responsible for=負責;take over=接管||||
+take on responsibility|He is ready to take on responsibility for the new project.|他已準備好承擔新專案的責任。|assume responsibility=承擔責任|avoid responsibility=逃避責任|||
+throw one's effort into|The team threw its effort into improving the new product.|團隊全力投入改善新產品。|devote oneself to=全心投入於||||
+arrange items on the shelf|Please arrange items on the shelf by product type.|請依產品類型將物品擺放在架子上。|||||
+call in sick|Please notify your supervisor if you need to call in sick.|如果需要請病假，請通知主管。|||||
+cover one's shift|Could you cover my shift on Friday?|你星期五可以幫我代班嗎？|fill in for=替…代班||||
+day-to-day operation|The operations director oversees the day-to-day operation of the branch.|營運總監負責監督分店的日常運作。|daily operation=日常營運||||
+in line with|The revised budget is in line with our targets.|修訂後的預算符合我們的目標。|in accordance with=依照;consistent with=與…一致|out of line with=與…不一致|||
+officiate|A senior manager will officiate at the award ceremony.|一位資深經理將主持頒獎典禮。|preside=主持||official=n./adj. 官員；官方的|officiate a match=擔任比賽裁判|officiate at=在…擔任主持
+on hold|The hiring process is currently on hold.|招募程序目前暫停。|suspended=暫停的|in progress=進行中||put on hold=暫緩；讓…在電話上等候|
+set down to work|After the briefing, everyone set down to work on the proposal.|簡報結束後，大家便著手撰寫提案。|get down to work=開始認真工作||||
+stay awake|The driver took a break to stay awake during the trip.|司機停下來休息，好在途中保持清醒。||fall asleep=睡著|||
+strew|Do not strew loose papers across the meeting room.|請勿將零散的紙張散置在會議室各處。|scatter=散布|gather=收集|||strew A with B=將B撒滿A
+take the place of|An automated system will take the place of manual entry.|自動化系統將取代人工輸入。|replace=取代;substitute for=代替||||
+take turns|The staff take turns answering the main phone.|員工輪流接聽總機電話。|alternate=輪流||||
+behind schedule|The renovation is two weeks behind schedule.|裝修工程比預定進度落後兩週。|running late=進度落後|ahead of schedule=進度超前;on schedule=按照進度||fall behind schedule=進度落後|
+condense|Please condense the presentation into ten slides.|請將簡報濃縮成十張投影片。|shorten=縮短;compress=壓縮|expand=擴充|condensation=n. 凝結;condensed=adj. 濃縮的||condense A into B=將A濃縮成B
+follow up on|I will follow up on your request tomorrow.|我明天會追蹤你的請求。|check on=查看…的狀況||||
+in writing|All changes must be confirmed in writing.|所有變更都必須以書面確認。||orally=口頭上;verbally=口頭上||put in writing=寫成書面|
+popularize|The campaign helped popularize the new service.|這場活動協助推廣了新服務。|promote=推廣||popular=adj. 受歡迎的;popularity=n. 受歡迎程度;popularly=adv. 普遍地||
+productively|The team used the afternoon productively to finish the report.|團隊善用下午的時間，有效率地完成了報告。|efficiently=有效率地|unproductively=沒有成效地|productive=adj. 有生產力的;productivity=n. 生產力;production=n. 生產|work productively=有效率地工作|
+sincerity|The director thanked the team for its sincerity and effort.|總監感謝團隊的真誠與努力。|honesty=誠實;genuineness=真誠|insincerity=虛偽|sincere=adj. 真誠的;sincerely=adv. 真誠地||in all sincerity=說真心話
+utilization|The report examines the utilization of office space.|這份報告探討辦公空間的使用情況。|use=使用;usage=使用||utilize=v. 利用|utilization rate=使用率|utilization of=…的利用
+administrative|She is responsible for administrative support and payroll.|她負責行政支援和薪資作業。|managerial=管理的||administer=v. 管理;administration=n. 行政;administrator=n. 管理者|an administrative assistant=行政助理;administrative costs=行政成本|
+be affiliated with|Our training center is affiliated with a local college.|我們的培訓中心隸屬於一所當地學院。|be associated with=與…有關聯||||
+conglomerate|The conglomerate operates companies in several industries.|這家企業集團在多個產業經營公司。|corporation=大型企業||conglomeration=n. 聚集體|a media conglomerate=媒體集團|
+default|A default on the loan could affect the company's credit rating.|貸款違約可能影響公司的信用評等。|nonpayment=未付款||defaulter=n. 違約者|default settings=預設設定;by default=預設；自動|default on=拖欠
+impending|Staff received notice of the impending office relocation.|員工收到辦公室即將搬遷的通知。|upcoming=即將到來的;imminent=即將發生的|||an impending deadline=迫近的期限|
+proponent|The vice president is a strong proponent of flexible work.|這位副總裁大力支持彈性工作制。|advocate=提倡者;supporter=支持者|opponent=反對者|||proponent of=…的支持者
+proprietor|The proprietor welcomed visitors to the new branch.|業主歡迎訪客來到新分店。|owner=業主||proprietary=adj. 專有的;proprietorship=n. 所有權；獨資企業||proprietor of=…的業主
+site inspection|A site inspection is scheduled for Wednesday morning.|現場檢查安排在星期三上午。|on-site inspection=現場檢查||||
+subordinate|The manager asked a subordinate to prepare the figures.|經理請一名下屬準備數據。|junior=下屬;secondary=次要的||subordination=n. 從屬|a subordinate role=從屬角色|subordinate to=從屬於
+subsidiary|The subsidiary opened a new distribution center.|這家子公司啟用了一座新的配送中心。|affiliate=關係企業|parent company=母公司||a wholly owned subsidiary=全資子公司|subsidiary of=…的子公司
+take initiative|Employees are encouraged to take initiative when solving problems.|公司鼓勵員工在解決問題時主動積極。|||||
+telecommute|Employees may telecommute twice a week.|員工每週可以遠距工作兩天。|work remotely=遠距工作;work from home=在家工作|commute=通勤|telecommuter=n. 遠距工作者;telecommuting=n. 遠距工作||

@@ -13,7 +13,6 @@ schedule|The dentist's schedule is full until the end of the month.|那位牙醫
 include|The room rate includes breakfast and use of the swimming pool.|房價包含早餐及游泳池的使用。|contain=包含;cover=涵蓋|exclude=排除;leave out=略去|inclusion=n. 包含;inclusive=adj. 包含在內的||include A in B=把 A 納入 B
 result|The test results will be mailed to your home within five days.|檢驗結果將在五天內寄到您府上。|outcome=結果|cause=原因|resulting=adj. 因而產生的;resultant=adj. 因此產生的|as a result=因此;final result=最終結果|result in=導致;result from=起因於
 register|Drivers must register their vehicles with the city before applying for a parking permit.|駕駛人必須先向市政府登記車輛，才能申請停車證。|enroll=註冊;sign up=報名||registration=n. 註冊;registered=adj. 已註冊的;registrar=n. 註冊主任|cash register=收銀機;registered mail=掛號郵件|register for=報名參加;register with=向…登記
-require|This position requires fluent Spanish and a valid driver's license.|這個職位要求流利的西班牙語和有效的駕照。|need=需要;demand=要求||requirement=n. 要求;required=adj. 必需的|be required to do=必須做…|require A of B=對 B 要求 A
 grateful|We are grateful to the volunteers who cleaned up the beach.|我們很感謝清理海灘的志工。|thankful=感謝的;appreciative=感激的|ungrateful=不知感恩的|gratefully=adv. 感激地;gratitude=n. 感激||grateful for=因…而感激;grateful to=感謝（某人）
 overtime|The warehouse crew worked overtime to ship the holiday orders.|倉庫人員加班出貨，以消化節慶訂單。|extra hours=額外工時|||work overtime=加班;overtime pay=加班費|
 responsibility|Locking the front door at night is the security guard's responsibility.|晚上鎖上大門是警衛的責任。|duty=職責;obligation=義務|irresponsibility=不負責任|responsible=adj. 負責的;responsibly=adv. 負責地|take responsibility=承擔責任;sense of responsibility=責任感|responsibility for=對…的責任
@@ -31,14 +30,12 @@ honor|The city honored the firefighters with a parade through downtown.|市政�
 emphasize|The instructor emphasized the need to check the brakes every morning.|教練強調每天早上都必須檢查煞車。|stress=強調;highlight=突顯;underscore=強調|downplay=淡化|emphasis=n. 強調;emphatic=adj. 強調的;emphatically=adv. 強調地|emphasize the importance of=強調…的重要性|
 entry|Contest rules allow only one entry per person.|比賽規則規定每人只能提交一件作品。|entrance=進入|exit=出口；離開|enter=v. 進入;entrant=n. 參賽者|no entry=禁止進入;entry form=報名表;entry fee=報名費|entry into=進入;entry to=進入…的權利
 bonus|Every employee got a bonus after the company's best year ever.|公司創下歷年最佳業績後，每位員工都領到了獎金。||||year-end bonus=年終獎金;performance bonus=績效獎金|
-salary|She accepted a lower salary in exchange for more vacation days.|她接受較低的薪水，以換取更多休假天數。|pay=薪資;wages=工資||salaried=adj. 領月薪的|starting salary=起薪;annual salary=年薪|salary of=…的薪水
 earn|Members earn one point for every dollar they spend in our stores.|會員在本店每消費一美元，就能累積一點。|gain=獲得|lose=失去|earnings=n. 收入；收益;earner=n. 賺錢的人|earn a living=謀生;earn a reputation=贏得名聲;earn interest=賺取利息|
 arise|If any problems arise during your stay, dial zero for the front desk.|住宿期間若發生任何問題，請撥 0 聯絡櫃檯。|occur=發生;come up=出現||||arise from=起因於
 labor|Repairing antique clocks requires hours of skilled labor.|修理古董鐘需要好幾個小時的專業人工。|work=勞動;toil=辛勞|management=資方|laborer=n. 勞工;laborious=adj. 費力的|labor force=勞動力;manual labor=體力勞動;labor market=勞動市場|
 union|The union asked for safer equipment and longer breaks.|工會要求更安全的設備和更長的休息時間。||||labor union=工會;join a union=加入工會;union member=工會成員|
 existing|The new software works with your existing printer, so there's nothing else to buy.|這套新軟體能搭配您現有的印表機，因此不必另外購買任何設備。|current=目前的;present=現有的||exist=v. 存在;existence=n. 存在|existing customer=現有顧客;existing facilities=現有設施|
 exploit|The start-up exploited a gap in the market for left-handed kitchen tools.|這家新創公司把握了左撇子廚具的市場缺口。|take advantage of=利用；占便宜;utilize=利用||exploitation=n. 開發；剝削;exploitative=adj. 剝削的|exploit resources=開發資源;exploit workers=剝削勞工|
-application|Your application must include a cover letter and two references.|您的應徵資料必須包含求職信和兩位推薦人。|request=申請||apply=v. 申請；應用;applicant=n. 申請人;applicable=adj. 適用的|application form=申請表;submit an application=提交申請|application for=…的申請
 award ceremony|The film's director wore a borrowed tuxedo to the award ceremony.|那部電影的導演穿著借來的燕尾服出席頒獎典禮。||||hold an award ceremony=舉行頒獎典禮|
 chat|Regular customers often stop to chat with the owner of the flower shop.|老顧客常停下來和花店老闆聊天。|talk=談話||chatty=adj. 愛聊天的|have a chat=聊天|chat with=與…聊天;chat about=閒聊…
 clap|The audience clapped loudly when the pianist walked onto the stage.|鋼琴家走上舞台時，觀眾熱烈鼓掌。|applaud=鼓掌|boo=發出噓聲||clap one's hands=拍手|clap for=為…鼓掌

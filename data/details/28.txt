@@ -10,7 +10,6 @@ construction|Construction of the new airport terminal will take about three year
 repair|A technician will repair the broken elevator this afternoon.|技術人員今天下午會來修理故障的電梯。|fix=修理;mend=修補|damage=損壞|repairable=adj. 可修理的;repairman=n. 修理工|repair shop=維修店|beyond repair=無法修復;under repair=維修中
 currently|Our Tokyo branch is currently looking for a bilingual receptionist.|我們的東京分公司目前正在招募一位雙語接待人員。|at present=目前;now=現在||current=adj. 目前的|currently available=目前可用；目前有貨|
 regularly|Air filters should be replaced regularly to keep the system running well.|空氣濾網應定期更換，才能讓系統保持良好運作。|routinely=例行地;on a regular basis=定期地|irregularly=不定期地|regular=adj. 定期的；規律的;regularity=n. 規律性|exercise regularly=規律運動|
-arrange|Could you arrange a meeting with the suppliers for Thursday?|你可以安排星期四和供應商開會嗎？|organize=安排；籌備;set up=安排||arrangement=n. 安排；布置|arrange an interview=安排面試|arrange for=安排；為…做準備
 location|The café owes its success to its convenient location near the station.|這家咖啡館生意興隆，要歸功於靠近車站的便利位置。|site=地點;place=地方||locate=v. 找出位置；設置於;relocate=v. 搬遷|a prime location=黃金地段|on location=拍攝外景
 restore|Electricity was restored to the neighborhood shortly after midnight.|午夜過後不久，這一帶就恢復供電了。|bring back=恢復;reinstate=恢復||restoration=n. 修復；恢復|restore order=恢復秩序;restore confidence=恢復信心|restore to=使恢復到
 presently|The director is presently on leave and will return on Monday.|主任目前正在休假，星期一會回來上班。|at the moment=此刻;now=現在||present=adj. 目前的；出席的|presently unavailable=目前無法使用；目前沒空|

@@ -1,0 +1,232 @@
+resume|Flights will resume as soon as the fog clears.|霧一散，航班就會恢復起降。|restart=重新開始|suspend=暫停;discontinue=中止|resumption=n. 重新開始|submit a resume=遞交履歷;resume work=恢復工作|
+opening|There is an opening in the finance department.|財務部門有一個職缺。|vacancy=職缺|closing=關閉；結束|open=v./adj. 開啟；開放的;openly=adv. 公開地|job opening=職缺;opening hours=營業時間|opening for=…的職缺
+vacancy|The hotel posted a vacancy for a front desk clerk.|這間飯店刊登了一個櫃檯人員職缺。|opening=職缺||vacant=adj. 空缺的;vacate=v. 騰出|fill a vacancy=填補職缺;job vacancy=職缺|vacancy for=…的職缺
+applicant|Each applicant must submit two references.|每位應徵者都必須提交兩位推薦人資料。|candidate=應徵者||apply=v. 申請;application=n. 申請|job applicant=求職者;successful applicant=錄取者|applicant for=…的應徵者
+apply|The discount does not apply to items already on sale.|此折扣不適用於已特價的商品。|||application=n. 申請；應用;applicant=n. 申請人;applicable=adj. 適用的|apply pressure=施壓;apply sunscreen=擦防曬乳|apply for=申請;apply to=適用於；向…申請
+application|Your application must include a cover letter and two references.|您的應徵資料必須包含求職信和兩位推薦人。|request=申請||apply=v. 申請；應用;applicant=n. 申請人;applicable=adj. 適用的|application form=申請表;submit an application=提交申請|application for=…的申請
+appliance|Energy labels help buyers choose an efficient household appliance.|能源標章有助於消費者選購節能家電。||||a kitchen appliance=廚房電器;household appliances=家用電器|
+complete/submit/receive an application|You can complete and submit an application through the website.|您可以透過網站填寫並提交申請書。|||||
+requirement|Experience with spreadsheets is a job requirement.|熟悉試算表是這份工作的必要條件。|prerequisite=必要條件||require=v. 要求;required=adj. 必需的|meet a requirement=符合要求;legal requirement=法律規定|requirement for=…的必要條件
+require|This position requires fluent Spanish and a valid driver's license.|這個職位要求流利的西班牙語和有效的駕照。|need=需要;demand=要求||requirement=n. 要求;required=adj. 必需的|be required to do=必須做…|require A of B=對 B 要求 A
+prerequisite|Basic computer skills are a prerequisite for this course.|基本電腦技能是這門課的先修條件。|requirement=必要條件|||course prerequisite=先修條件|prerequisite for=…的先決條件
+a requirement of/for|Relevant experience is a requirement for this position.|具備相關經驗是這個職位的必要條件。|||||
+meet|The team worked overtime to meet the deadline.|團隊加班以趕上截止期限。|satisfy=滿足;fulfill=符合；達成|||meet a deadline=趕上期限;meet the criteria=符合標準|
+satisfy|The revised proposal should satisfy the client’s needs.|修訂後的提案應能滿足客戶需求。|meet=滿足;fulfill=滿足|dissatisfy=使不滿|satisfaction=n. 滿意;satisfied=adj. 滿意的;satisfactory=adj. 令人滿意的|satisfy a requirement=符合要求;satisfy customers=使顧客滿意|
+fulfill|The supplier failed to fulfill its promise to deliver the chairs by Friday.|供應商沒有履行在週五前送達椅子的承諾。|satisfy=滿足||fulfillment=n. 實現；履行;fulfilling=adj. 令人滿足的|fulfill an order=完成訂單出貨;fulfill a requirement=符合要求|
+meet one's needs|Our flexible packages can meet your needs.|我們靈活的方案能滿足您的需求。|satisfy one's needs=滿足某人的需求||||
+meet requirements|The new equipment must meet all safety requirements.|新設備必須符合所有安全要求。|satisfy requirements=符合要求||||
+meet customer demand|The factory increased production to meet customer demand.|工廠提高產量，以滿足顧客需求。|||||
+meet expectations|The service failed to meet the client's expectations.|這項服務未能達到客戶的期望。|live up to expectations=不負期望|fall short of expectations=未達期望|||
+qualified|The company is looking for a qualified technician.|公司正在尋找合格的技術人員。|competent=能勝任的|unqualified=不合格的|qualify=v. 使有資格;qualification=n. 資格|highly qualified=資歷優異的;a qualified applicant=合格的應徵者|qualified for=有…的資格
+qualify|Orders placed before noon qualify for same-day shipping.|中午前下的訂單可享當日出貨。||disqualify=使喪失資格|qualification=n. 資格;qualified=adj. 有資格的|qualify as a doctor=取得醫師資格|qualify for=有資格獲得
+qualification|Relevant work experience is an important qualification.|相關工作經驗是一項重要資格。|credential=資格；資歷|disqualification=取消資格|qualify=v. 使有資格;qualified=adj. 有資格的|academic qualifications=學歷;professional qualification=專業資格|qualification for=…的資格
+qualifier|The final qualifier will be held next Saturday.|最後一場資格賽將於下週六舉行。|||qualify=v. 取得資格;qualification=n. 資格|a World Cup qualifier=世界盃資格賽|qualifier for=…的資格賽
+certified|Only a certified electrician may work on the main power supply.|只有合格的電工才能處理主電源。|qualified=合格的;licensed=有執照的|uncertified=未經認證的|certify=v. 證明；認證;certificate=n. 證書;certification=n. 認證|a certified public accountant=會計師;certified mail=掛號郵件|certified by=經…認證
+be qualified for|She is qualified for the new position.|她符合新職位的任職資格。||be unqualified for=沒有…的資格|||
+qualification for|The applicant has the necessary qualification for the role.|這位應徵者具備擔任該職務所需的資格。|||||
+candidate|Each candidate will be contacted after the interview.|面試結束後，我們會與每位應徵者聯絡。|applicant=應徵者||candidacy=n. 候選資格|a strong candidate=有力人選;ideal candidate=理想人選|candidate for=…的人選
+confidence|The new schedule gave the team more confidence.|新時程表讓團隊更有信心。|self-assurance=自信;trust=信任|insecurity=缺乏自信;distrust=不信任|confident=adj. 有信心的;confidently=adv. 有自信地|gain confidence=獲得信心;consumer confidence=消費者信心|confidence in=對…的信心
+confident|The sales director is confident that the team will meet its target.|業務總監有信心團隊能達成目標。|sure=確信的;self-assured=有自信的|insecure=缺乏自信的;doubtful=懷疑的|confidence=n. 信心;confidently=adv. 有自信地|feel confident=感到有信心|confident of=對…有信心;confident in=對…有信心
+show/express confidence in|The board expressed confidence in the new leadership team.|董事會對新的領導團隊表示有信心。|||||
+confidence in|The client has confidence in our delivery process.|客戶對我們的交貨流程有信心。|trust in=對…的信任|lack of confidence in=對…缺乏信心|||
+in confidence|The employee discussed the issue with the manager in confidence.|這名員工私下與經理談了這個問題。|confidentially=保密地;in private=私下|publicly=公開地||speak in confidence=私下談；保密地說|
+highly|The applicant is highly experienced in logistics.|這位應徵者在物流方面經驗非常豐富。|very=非常;extremely=極其||high=adj./adv. 高的；高高地|highly recommended=極力推薦的;highly competitive=競爭激烈的|
+professional|Our customers expect professional service at all times.|我們的顧客期望隨時都能得到專業的服務。|expert=專家;specialist=專家|amateur=業餘人士;unprofessional=不專業的|profession=n. 職業;professionally=adv. 專業地;professionalism=n. 專業精神|professional advice=專業建議;a healthcare professional=醫療專業人員|
+profession|Accounting is a profession that requires attention to detail.|會計是一門需要注重細節的職業。|occupation=職業;vocation=職業||professional=adj./n. 專業的；專家;professionally=adv. 專業地|the legal profession=法律界;enter a profession=進入某行業|by profession=以…為職業
+professionally|The representative handled the complaint professionally.|那位客服代表以專業的態度處理了這件投訴。||unprofessionally=不專業地|profession=n. 職業;professional=adj./n. 專業的；專家|professionally trained=受過專業訓練的|
+interview|The applicant arrived early for the interview.|應徵者提早抵達面試地點。|||interviewer=n. 面試官;interviewee=n. 受訪者；面試者|a job interview=工作面試;interview a candidate=面試應徵者|interview with=與…的面試；訪談;interview for=…的面試
+hire|We plan to hire two additional assistants this month.|我們計劃本月再僱用兩名助理。|employ=僱用;recruit=招募|dismiss=解雇;fire=開除|hiring=n. 招聘|hire a consultant=聘請顧問;newly hired=新聘的|hire A as B=僱用A擔任B
+training|The training begins at nine on Monday.|訓練於星期一上午九點開始。|instruction=教導||train=v. 訓練;trainer=n. 訓練師;trainee=n. 受訓者|on-the-job training=在職訓練;training session=培訓課程|training in=…方面的訓練
+reference|Please provide a reference from your previous supervisor.|請提供前主管所寫的推薦信。|recommendation=推薦||refer=v. 參考；提及;referral=n. 轉介；推薦|a list of references=推薦人名單;reference number=參考編號|with reference to=關於;for reference=供參考
+refer|If you refer to the manual and still need help, we will refer you to a technician.|若您參閱手冊後仍需協助，我們會將您轉介給技術人員。|||reference=n. 參考；提及;referral=n. 轉介|refer a patient=轉介病患|refer to=提及；參考;refer A to B=將A轉介給B
+position|She applied for a position in the purchasing department.|她應徵了採購部門的一個職位。|post=職位;job=工作;place=放置|||a full-time position=全職職位;fill a position=填補職缺|apply for a position=應徵職位
+achievement|Completing the project early was a major achievement.|提前完成這項專案是一大成就。|accomplishment=成就|failure=失敗|achieve=v. 達成;achiever=n. 有成就的人;achievable=adj. 可達成的|a sense of achievement=成就感;an outstanding achievement=傑出成就|
+achiever|As a high achiever, Rosa set herself a new sales target every month.|羅莎是個表現出色的人，每個月都會為自己訂下新的銷售目標。|||achieve=v. 達成;achievement=n. 成就|high achiever=成就優異者|
+impressed|The client was impressed by our quick response.|我們的迅速回應讓客戶印象深刻。||unimpressed=不覺得了不起的|impress=v. 使印象深刻;impression=n. 印象;impressive=adj. 令人印象深刻的|deeply impressed=印象深刻|impressed by=對…印象深刻;impressed with=對…印象深刻
+impressive|Your résumé is impressive, especially your experience managing overseas projects.|您的履歷令人印象深刻，尤其是管理海外專案的經驗。|remarkable=了不起的;striking=引人注目的|unimpressive=平凡無奇的|impress=v. 使印象深刻;impression=n. 印象;impressively=adv. 令人印象深刻地|an impressive performance=出色的表現;an impressive record=亮眼的紀錄|
+excellent|She received excellent feedback from the customers.|她獲得顧客極佳的評價。|outstanding=傑出的;superb=極好的|poor=差的;terrible=糟糕的|excel=v. 表現卓越;excellence=n. 卓越;excellently=adv. 出色地|excellent service=優質服務;in excellent condition=狀況極佳|excellent at=擅長
+eligible|Part-time employees may be eligible for certain benefits.|兼職員工可能有資格享有某些福利。|qualified=有資格的;entitled=有權利的|ineligible=沒有資格的|eligibility=n. 資格|an eligible employee=符合資格的員工|eligible for=有資格獲得
+eligibility|Please check your eligibility before applying for the program.|申請這項計畫前，請先確認自己是否符合資格。||ineligibility=無資格|eligible=adj. 有資格的|eligibility requirements=資格條件;eligibility criteria=資格標準|eligibility for=…的資格
+ineligible|Applications submitted after the deadline are ineligible.|逾期提交的申請不符合資格。|unqualified=不合格的|eligible=有資格的|ineligibility=n. 無資格||ineligible for=沒有資格獲得
+be eligible for|Employees are eligible for the bonus after one year.|員工任職滿一年後即有資格領取獎金。|be entitled to=有權獲得|be ineligible for=沒有資格獲得|||
+be eligible to do|New hires may be eligible to attend the advanced course.|新進員工或許有資格參加進階課程。|be entitled to do=有權做…||||
+identify|Please identify any errors in the invoice.|請找出發票中的任何錯誤。|recognize=認出||identification=n. 識別;identity=n. 身分;identifiable=adj. 可辨識的|identify a problem=找出問題|identify A as B=認定A為B
+identification|You must show photo identification when you pick up the tickets.|取票時必須出示附照片的身分證明文件。|||identify=v. 辨識;identity=n. 身分;identifiable=adj. 可辨識的|photo identification=附照片的證件;identification card=身分證；識別證;proof of identification=身分證明|
+associate|We associate this brand with reliable service.|我們把這個品牌與可靠的服務聯想在一起。|connect=使有關聯;colleague=同事|dissociate=使分離|association=n. 協會；關聯|a sales associate=銷售人員;associate professor=副教授|associate A with B=將A與B聯想在一起
+association|The seminar was organized in association with a local university.|這場研討會與當地大學合作舉辦。|organization=組織;partnership=合作關係||associate=v./n. 使有關聯；同事|a trade association=同業公會|association with=與…的關聯
+be associated with|This service is associated with our premium membership.|這項服務與我們的高級會員方案有關。|be connected with=與…有關||||
+in association with|The workshop was held in association with a trade group.|這場工作坊與商業團體合作舉辦。|in partnership with=與…合作||||
+condition|The equipment must be returned in good condition.|設備歸還時必須狀況良好。|term=條款；條件;state=狀態||conditional=adj. 有條件的;conditionally=adv. 有條件地|in good condition=狀況良好;working conditions=工作環境|on the condition that=在…條件下
+employment|The company offers flexible employment arrangements.|這家公司提供彈性的僱用安排。|hiring=僱用|unemployment=失業|employ=v. 僱用;employee=n. 員工;employer=n. 雇主|full-time employment=全職工作;employment agency=職業介紹所|
+employ|The manufacturer employs over two hundred people.|這家製造商僱用了超過兩百人。|hire=僱用|dismiss=解雇|employment=n. 僱用;employee=n. 員工;employer=n. 雇主|employ workers=僱用員工;employ a method=採用某種方法|employ A as B=僱用A擔任B
+lay off|The shipyard had to lay off ninety workers when orders dried up.|訂單枯竭時，造船廠不得不裁掉九十名工人。|let go=解雇|hire=雇用;take on=聘用|layoff=n. 裁員|lay off workers=裁員|lay off from=從…裁掉
+dismiss|The company dismissed an accountant who had hidden serious errors.|公司解雇了一名隱瞞重大錯誤的會計。|fire=解雇;discharge=解雇;sack=開除|hire=雇用|dismissal=n. 解雇;dismissive=adj. 輕視的|dismiss a class=下課;dismiss an idea=不考慮某個想法|dismiss A from B=解除 A 的 B 職務
+employee|Every employee received the updated handbook.|每位員工都收到更新版的員工手冊。|worker=員工;staff member=職員|employer=雇主|employ=v. 僱用;employment=n. 僱用|employee benefits=員工福利;a full-time employee=全職員工|
+employer|Applicants must provide a reference letter from a previous employer.|應徵者必須提供前雇主的推薦信。||employee=員工|employ=v. 雇用;employment=n. 就業;unemployed=adj. 失業的|a former employer=前雇主;a prospective employer=可能的雇主|
+unemployment|Unemployment rose slightly after the shipyard laid off 500 workers.|造船廠裁員500人後，失業率略微上升。|joblessness=失業|employment=就業|unemployed=adj. 失業的|the unemployment rate=失業率;unemployment benefits=失業救濟金|
+lack|A lack of training can lead to repeated errors.|缺乏訓練可能導致一再出錯。|shortage=不足|abundance=充足|lacking=adj. 缺乏的|lack experience=缺乏經驗|a lack of=缺乏;for lack of=因缺乏
+managerial|Managerial approval is needed for this purchase.|這筆採購需要主管核准。|supervisory=管理的；監督的||manage=v. 管理;manager=n. 經理;management=n. 管理|a managerial position=管理職位;managerial experience=管理經驗|
+manage|She manages the customer service department.|她管理客服部門。|run=經營;oversee=監管|mismanage=管理不善|management=n. 管理;manager=n. 經理;manageable=adj. 可應付的|manage a team=管理團隊;manage to do=設法做到|
+supervisory|She has three years of supervisory experience in a call center.|她在客服中心有三年的管理經驗。|managerial=管理的||supervise=v. 監督;supervisor=n. 主管;supervision=n. 監督|supervisory role=管理職務;supervisory board=監事會|
+diligent|The diligent assistant completed all records accurately.|那位勤奮的助理準確地完成了所有紀錄。|hardworking=勤奮的;industrious=勤勉的|lazy=懶惰的|diligence=n. 勤奮;diligently=adv. 勤奮地|a diligent worker=勤奮的員工|diligent in=在…方面勤奮
+diligence|The project was completed through the team's diligence.|這項專案是靠團隊的勤奮完成的。|hard work=努力|laziness=懶惰|diligent=adj. 勤奮的;diligently=adv. 勤奮地|due diligence=盡職調查|
+diligently|The staff worked diligently to prepare the exhibition.|員工勤奮地準備這場展覽。|industriously=勤勉地|lazily=懶散地|diligent=adj. 勤奮的;diligence=n. 勤奮|work diligently=勤奮工作|
+familiar|Are you familiar with our online ordering system?|您熟悉我們的線上訂購系統嗎？|acquainted=熟悉的|unfamiliar=不熟悉的|familiarity=n. 熟悉;familiarize=v. 使熟悉|a familiar face=熟面孔|familiar with=熟悉;familiar to=為…所熟悉
+familiarize|Take time to familiarize yourself with the new guidelines.|請花點時間熟悉新的指導方針。|acquaint=使熟悉||familiar=adj. 熟悉的;familiarity=n. 熟悉||familiarize A with B=使A熟悉B
+unfamiliar|Drivers unfamiliar with the area often miss the turn to the airport.|不熟悉這一帶的駕駛人常常錯過通往機場的轉彎處。|unacquainted=不熟悉的;strange=陌生的|familiar=熟悉的|unfamiliarity=n. 不熟悉;familiarity=n. 熟悉;familiarize=v. 使熟悉|unfamiliar surroundings=陌生的環境|unfamiliar with=不熟悉…;unfamiliar to=對…來說陌生
+be familiar with|Are you familiar with the software we use for payroll?|你熟悉我們用來處理薪資的軟體嗎？|be acquainted with=熟悉|be unfamiliar with=不熟悉|||
+proficiency|The position requires proficiency in written English.|這個職位需要精通書面英文。|mastery=精通;competence=能力|incompetence=無能|proficient=adj. 精通的;proficiently=adv. 熟練地|language proficiency=語言能力;a proficiency test=能力測驗|proficiency in=精通…
+proficient|Applicants must be proficient in both English and Spanish.|應徵者必須精通英文和西班牙文。|skilled=熟練的;adept=擅長的|unskilled=不熟練的;incompetent=不能勝任的|proficiency=n. 精通;proficiently=adv. 熟練地|highly proficient=非常精通的|proficient in=精通;proficient at=擅長
+prospective|We sent the brochure to prospective customers.|我們把小冊子寄給潛在顧客。|potential=潛在的||prospect=n. 前景；可能性|a prospective client=潛在客戶;a prospective employer=可能的雇主|
+prospect|Job prospects for skilled welders look excellent this year.|今年熟練焊工的就業前景看來一片大好。|outlook=前景;likelihood=可能性||prospective=adj. 預期的；潛在的|job prospects=就業前景;have good prospects=前景看好|prospect of=…的可能性
+appeal|Bright colors and simple designs appeal to younger customers.|鮮豔的色彩與簡單的設計很能吸引年輕顧客。|attract=吸引||appealing=adj. 有吸引力的|appeal for help=呼籲協助|appeal to=吸引；向…呼籲;appeal for=呼籲
+attract|The free tasting attracted a long line of curious shoppers.|免費試吃吸引了好奇的購物客大排長龍。|draw=吸引|repel=使排斥|attraction=n. 吸引力；景點;attractive=adj. 有吸引力的;attractively=adv. 吸引人地|attract attention=引起注意;attract customers=吸引顧客|be attracted to=受…吸引
+appeal to|The updated package will appeal to business travelers.|更新後的包裝會吸引商務旅客。|attract=吸引||||
+specialize|This firm specializes in commercial property management.|這家公司專門從事商用不動產管理。|||special=adj. 特別的;specialist=n. 專家;specialization=n. 專業化||specialize in=專門從事
+apprehensive|The team was apprehensive about the tight deadline.|團隊對緊迫的期限感到擔憂。|anxious=焦慮的;uneasy=不安的|confident=有信心的|apprehension=n. 憂慮;apprehensively=adv. 憂慮地|feel apprehensive=感到擔憂|apprehensive about=對…感到擔憂
+concerned|Residents are concerned that the airport expansion will bring more noise.|居民擔心機場擴建會帶來更多噪音。|worried=擔心的;anxious=焦慮的|unconcerned=不擔心的|concern=n./v. 擔憂;concerning=prep. 關於|as far as I'm concerned=就我而言;the parties concerned=相關各方|concerned about=擔心;concerned with=與…有關
+consultant|An external consultant reviewed the security procedures.|一位外部顧問審查了安全程序。|adviser=顧問||consult=v. 諮詢;consultation=n. 諮詢;consulting=n./adj. 顧問業；諮詢的|a management consultant=管理顧問|consultant to=…的顧問
+consult|Consult your doctor before taking this medicine with other drugs.|這種藥若要與其他藥物併用，請先諮詢醫師。|||consultant=n. 顧問;consultation=n. 諮詢;consulting=n./adj. 顧問業；諮詢的|consult a lawyer=諮詢律師;consult the manual=查閱手冊|consult with=與…商量
+consultation|The clinic offers a free consultation to first-time patients.|這家診所為初診病患提供免費諮詢。|discussion=商議||consult=v. 諮詢;consultant=n. 顧問;consultative=adj. 諮詢的|free consultation=免費諮詢;in consultation with=與…協商|consultation with=與…的諮詢
+entitle|The agreement entitles customers to free technical support.|這份合約讓顧客有權獲得免費技術支援。|qualify=使有資格||entitlement=n. 權利;entitled=adj. 有權利的||entitle A to B=使A有權獲得B
+be entitled to|You may be entitled to a partial refund.|您可能有權獲得部分退款。|be eligible for=有資格獲得||||
+be entitled to do|Employees are entitled to request a copy of their records.|員工有權索取自己紀錄的影本。|have the right to do=有權利做…||||
+degree|She earned a degree in business administration.|她取得了企業管理學位。|extent=程度|||a bachelor's degree=學士學位;to some degree=在某種程度上|degree in=…的學位
+payroll|The accounting team processes payroll every Friday.|會計團隊每週五處理薪資。||||on the payroll=受僱；列入薪資名冊;payroll department=薪資部門|
+recruit|We will recruit additional technicians for the new branch.|我們將為新分公司招募更多技術人員。|enlist=招募;new hire=新進人員||recruitment=n. 招募;recruiter=n. 招募人員|recruit staff=招募員工;a new recruit=新進人員|recruit A for B=為B招募A
+recruitment|The recruitment process will take approximately two weeks.|招募流程大約需要兩週。|hiring=招聘||recruit=v./n. 招募；新進人員;recruiter=n. 招募人員|recruitment agency=人力仲介公司;recruitment drive=徵才活動|recruitment of=…的招募
+recruiter|The recruiter contacted several suitable candidates.|招募人員聯絡了幾位合適的人選。|||recruit=v./n. 招募；新進人員;recruitment=n. 招募|a corporate recruiter=企業招募人員|
+certification|The position requires professional certification.|這個職位需要專業認證。|accreditation=認證||certify=v. 認證;certificate=n. 證書;certified=adj. 經認證的|obtain certification=取得認證;safety certification=安全認證|certification in=…方面的認證
+certify|The inspector will certify that the building meets safety standards.|檢查員將證明這棟建築符合安全標準。|verify=證實;attest=證明||certification=n. 認證;certificate=n. 證書;certified=adj. 經認證的||certify A as B=認證A為B
+certificate|Participants who finish all six sessions will receive a certificate of completion.|上完全部六堂課的學員將獲頒結業證書。|||certify=v. 證明；認證;certification=n. 認證;certified=adj. 經認證的|birth certificate=出生證明;gift certificate=禮券;certificate of deposit=定期存單|
+occupation|Please state your current occupation on the form.|請在表格上填寫您目前的職業。|profession=職業;job=工作||occupational=adj. 職業的;occupy=v. 佔據;occupant=n. 居住者|a skilled occupation=技術性職業|by occupation=以…為職業
+occupy|A law firm occupies the top three floors of the building.|一家法律事務所使用這棟大樓最高的三層樓。|inhabit=居住於;take up=占用|vacate=騰出|occupation=n. 職業；占領;occupant=n. 住戶；使用者;occupancy=n. 占用；入住率|occupy a seat=占用座位;occupy a building=使用整棟大樓|be occupied with=忙於…
+occupational|The course covers occupational health and safety.|這門課程涵蓋職業健康與安全。|work-related=與工作相關的||occupation=n. 職業|occupational hazard=職業風險;occupational safety=職業安全|
+occupant|Each occupant received a copy of the building rules.|每位住戶都收到一份大樓規章。|resident=居民;tenant=房客||occupy=v. 佔據;occupancy=n. 占用；入住率|the previous occupant=前任住戶|occupant of=…的使用者
+vocation|For Maria, nursing is not just a job but a vocation.|對瑪麗亞來說，護理不只是工作，更是一份使命。|calling=使命；天職;profession=職業||vocational=adj. 職業的|find one's vocation=找到天職|vocation for=從事…的使命感
+wage|The company raised the hourly wage for temporary staff.|這家公司提高了臨時員工的時薪。|pay=薪資|||minimum wage=最低工資;hourly wage=時薪;a wage increase=加薪|
+salary|She accepted a lower salary in exchange for more vacation days.|她接受較低的薪水，以換取更多休假天數。|pay=薪資;wages=工資||salaried=adj. 領月薪的|starting salary=起薪;annual salary=年薪|salary of=…的薪水
+compensation|The employee requested compensation for the extra hours.|這名員工要求加班補償。|payment=報酬;reimbursement=補償；償還||compensate=v. 補償;compensatory=adj. 補償性的|workers' compensation=職災補償;a compensation package=薪酬福利|compensation for=對…的補償;in compensation=作為補償
+application form|Please complete the application form in black ink.|請用黑色墨水填寫申請表。||||fill out an application form=填寫申請表|
+career|She is planning a career in international marketing.|她正規劃從事國際行銷的職涯。|profession=職業|||career advancement=職涯發展;change careers=轉換職業|career in=…方面的職涯
+completion|Payment is due upon completion of the installation.|安裝完成後即須付款。|conclusion=結束|commencement=開始|complete=v./adj. 完成；完整的;completely=adv. 完全地|completion date=完工日期;near completion=接近完成|upon completion of=…完成後
+fair|The company offers fair terms to all suppliers.|這家公司為所有供應商提供合理的條件。|just=公正的;reasonable=合理的|unfair=不公平的|fairly=adv. 公平地；相當;fairness=n. 公平|a fair price=合理的價格;a fair chance=公平的機會|fair to=對…公平
+graduation|She joined the firm shortly after graduation.|她畢業後不久就加入了這家公司。|||graduate=v./n. 畢業；畢業生|a graduation ceremony=畢業典禮|graduation from=從…畢業
+in fact|The repairs were, in fact, completed ahead of schedule.|維修工作事實上提前完成了。|actually=實際上;as a matter of fact=事實上||||
+job fair|Our HR team will attend the regional job fair.|我們的人資團隊將參加地區就業博覽會。|career fair=就業博覽會|||attend a job fair=參加就業博覽會|
+job offer|He accepted the job offer after reviewing the benefits.|了解福利內容後，他接受了這份工作邀約。||||accept a job offer=接受工作邀約;decline a job offer=婉拒工作邀約|
+list|Please list all items that require replacement.|請列出所有需要更換的項目。|itemize=逐項列出||listing=n. 清單|a price list=價目表;a mailing list=郵寄名單|on the list=在名單上
+newcomer|The orientation program helps every newcomer settle in.|新人培訓計畫幫助每位新進人員適應環境。|new arrival=新來的人|veteran=資深人員|||newcomer to=剛加入…的人
+part-time|She works part-time while studying for her degree.|她一邊攻讀學位，一邊兼職工作。||full-time=全職的||a part-time job=兼職工作;work part-time=兼職|
+previous job|Her previous job involved coordinating shipments.|她的上一份工作包括協調貨運。|former job=以前的工作|current job=目前的工作|||
+secretary|The secretary prepared the agenda for the meeting.|秘書準備了會議議程。|||secretarial=adj. 秘書的|an executive secretary=執行秘書|secretary to=…的秘書
+send in|Please send in your application by the end of the week.|請在週末前寄出您的申請書。|submit=提交||||
+tidy|Keep the reception area tidy throughout the day.|請讓接待區整天保持整潔。|neat=整潔的;orderly=井然有序的|messy=凌亂的;untidy=不整潔的|tidiness=n. 整潔;tidily=adv. 整齊地|keep the desk tidy=保持桌面整潔;neat and tidy=乾淨整齊|
+trainee|Each trainee will work with an experienced supervisor.|每位實習人員都會跟著一位經驗豐富的主管工作。|intern=實習生|trainer=訓練師|train=v. 訓練;training=n. 訓練|a management trainee=儲備幹部|
+apply for|You can apply for the internship online.|您可以在線上申請這個實習機會。||||apply for a job=應徵工作;apply for a loan=申請貸款|
+aptitude|The assessment measures aptitude for technical work.|這項評量測驗的是技術工作的性向。|talent=天分;ability=能力|||an aptitude test=性向測驗|aptitude for=…方面的天資
+be admitted to|Only registered guests will be admitted to the event.|只有已登記的來賓才能獲准進入活動會場。||be denied entry to=被拒絕進入|||
+be advised to do|Visitors are advised to arrive fifteen minutes early.|建議訪客提早十五分鐘抵達。|||||
+criteria|The committee reviewed the selection criteria.|委員會審查了評選標準。|standards=標準||criterion=n. 標準（單數）|selection criteria=評選標準;meet the criteria=符合標準|criteria for=…的標準
+decade|The company has operated in this city for more than a decade.|這家公司在本市營運已超過十年。||||the past decade=過去十年;for decades=數十年來|
+insufficient|The report was rejected because the evidence was insufficient.|這份報告因證據不足而遭退回。|inadequate=不足的|sufficient=足夠的;adequate=足夠的|insufficiently=adv. 不足地;insufficiency=n. 不足|insufficient funds=資金不足|insufficient for=不足以應付
+minimum|Applicants must have a minimum of two years' experience.|應徵者必須具備至少兩年的經驗。|least=最少的|maximum=最大量；最大的|minimal=adj. 極小的;minimize=v. 使減到最少|minimum wage=最低工資;minimum order=最低訂購量|a minimum of=至少
+party|Each party must sign the agreement before it takes effect.|協議生效前，每一方都必須簽署。|group=團體|||a third party=第三方;both parties=雙方|party to=參與…的一方
+plentiful|Parking spaces are plentiful near the office on weekends.|週末時，辦公室附近的停車位很充足。|abundant=豐富的;ample=充足的|scarce=稀少的|plenty=n./pron. 大量；充足|a plentiful supply=充足的供應|
+achieve one's goal|The team achieved its goal of improving delivery times.|團隊達成了縮短交貨時間的目標。|reach one's goal=達成目標|fall short of one's goal=未達目標|||
+apprentice|The apprentice learned basic repairs from a senior technician.|這名學徒向一位資深技師學習基本維修技術。|trainee=受訓者|master=師傅|apprenticeship=n. 學徒身分；實習期|an apprentice electrician=電工學徒|apprentice to=…的學徒
+dress formally|Visitors should dress formally for the awards ceremony.|訪客出席頒獎典禮時應穿著正式服裝。|dress up=盛裝打扮|dress casually=穿著休閒|||
+dressed in a suit|The new manager arrived dressed in a suit.|新任經理穿著西裝到場。|||||
+figure out|We need to figure out why the system failed.|我們必須查明系統故障的原因。|work out=想出;find out=查明|||figure out a solution=想出解決辦法|
+full-time work|She is looking for full-time work after graduation.|她畢業後正在找全職工作。||part-time work=兼職工作||look for full-time work=找全職工作|
+job opportunity|The new factory created several job opportunities.|新工廠創造了好幾個工作機會。|employment opportunity=就業機會||||
+job search|The career center offers advice for your job search.|職涯中心為您的求職提供建議。|job hunting=求職||||
+job seeker|The seminar provides guidance for every job seeker.|這場研討會為每位求職者提供指引。|job hunter=求職者||||
+lay out|Please lay out the brochures on the registration table.|請將小冊子擺放在報到桌上。|arrange=安排；擺放;set out=擺放||layout=n. 版面；配置|lay out a plan=說明計畫|
+letter of recommendation|The application requires a letter of recommendation.|這項申請需要一封推薦信。|recommendation letter=推薦信||||
+pay raise|The company announced a pay raise for eligible staff.|公司宣布為符合資格的員工加薪。|salary increase=加薪|pay cut=減薪||ask for a pay raise=要求加薪|
+practical experience|The course combines theory with practical experience.|這門課程結合理論與實務經驗。|hands-on experience=實作經驗||||
+proof of employment|The bank requested proof of employment.|銀行要求提供在職證明。|||||
+reapply|You may reapply for the position next year.|您明年可以再次應徵這個職位。|||apply=v. 申請;application=n. 申請||reapply for=再次申請
+recommendation letter|Please include a recommendation letter with your application.|請隨申請書附上推薦信。|letter of recommendation=推薦信||||
+reference letter|Your former employer can provide a reference letter.|您的前雇主可以提供推薦信。|recommendation letter=推薦信||||
+send off to|The documents will be sent off to headquarters today.|這些文件今天會寄到總部。|||||
+set up an interview|The recruiter will set up an interview for Friday.|招募人員會安排在星期五面試。|arrange an interview=安排面試;schedule an interview=安排面試時間|cancel an interview=取消面試|||
+take an examination|Candidates must take an examination before certification.|取得認證前，應試者必須參加考試。|sit an exam=參加考試||||
+training center|The company opened a new training center downtown.|公司在市中心開設了新的培訓中心。|||||
+waiting room|Please remain in the waiting room until your appointment.|請在等候室等到您的預約時間。|||||
+well-educated|The firm employs a well-educated team of analysts.|這家公司僱用了一支學歷良好的分析師團隊。|well-schooled=受過良好訓練的|uneducated=未受教育的|educate=v. 教育;education=n. 教育||
+workstation|Each workstation has been fitted with an adjustable desk.|每個工作區都配備了可調式辦公桌。|||||
+zealous|The zealous volunteer helped organize the entire event.|那位熱心的志工協助籌辦了整場活動。|enthusiastic=熱心的;passionate=熱情的|apathetic=冷漠的;indifferent=漠不關心的|zeal=n. 熱忱;zealously=adv. 熱心地|a zealous supporter=熱心的支持者|
+cover letter|A concise cover letter can strengthen your application.|一封簡潔的求職信能為您的應徵加分。||||attach a cover letter=附上求職信|
+devoted|She is devoted to improving customer service.|她全心投入於改善顧客服務。|dedicated=投入的;committed=盡心的|uncommitted=不投入的|devote=v. 奉獻；投入;devotion=n. 奉獻|a devoted employee=盡心盡力的員工|devoted to=專心致力於
+energetic|The energetic presenter kept everyone engaged.|那位活力充沛的講者讓每個人都全神貫注。|lively=活潑的;vigorous=精力充沛的|lethargic=無精打采的|energy=n. 精力；能源;energetically=adv. 精力充沛地;energize=v. 使有活力|an energetic team=充滿活力的團隊|
+enthusiastic|The staff were enthusiastic about the new training program.|員工對新的訓練計畫反應熱烈。|eager=熱切的;passionate=熱情的|indifferent=冷淡的;unenthusiastic=不熱中的|enthusiasm=n. 熱情;enthusiastically=adv. 熱情地;enthusiast=n. 愛好者|an enthusiastic response=熱烈的回應|enthusiastic about=對…充滿熱情
+excel|She continues to excel in project management.|她在專案管理方面持續表現卓越。|shine=表現出色||excellent=adj. 傑出的;excellence=n. 卓越||excel in=擅長；在…表現卓越;excel at=擅長
+exclude|Please exclude cancelled orders from the report.|請將已取消的訂單排除在報告之外。|leave out=排除；省略|include=包括|exclusion=n. 排除;excluding=prep. 不包括;exclusive=adj. 專屬的||exclude A from B=將A排除在B之外
+fluently|He speaks English and Japanese fluently.|他能說流利的英語和日語。|smoothly=流暢地|haltingly=結結巴巴地|fluent=adj. 流利的;fluency=n. 流利|speak English fluently=說一口流利的英語|
+get through|The team managed to get through the busy season.|團隊設法度過了旺季。|survive=熬過|||get through security=通過安檢;get through the day=撐過這一天|
+match|The candidate's skills match the job requirements.|這位應徵者的技能符合職務要求。|correspond to=與…相符;suit=適合|mismatch=不相配|matching=adj. 相配的|match the description=符合描述;a perfect match=絕配|match A with B=將A與B配對
+necessity|The new equipment is a necessity for the expanded laboratory.|擴建後的實驗室必須配備這套新設備。|requirement=必要條件;essential=必需品|luxury=奢侈品|necessary=adj. 必要的;necessarily=adv. 必然地;necessitate=v. 使成為必要|basic necessities=基本必需品|necessity for=…的必要性;out of necessity=出於必要
+relevant|Only relevant experience should be included on the form.|表格上只應填寫相關的經驗。|pertinent=相關的;related=有關的|irrelevant=不相關的|relevance=n. 相關性;relevantly=adv. 相關地|relevant experience=相關經驗;relevant information=相關資訊|relevant to=與…相關
+sign up for|Employees can sign up for the workshop online.|員工可以在線上報名參加工作坊。|register for=報名;enroll in=報名參加|withdraw from=退出||sign up for a class=報名課程|
+talented|We hope to recruit a talented graphic designer.|我們希望招募一位有才華的平面設計師。|gifted=有天賦的|untalented=沒有才華的|talent=n. 才能|a talented musician=有才華的音樂家|talented at=在…方面有天分
+visiting|A visiting professor will speak at the seminar.|一位客座教授將在研討會上演講。|||visit=v./n. 拜訪;visitor=n. 訪客|a visiting professor=客座教授;visiting hours=探訪時間|
+workforce|The company expanded its workforce to meet demand.|公司擴充人力以因應需求。|staff=全體員工;manpower=人力|||a skilled workforce=熟練的勞動力;reduce the workforce=裁減人力|
+address the audience|The director will address the audience at the opening ceremony.|董事將在開幕典禮上向聽眾致詞。|speak to the audience=對聽眾演說||||
+be influenced by appearance|Hiring decisions should not be influenced by appearance.|聘用決定不應受外表影響。|||||
+bilingual|We are seeking a bilingual customer service representative.|我們正在徵求一位能說雙語的客服代表。||monolingual=只會一種語言的|bilingualism=n. 雙語能力|bilingual staff=雙語員工|bilingual in=通曉…兩種語言
+curriculum vitae|Please send your curriculum vitae to the recruiting team.|請將您的履歷寄給招募團隊。|resume=履歷||||
+diploma|Applicants may be asked to provide a copy of their diploma.|應徵者可能須提供畢業證書影本。||||a high school diploma=高中文憑|diploma in=…的文憑
+endurance|The assignment required patience and considerable endurance.|這項任務需要耐心和相當大的耐力。|stamina=耐力||endure=v. 忍受；持續;enduring=adj. 持久的|physical endurance=體力；耐力;an endurance test=耐力測試|beyond endurance=忍無可忍
+fluency|Language fluency is useful in international sales.|流利的語言能力在國際業務中很有用。|||fluent=adj. 流利的;fluently=adv. 流利地|language fluency=語言流利度|fluency in=流利使用…的能力
+fluent in|The candidate is fluent in both English and Korean.|這位應徵者能說流利的英語和韓語。|proficient in=精通||||
+go with|This cover design will go with the rest of the brochure.|這個封面設計會和小冊子的其他部分相配。|match=與…相配|clash with=與…不搭|||
+human resources|Please direct benefits questions to human resources.|福利相關問題請洽人力資源部。|personnel=人事部門|||the human resources department=人力資源部|
+improperly|The form was improperly completed and had to be resubmitted.|這份表格填寫不當，必須重新提交。|incorrectly=不正確地|properly=適當地;correctly=正確地|improper=adj. 不當的;impropriety=n. 不當行為|improperly installed=安裝不當的|
+in a positive manner|The supervisor delivered the feedback in a positive manner.|主管以正面的方式提出意見。|positively=正面地|in a negative manner=以負面的方式|||
+in the field of|She has ten years of experience in the field of logistics.|她在物流領域有十年經驗。|in the area of=在…領域||||
+inexperience|The trainee's inexperience was addressed through mentoring.|透過前輩指導，這名實習人員經驗不足的問題獲得改善。||experience=經驗|inexperienced=adj. 缺乏經驗的||inexperience in=在…方面缺乏經驗
+lack confidence|New presenters often lack confidence at first.|新手講者一開始往往缺乏自信。||have confidence=有自信|||
+make A a regular habit|Make reviewing your daily tasks a regular habit.|請養成固定檢視每日工作事項的習慣。|||||
+make a commitment to|The company made a commitment to reduce waste.|公司承諾減少廢棄物。|commit to=承諾；致力於||||
+make a point of -ing|Our manager makes a point of greeting every new employee.|我們經理總會特意向每位新進員工打招呼。|||||
+manpower|The project requires additional manpower during installation.|這項專案在安裝期間需要更多人力。|workforce=勞動力|||a manpower shortage=人力短缺|
+master's degree|She completed a master's degree in finance.|她取得了財務碩士學位。||||earn a master's degree=取得碩士學位|a master's degree in=…的碩士學位
+novice|The instructions are clear enough for a novice.|這些說明夠清楚，連新手也看得懂。|beginner=初學者|expert=專家;veteran=老手||a novice driver=新手駕駛|novice at=…方面的新手
+paycheck|Your paycheck will be deposited on the last working day.|您的薪水將於每月最後一個工作日存入帳戶。||||a monthly paycheck=每月薪水|
+self-motivation|Remote positions require a high level of self-motivation.|遠距職位需要高度的自我激勵能力。|self-drive=自我驅動力||self-motivated=adj. 自動自發的;motivate=v. 激勵;motivation=n. 動機||
+send a notification|The system will send a notification when the order ships.|訂單出貨時，系統會發送通知。|||||
+wanted|The poster says that experienced technicians are wanted.|海報上寫著徵求有經驗的技術人員。|||want=v. 想要|a wanted ad=徵才廣告|
+work history|Please describe your work history in chronological order.|請依時間順序說明您的工作經歷。|employment history=工作經歷||||
+credential|The university verified the applicant's professional credentials.|大學查證了這位應徵者的專業資歷。|qualification=資格||credentialed=adj. 具備資格證明的|academic credentials=學歷;login credentials=登入憑證|
+firsthand|She gained firsthand knowledge of warehouse operations.|她親身了解了倉庫的運作。|direct=直接的;directly=直接地|secondhand=二手的；間接地||firsthand experience=親身經驗;see firsthand=親眼看到|
+hiring committee|The hiring committee will interview the finalists.|招聘委員會將面試進入最後階段的人選。|||||
+not to mention|The delay was expensive, not to mention inconvenient.|這次延誤代價高昂，更別說造成的不便了。|let alone=更不用說||||
+on occasion|The company allows staff to work from home on occasion.|公司允許員工偶爾在家工作。|occasionally=偶爾;from time to time=有時|constantly=經常地|||
+overqualified|The applicant was considered overqualified for the entry-level role.|就這個基層職務而言，這位應徵者被認為資歷過高。||underqualified=資歷不足的|qualify=v. 使有資格;qualification=n. 資格||overqualified for=就…而言資歷過高
+screening|All applications undergo an initial screening.|所有申請案都要經過初步篩選。|||screen=v./n. 篩選；螢幕|a security screening=安全檢查;an initial screening=初步篩選|screening of=對…的篩選
+lag|The department began to lag behind its quarterly targets.|這個部門開始落後於季度目標。|fall behind=落後|lead=領先||time lag=時間差;jet lag=時差|lag behind=落後於
+on the waiting list|She is on the waiting list for next month's training.|她在下個月培訓的候補名單上。|||||
+oriented|The program is oriented toward new staff members.|這項計畫以新進員工為對象。|geared=以…為目標的||orient=v. 使適應；使以…為方向;orientation=n. 新人培訓；方向|customer-oriented=以顧客為導向的|oriented toward=以…為導向
+pertaining to|Please provide any documents pertaining to the contract.|請提供任何與合約有關的文件。|concerning=關於;relating to=與…有關||||
+questionably|The expense was questionably classified as a travel cost.|這筆費用被歸類為差旅支出，令人存疑。|dubiously=可疑地|unquestionably=無疑地|question=n./v. 問題；質疑;questionable=adj. 可疑的||
+regularity|The manager praised the regularity of weekly reporting.|經理稱讚每週報告總能定期提交。|consistency=一致性|irregularity=不規則|regular=adj. 規律的;regularly=adv. 定期地||with regularity=規律地
+replenish|Please replenish the office supplies before Monday.|請在星期一前補充辦公室用品。|restock=補貨;refill=補滿|deplete=耗盡|replenishment=n. 補充|replenish supplies=補充用品|replenish A with B=用B補充A
+simplicity|The simplicity of the interface makes it easy to use.|介面簡單，所以很容易使用。||complexity=複雜|simple=adj. 簡單的;simplify=v. 簡化;simply=adv. 簡單地|for simplicity's sake=為求簡單|simplicity of=…的簡單
+stellar|The team received stellar reviews from its clients.|團隊獲得客戶極高的評價。|outstanding=傑出的;superb=極好的|mediocre=平庸的||a stellar performance=傑出的表現|
+versatile|The device is versatile enough for several tasks.|這個裝置用途廣泛，足以應付多項工作。|multipurpose=多用途的;adaptable=適應力強的|limited=有限的|versatility=n. 多功能；多才多藝|a versatile tool=多用途工具|
+adept|The technician is adept at identifying hardware problems.|這位技術人員擅長找出硬體問題。|skilled=熟練的;proficient=精通的|inept=笨拙的|adeptly=adv. 熟練地||adept at=擅長;adept in=精通
+against all odds|Against all odds, the team completed the project on time.|團隊克服重重困難，準時完成了專案。|||||
+command|The candidate has an excellent command of written English.|這位應徵者的英文書寫能力極佳。|mastery=精通；掌握;order=命令||commander=n. 指揮官;commanding=adj. 居高臨下的；威嚴的|have a good command of English=精通英文|command of=對…的掌握;in command=指揮
+commensurate|The salary is commensurate with the applicant's experience.|薪水與應徵者的經驗相稱。|proportionate=成比例的|disproportionate=不成比例的|||commensurate with=與…相稱
+computer literate|All applicants must be computer literate.|所有應徵者都必須具備電腦操作能力。|||||
+eagerness|Her eagerness to learn impressed the supervisor.|她積極學習的態度讓主管印象深刻。|enthusiasm=熱忱;keenness=熱切|reluctance=不情願|eager=adj. 熱切的;eagerly=adv. 熱切地|eagerness to learn=學習的熱忱|eagerness for=對…的渴望
+familiarize oneself with|New hires should familiarize themselves with the guidelines.|新進人員應該熟悉這些指導方針。|get acquainted with=熟悉||||
+increment|The company approved a small salary increment.|公司核准了小幅加薪。|increase=增加|decrease=減少|incremental=adj. 逐步增加的;incrementally=adv. 逐步地|a salary increment=加薪|in increments of=以…為單位遞增
+interpersonal skills|Strong interpersonal skills are essential for this role.|良好的人際交往能力對這個職務至關重要。|people skills=待人處事的能力||||
+mindful|Please be mindful of colleagues working in shared spaces.|請留意在共用空間工作的同事。|aware=意識到的;attentive=留心的|oblivious=未察覺的;unmindful=不留意的|mindfully=adv. 留意地;mindfulness=n. 留心；正念|be mindful that=留意到…|mindful of=留意
+preeminent|A preeminent specialist will lead the discussion.|一位卓越的專家將主持討論。|leading=首要的;distinguished=傑出的|obscure=沒沒無聞的|preeminence=n. 卓越;preeminently=adv. 卓越地|a preeminent expert=頂尖專家|preeminent in=在…領域居首位
+preliminary|The preliminary results will be released on Friday.|初步結果將於星期五公布。|initial=初步的|final=最終的|preliminarily=adv. 初步地|a preliminary report=初步報告;a preliminary interview=初試|preliminary to=在…之前的
+probationer|Each probationer receives additional training and feedback.|每位試用期員工都會獲得額外的訓練與意見回饋。|||probation=n. 試用期;probationary=adj. 試用的||
+sternly|The supervisor spoke sternly about repeated safety violations.|主管嚴厲地談到一再發生的安全違規。|severely=嚴厲地;strictly=嚴格地|gently=溫和地|stern=adj. 嚴厲的;sternness=n. 嚴厲|sternly warn=嚴厲警告|

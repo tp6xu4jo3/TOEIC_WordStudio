@@ -1,4 +1,4 @@
-/* 解析 data/details/NN.txt（Day 5–30 的例句、同反義、字族、片語與介系詞搭配）。
+/* 解析 data/details/NN.txt（Day 1–30 的例句、同反義、字族、片語與介系詞搭配）。
  * 每行八欄：詞條|英文例句|中文翻譯|同義|反義|字族|片語|介系詞
  * 後五欄可留空；多筆以分號隔開，每筆寫成「英文=中文」，字族為「英文=n. 中文」。
  * 同拼不同詞性的詞條依 data/homographs.js 過濾，見 relationsFor 與 exampleFor。
@@ -68,8 +68,10 @@ function exampleFor(word,existing){
  const en=typeof word==='string'?word:word.en,detail=get(en)?.example,table=typeof word==='string'?null:homograph(en);
  if(!table)return existing?.[1]?existing:detail||existing||null;
  const found=Object.entries(table.examples).filter(([pos])=>compatible(word.pos,pos))
-  .flatMap(([,value])=>value==='bank'||value==='detail'?[value]:value.every(x=>x==='bank'||x==='detail')?value:[value]);
- const pick=source=>source==='bank'?existing:source==='detail'?detail:source;
+  .flatMap(([,value])=>value==='bank'||value==='detail'?[value]:value.includes('detail')?value:[value]);
+ // 只有英文的既有例句，改用補充資料中同一句的中英對照。
+ const bank=!existing?.[1]&&detail&&detail[0]===existing?.[0]?detail:existing;
+ const pick=source=>source==='bank'?bank:source==='detail'?detail:source;
  if(Number(word.day)>=5)found.sort((a,b)=>(b==='detail')-(a==='detail'));
  return found.map(pick).find(Boolean)||null;
 }

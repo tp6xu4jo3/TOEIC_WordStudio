@@ -103,7 +103,6 @@ native|Our guide is a native of Kyoto and knows every temple.|我們的導遊是
 observation tower|You can see the whole valley from the top of the observation tower.|從觀景塔頂端可以俯瞰整座山谷。|lookout tower=瞭望塔||||
 overbook|The airline overbooked the flight and asked for volunteers to wait.|航空公司超賣機位，因此徵求自願改搭後續班機的旅客。|oversell=超賣||overbooking=n. 超額預訂|overbook a flight=超賣機位|
 overhead rack|He lifted his backpack onto the overhead rack of the train.|他把背包抬到火車座位上方的行李架上。|luggage rack=行李架||||
-overseas|The firm sends its young engineers overseas for training.|這家公司會派年輕工程師到海外受訓。|abroad=在國外;foreign=國外的|domestic=國內的;at home=在國內||overseas market=海外市場;overseas branch=海外分公司|
 port|The cargo ship will stay in port until the storm passes.|貨輪將停留在港內，直到暴風雨過去。|harbor=港口|||port of entry=入境口岸;in port=停泊在港內|port of=…港
 porter|A porter carried our bags up to the third floor.|行李員幫我們把行李提到三樓。|bellhop=飯店行李員|||hotel porter=飯店行李員|
 reclaim|After the conference, participants reclaimed their coats from the cloakroom.|會議結束後，與會者到衣帽間領回外套。|recover=取回;retrieve=取回||reclamation=n. 開墾；回收;reclaimable=adj. 可取回的|baggage reclaim=行李提領處;reclaim land=填海造地|reclaim from=從…取回

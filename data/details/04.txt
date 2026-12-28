@@ -1,0 +1,168 @@
+lax|The auditor found that access controls were too lax.|稽核人員發現存取管制過於鬆散。|loose=鬆散的;slack=鬆懈的|strict=嚴格的|laxity=n. 鬆懈;laxly=adv. 鬆懈地|lax security=鬆散的安全措施|lax about=對…不嚴謹
+procrastinate|Do not procrastinate when a client reports an urgent issue.|客戶回報緊急問題時不要拖延。|put off=拖延;delay=延遲||procrastination=n. 拖延;procrastinator=n. 愛拖延的人||procrastinate on=對…拖延
+combined|The combined budget covers both departments.|合併預算涵蓋兩個部門。|joint=聯合的|separate=個別的|combine=v. 結合;combination=n. 結合|combined effort=共同努力|combined with=與…結合
+accomplish|We can accomplish the task before noon.|我們可以在中午前完成任務。|achieve=達成;complete=完成|fail=失敗|accomplishment=n. 成就;accomplished=adj. 有造詣的|accomplish a goal=達成目標|
+voluntarily|Several employees voluntarily joined the training session.|幾位員工自願參加培訓課程。|willingly=自願地;of one's own accord=自願地|involuntarily=非自願地|voluntary=adj. 自願的;volunteer=n./v. 志工；自願|voluntarily resign=自願辭職|
+undertake|The firm will undertake a major renovation next year.|公司明年將進行大規模整修。|take on=承擔;embark on=著手||undertaking=n. 事業；任務|undertake a project=承接專案;undertake a task=承擔任務|
+assume|Do not assume that every visitor has authorization.|別以為每位訪客都已獲得授權。|suppose=假設;presume=認為||assumption=n. 假設;assumed=adj. 假定的|assume responsibility=承擔責任;assume the role=擔任該角色|
+occasionally|The manager occasionally works from the regional office.|經理偶爾會在區域辦公室上班。|sometimes=有時;from time to time=偶爾|constantly=持續地;always=總是|occasional=adj. 偶爾的;occasion=n. 場合||
+assist|A staff member will assist you with the registration process.|工作人員會協助您辦理報到手續。|help=幫助;aid=協助|hinder=妨礙|assistance=n. 協助;assistant=n. 助理|assist customers=協助顧客|assist with=協助處理;assist in=協助做…;assist A with B=協助A處理B
+satisfied|The customer was satisfied with the prompt response.|顧客對迅速的回應感到滿意。|content=滿足的;pleased=滿意的|dissatisfied=不滿意的|satisfy=v. 使滿意;satisfaction=n. 滿意;satisfactory=adj. 令人滿意的|a satisfied customer=滿意的顧客|satisfied with=對…滿意
+manner|Please address customer complaints in a professional manner.|請以專業的態度處理顧客投訴。|way=方式;fashion=方式||mannered=adj. 舉止…的|good manners=有禮貌;table manners=餐桌禮儀|in a timely manner=及時地
+responsible|The operations team is responsible for monthly inventory checks.|營運團隊負責每月的庫存盤點。|accountable=負有責任的;in charge=負責的|irresponsible=不負責任的|responsibility=n. 責任;responsibly=adv. 負責地|a responsible employee=負責任的員工|responsible for=負責;responsible to=對…負責
+conduct|We will conduct a survey after the workshop.|工作坊結束後，我們會進行問卷調查。|carry out=進行;behavior=行為||conductor=n. 指揮；列車長|conduct a survey=進行調查;conduct an interview=進行面試|
+adjust|The supervisor adjusted the schedule to accommodate requests.|主管調整了時程，以配合各項要求。|modify=調整;adapt=適應||adjustment=n. 調整;adjustable=adj. 可調整的|adjust the schedule=調整時程;adjust the settings=調整設定|adjust to=適應
+personnel|Authorized personnel may enter the restricted area.|獲授權人員可以進入管制區。|staff=員工;employees=員工|||the personnel department=人事部門;sales personnel=銷售人員|
+agree|Both parties agreed to the revised payment terms.|雙方都同意修訂後的付款條件。|consent=同意;concur=同意|disagree=不同意|agreement=n. 協議；同意;agreeable=adj. 令人愉快的；欣然同意的||agree to=同意（提議）;agree with=同意（某人）;agree on=就…達成共識
+supervise|The senior technician will supervise the installation.|資深技術人員將監督安裝作業。|oversee=監督;manage=管理||supervision=n. 監督;supervisor=n. 主管;supervisory=adj. 監督的|supervise a team=管理團隊|
+co-worker|Her co-worker offered to help prepare the meeting room.|她的同事主動幫忙準備會議室。|colleague=同事||||
+direct|Please direct visitors to the second-floor reception desk.|請引導訪客前往二樓的接待櫃檯。|guide=引導;supervise=指導;straight=直接的|indirect=間接的|directly=adv. 直接地;direction=n. 方向；指示;director=n. 主管|a direct flight=直飛班機;direct traffic=指揮交通|direct A to B=指引A前往B
+confidential|All personnel records must remain confidential.|所有人事紀錄都必須保密。|private=私人的;classified=機密的|public=公開的|confidentially=adv. 祕密地;confidentiality=n. 機密性|confidential information=機密資訊;strictly confidential=極機密的|
+assign|The manager will assign each task to a team member.|經理會將每項任務分配給一名團隊成員。|allocate=分配;designate=指派||assignment=n. 任務|assign a task=分派任務|assign A to B=將A分配給B
+leading|The company is a leading provider of office supplies.|這家公司是首屈一指的辦公用品供應商。|top=頂尖的;foremost=首要的|minor=次要的|lead=v. 領導;leader=n. 領導者;leadership=n. 領導能力|a leading company=龍頭企業;a leading role=主要角色|
+formal|A formal announcement will be issued after the meeting.|會後將發布正式公告。|official=正式的|informal=非正式的;casual=隨意的|formally=adv. 正式地;formality=n. 正式手續|a formal request=正式請求;formal dress=正式服裝|
+remove|Please remove all personal items from the workstation.|請移走工作站上的所有個人物品。|take away=移走;eliminate=消除|add=增加;install=安裝|removal=n. 移除;removable=adj. 可拆卸的|remove a stain=去除汙漬|remove A from B=將A從B移除
+collect|The receptionist will collect the completed forms.|接待員會收齊填好的表格。|gather=收集|distribute=分發|collection=n. 收集；收藏;collector=n. 收藏家;collective=adj. 集體的|collect data=蒐集資料;a collect call=對方付費電話|collect A from B=向B收取A
+coordinate|Our assistant will coordinate travel arrangements for the visitors.|我們的助理會協調訪客的旅行安排。|organize=籌劃||coordination=n. 協調;coordinator=n. 協調人員|coordinate an event=統籌活動|coordinate with=與…協調
+hardly|We could hardly hear the speaker from the back row.|我們坐在後排，幾乎聽不見講者的聲音。|barely=幾乎不;scarcely=幾乎不|||hardly ever=幾乎從不|
+abstract|The report describes an abstract approach to risk management.|這份報告描述了一種抽象的風險管理方法。|theoretical=理論的;summary=摘要|concrete=具體的|abstraction=n. 抽象概念;abstractly=adv. 抽象地|abstract art=抽象藝術;the abstract of a paper=論文摘要|
+directory|Please check the staff directory for her extension number.|請查員工通訊錄，找她的分機號碼。|||direct=v. 指引|a telephone directory=電話簿;a staff directory=員工通訊錄|directory of=…的名錄
+accountable|Each department head is accountable for the budget.|每位部門主管都必須對預算負責。|responsible=負責的;answerable=負有責任的|unaccountable=無須負責的|accountability=n. 當責；責任;account=n./v. 帳戶；說明|hold someone accountable=要求某人負責|accountable for=對…負責;accountable to=對…負有說明義務
+skillfully|The technician skillfully repaired the damaged equipment.|技術人員熟練地修好了受損的設備。|expertly=熟練地;adeptly=熟練地|clumsily=笨拙地|skill=n. 技能;skillful=adj. 熟練的;skilled=adj. 有技術的||
+exclusive|The retailer signed an exclusive distribution agreement.|這家零售商簽訂了獨家經銷協議。|sole=唯一的;scoop=獨家新聞|inclusive=包含的|exclusively=adv. 專門地;exclude=v. 排除;exclusivity=n. 獨占性|exclusive rights=獨家權利;an exclusive interview=獨家專訪|exclusive to=…專屬的;exclusive of=不包括
+intention|The director explained the intention behind the changes.|總監說明了這些變更背後的用意。|purpose=目的;aim=目標||intend=v. 打算;intentional=adj. 故意的;intentionally=adv. 故意地|have no intention of=無意…|with the intention of=抱著…的目的
+transform|The new platform will transform how we handle orders.|新平台將改變我們處理訂單的方式。|change=改變;convert=轉換|preserve=維持|transformation=n. 轉變;transformative=adj. 帶來重大改變的||transform A into B=將A轉變成B
+respectful|All customer service staff should remain respectful.|所有客服人員都應保持尊重的態度。|polite=有禮貌的;courteous=謙恭有禮的|disrespectful=無禮的|respect=n./v. 尊重;respectfully=adv. 尊敬地||respectful of=尊重…;respectful to=對…恭敬
+duplicate|Please keep a duplicate of the signed contract.|請保留一份已簽署合約的副本。|copy=副本;replicate=複製|original=原件；原始的|duplication=n. 重複；複製|a duplicate key=備用鑰匙|in duplicate=一式兩份
+contrary|The report's findings are contrary to our initial expectations.|報告的結論與我們最初的預期相反。|opposite=相反的;conflicting=衝突的|similar=相似的||contrary evidence=相反的證據|contrary to=與…相反;on the contrary=相反地
+disturbing|The auditor reported a disturbing number of discrepancies.|稽核人員指出，不符之處多得令人不安。|troubling=令人不安的;alarming=令人擔憂的|reassuring=令人安心的|disturb=v. 打擾;disturbance=n. 干擾;disturbingly=adv. 令人不安地|disturbing news=令人不安的消息|
+engage|The company plans to engage an external consultant.|公司計劃聘請一位外部顧問。|hire=聘請;involve=使參與|disengage=脫離|engagement=n. 參與；約定;engaging=adj. 引人入勝的;engaged=adj. 忙碌的；訂婚的|engage customers=吸引顧客參與|engage in=從事；參與;engage A in B=使A參與B
+foster|The mentoring program helps foster professional growth.|這項導師計畫有助於促進職涯成長。|promote=促進;encourage=鼓勵|hinder=阻礙||foster creativity=培養創造力;a foster family=寄養家庭|
+neutrality|The committee maintained neutrality during the negotiations.|委員會在談判期間保持中立。|impartiality=公正|bias=偏見|neutral=adj. 中立的;neutrally=adv. 中立地;neutralize=v. 使中和；使失效|maintain neutrality=保持中立|
+widely|The updated policy was widely welcomed by staff.|更新後的政策受到員工廣泛歡迎。|broadly=廣泛地;extensively=廣泛地|narrowly=狹窄地|wide=adj. 寬廣的;widen=v. 拓寬;width=n. 寬度|widely known=廣為人知的;widely used=廣泛使用的|
+bookcase|The office moved the bookcase next to the printer.|辦公室把書櫃移到印表機旁。|bookshelf=書架||||
+bookshelf|The reference manuals are on the top bookshelf.|參考手冊放在最上層書架上。|bookcase=書櫃||||
+case|In this case, please contact customer support immediately.|如果是這種情況，請立即聯絡客服。|instance=情況;example=案例|||a display case=展示櫃;a legal case=法律案件;just in case=以防萬一|in case of=如果發生;in the case of=就…而言
+central office|All invoices must be sent to the central office.|所有發票都必須寄到總部。|head office=總公司;headquarters=總部|branch office=分公司|||
+copy machine|The copy machine is beside the reception desk.|影印機位於接待櫃檯旁。|photocopier=影印機;copier=影印機||||
+fax|Please fax the signed agreement by noon.|請在中午前傳真已簽署的協議。||||fax machine=傳真機;fax a document=傳真文件|by fax=以傳真方式;fax A to B=將A傳真給B
+file folder|Place each receipt in the correct file folder.|請將每張收據放進正確的資料夾。|||||
+greet|A receptionist will greet visitors at the main entrance.|接待員會在大門迎接訪客。|welcome=歡迎||greeting=n. 問候|greet guests=迎接賓客|greet A with B=以B迎接A
+handwriting|Please use clear handwriting when filling out the form.|填寫表格時，請書寫清楚。|penmanship=書法；筆跡||handwritten=adj. 手寫的|legible handwriting=清晰易讀的字跡|
+keypad|Enter your access code using the keypad.|請用數字鍵盤輸入您的通行碼。||||a numeric keypad=數字鍵盤|
+knife|The catering staff used a knife to prepare the ingredients.|外燴人員用刀處理食材。|||||
+log on to|Employees must log on to the network with their own credentials.|員工必須用自己的帳號密碼登入網路。|sign in to=登入|log off from=登出|||
+online|The company accepts applications online.|公司接受線上申請。|on the Internet=在網路上|offline=離線的；離線地||online shopping=網路購物;order online=線上訂購|
+photocopier|The photocopier needs more paper.|影印機需要補充紙張。|copy machine=影印機;copier=影印機||photocopy=n./v. 影印本；影印||
+photocopy|Please photocopy the forms for the training session.|請影印培訓課程要用的表格。|copy=影印；影本|original=原件|photocopier=n. 影印機|make a photocopy=影印一份|photocopy of=…的影本
+print out|Could you print out the updated schedule?|你能印出更新後的時程表嗎？|||printout=n. 列印資料|print out a document=列印文件|
+right away|Please let the supervisor know right away.|請立刻通知主管。|immediately=立即;at once=立刻|later=稍後|||
+spell|Could you spell the customer's surname for me?|可以請您幫我拼出這位顧客的姓氏嗎？|||spelling=n. 拼字|a dry spell=乾旱期;spell a name=拼出名字|spell out=詳細說明
+wrap|Please wrap the fragile items before shipping them.|寄送易碎物品前，請先包裝好。|cover=包覆|unwrap=打開包裝|wrapping=n. 包裝材料;wrapper=n. 包裝紙|wrap a gift=包裝禮物;a chicken wrap=雞肉捲餅|wrap up=完成；包好;wrap A in B=用B包裹A
+fold|Fold the brochure along the dotted line.|請沿著虛線摺小冊子。|crease=摺痕|unfold=展開|folder=n. 資料夾;foldable=adj. 可摺疊的|fold the laundry=摺衣服|fold up=摺起來;fold A in half=將A對摺
+least|Choose the proposal that requires the least additional cost.|請選擇額外費用最低的提案。||most=最多||last but not least=最後但同樣重要的|at least=至少;not in the least=一點也不
+paper|Please use recycled paper whenever possible.|請盡可能使用再生紙。||||a piece of paper=一張紙;recycled paper=再生紙;publish a paper=發表論文|on paper=書面上；理論上
+planning|Careful planning helped the event run smoothly.|仔細的規劃讓活動順利進行。|preparation=準備||plan=n./v. 計畫;planner=n. 規劃人員|financial planning=財務規劃;the planning stage=規劃階段|planning for=…的規劃
+post|The clerk will post the notice outside the conference room.|辦事員會將通知張貼在會議室外。|put up=張貼;pole=柱子|take down=取下|postage=n. 郵資;postal=adj. 郵政的;poster=n. 海報|post a notice=張貼公告;a blog post=部落格文章|post on=張貼在
+press the button|Press the button to request assistance.|請按下按鈕以要求協助。|push the button=按按鈕||||
+server|The IT team restarted the server this morning.|資訊團隊今天早上重新啟動了伺服器。|waiter=服務生||serve=v. 服務;service=n. 服務|a file server=檔案伺服器|
+store opening|The store opening is scheduled for the first week of July.|新店開幕訂於七月第一週。||store closing=商店停業|||
+task|Your main task is to review the applications.|你的主要任務是審閱申請書。|assignment=任務;job=工作|||perform a task=執行任務;a daunting task=艱鉅的任務|task A with B=指派A負責B
+be satisfied with|The client was satisfied with the revised design.|客戶對修訂後的設計感到滿意。|be pleased with=對…感到滿意|be dissatisfied with=對…不滿意|||
+be seated|Please be seated before the presentation begins.|簡報開始前請入座。|sit down=坐下|stand up=站起來|||
+be surrounded by|The new headquarters will be surrounded by public gardens.|新總部四周將環繞著公共花園。|be encircled by=被…環繞||||
+business contacts|The conference helped us develop new business contacts.|這場會議幫助我們建立新的商務人脈。|||||
+copy editor|The copy editor reviewed the final draft.|文字編輯審閱了最終稿。|||copyedit=v. 審校（文稿）||
+deep end|New staff need guidance before being thrown in at the deep end.|在被迫直接面對困難工作之前，新進員工需要有人指導。||shallow end=淺水區||jump in at the deep end=一開始就挑戰困難的事|
+double-sided|The handout should be printed double-sided.|講義應採雙面列印。|two-sided=雙面的|single-sided=單面的||double-sided printing=雙面列印;double-sided tape=雙面膠帶|
+drawer|The spare keys are in the top drawer.|備用鑰匙放在最上層抽屜。|||draw=v. 拉；畫|the top drawer=最上層抽屜;a desk drawer=書桌抽屜|
+get one's approval|We must get the director's approval before ordering equipment.|訂購設備前，我們必須先獲得總監批准。|obtain one's approval=獲得某人的批准||||
+halfway|We are halfway through the annual performance review.|我們的年度績效考核已進行到一半。|midway=在中途|||meet halfway=各讓一步|halfway through=進行到一半;halfway between=在…的中間
+hand over|Please hand over the documents at reception.|請在接待櫃檯交出文件。|turn over=移交;surrender=交出|keep=保留||hand over the keys=交出鑰匙|hand over to=移交給
+in a pile|The forms were left in a pile on the desk.|表格在桌上堆成一疊。|in a stack=成疊地||||
+it could have been worse|We missed one shipment, but it could have been worse.|我們漏了一批貨，但幸好情況沒有更糟。|||||
+just-in-time|The manufacturer uses a just-in-time inventory system.|這家製造商採用及時生產庫存系統。||||just-in-time production=及時化生產|
+literacy|The program aims to improve digital literacy among employees.|這項計畫旨在提升員工的數位素養。||illiteracy=文盲|literate=adj. 識字的|computer literacy=電腦素養;financial literacy=財務素養|
+litter|Please place any litter in the bins provided.|請將垃圾丟進所提供的垃圾桶。|trash=垃圾;garbage=垃圾|||a litter of puppies=一窩小狗|litter A with B=用B弄亂A
+make a selection|You can make a selection from the approved suppliers.|您可以從經核准的供應商中挑選。|make a choice=做出選擇||||
+make room for|We need to make room for the new equipment.|我們需要騰出空間放新設備。|make space for=騰出空間給||||
+out of paper|The printer is out of paper again.|印表機又沒紙了。|||||
+raise one's hand|Raise your hand if you have a question.|如果有問題，請舉手。|put up one's hand=舉手|lower one's hand=放下手|||
+report a problem|Use the support portal to report a problem.|請使用支援入口網站回報問題。|||||
+sort|Please sort the invoices by date.|請將發票依日期分類。|kind=種類;type=類型;classify=分類||sorting=n. 分類|sort mail=分揀郵件;all sorts of=各式各樣的|sort by=依…分類;sort out=整理；解決
+stationary|The truck hit a stationary car parked beside the road.|卡車撞上一輛停在路邊靜止不動的車。|motionless=靜止的;immobile=不動的|moving=移動的;mobile=可移動的||a stationary bike=健身腳踏車;remain stationary=保持不動|
+take another look|Let us take another look at the numbers.|讓我們重新檢視數字。|look again=再看一次;reexamine=重新檢查|||take another look at=重新審視|
+take A out|The technician will take the damaged component out of the machine.|技術人員會把受損的零件從機器中取出。|remove A=取出A|put A in=放入A|||
+typewriter|The museum displays an antique office typewriter.|博物館展示了一台古董辦公打字機。|||typewritten=adj. 打字的;typist=n. 打字員||
+work in groups|Participants will work in groups of four.|參加者將以四人一組進行活動。|work in teams=分組合作|work individually=個別作業|||
+writing pad|The receptionist handed every visitor a writing pad.|接待員發給每位訪客一本便條紙。|notepad=便條本||||
+anticipation|The company hired extra staff in anticipation of holiday demand.|公司預期假期需求增加，因此多僱用了員工。|expectation=預期||anticipate=v. 預期;anticipated=adj. 預期的;anticipatory=adj. 預先的|with great anticipation=滿懷期待地|anticipation of=對…的期待
+automobile|The sales team uses an automobile for regional visits.|業務團隊開車到各地區拜訪。|car=汽車;vehicle=車輛||automotive=adj. 汽車的|the automobile industry=汽車業;an automobile dealer=汽車經銷商|
+be asked to do|Employees may be asked to work extra hours during inventory week.|盤點週期間，員工可能須加班。|be requested to do=被要求做…||||
+be paid for|Contractors must be paid for completed work.|承包商完成工作後必須獲得報酬。|||||
+casual|Employees may wear casual clothing on Fridays.|員工星期五可以穿休閒服裝。|informal=非正式的;relaxed=輕鬆的|formal=正式的|casually=adv. 隨意地|casual clothes=休閒服;casual dining=休閒餐飲|casual about=對…滿不在乎
+draft|The lawyer reviewed the first draft of the agreement.|律師審閱了協議的初稿。|outline=草稿；大綱;draw up=草擬|final version=定稿||a rough draft=草稿;draft a contract=草擬合約|draft of=…的草稿
+draw on|We can draw on our previous experience with this supplier.|我們可以借鑑過去與這家供應商合作的經驗。|make use of=利用;tap into=善加利用|||draw on experience=運用經驗|
+excuse|The supplier offered an excuse for the delayed shipment.|供應商為延誤出貨找了藉口。|justification=正當理由;forgive=原諒|blame=責怪|excusable=adj. 可原諒的|make an excuse=找藉口|excuse for=…的藉口;excuse A from B=免除A的B
+head office|The head office will coordinate the regional training sessions.|總公司將協調各地區的培訓課程。|headquarters=總部;main office=總公司|branch office=分公司|||
+in anticipation of|We ordered extra supplies in anticipation of higher demand.|我們預期需求增加而加訂物資。|in expectation of=預期||||
+in light of|In light of the delay, we revised the schedule.|考量延誤情況，我們調整了時程。|in view of=鑑於;considering=考慮到|regardless of=不顧|||
+instrument|The technician used a precision instrument to test the device.|技術人員用精密儀器測試該裝置。|tool=工具;device=裝置||instrumental=adj. 有幫助的；樂器的;instrumentation=n. 儀器設備|a musical instrument=樂器;a measuring instrument=測量儀器|instrument for=用於…的儀器
+popularly|This product is popularly known by its shortened name.|這項產品普遍以簡稱為人所知。|commonly=普遍地;widely=廣泛地||popular=adj. 受歡迎的;popularity=n. 受歡迎程度;popularize=v. 推廣|popularly known as=俗稱為|
+regarding|Please contact us regarding your outstanding invoice.|關於您尚未付清的發票，請與我們聯絡。|concerning=關於;about=關於||regard=v./n. 視為；關注;regardless=adv. 不顧||
+routinely|All equipment is routinely inspected for damage.|所有設備都會定期檢查有無損壞。|regularly=定期地|rarely=很少|routine=n./adj. 例行公事；例行的|routinely check=例行檢查|
+supplementary|We attached supplementary information to the application.|我們隨申請書附上了補充資料。|additional=額外的;supplemental=補充的|main=主要的|supplement=n./v. 補充物；補充|supplementary materials=補充資料|supplementary to=作為…的補充
+work overtime|Staff may need to work overtime before the deadline.|截止日期前，員工可能需要加班。|put in extra hours=加班||||
+workplace|The company introduced new workplace safety measures.|公司推行了新的職場安全措施。|||work=n./v. 工作|workplace safety=職場安全;a safe workplace=安全的工作場所|in the workplace=在職場上
+acting|The acting director will approve all urgent requests.|代理總監將核准所有緊急申請。|temporary=臨時的;interim=代理的|permanent=正式的；常任的|act=v./n. 行動；表演;actor=n. 演員|the acting manager=代理經理;an acting career=演藝生涯|
+be full of|The storage room will soon be full of new supplies.|儲藏室很快就會堆滿新用品。|be filled with=充滿|be empty of=沒有…|||
+convert A To B|The software can convert the figures to a different format.|軟體可以將這些數字轉換成不同的格式。|change A into B=將A變成B||||
+count on|You can count on the support team during the transition.|轉換期間，您可以仰賴支援團隊。|rely on=依靠;depend on=依賴||||
+do one's best|Every trainee should do their best during the assessment.|每位受訓者在評量時都應盡力而為。|try one's best=盡力;give one's all=全力以赴||||
+fill with|Please fill the container with clean water.|請在容器裡裝滿乾淨的水。||empty of=清空||fill A with B=用B裝滿A|
+get along with|Team members need to get along with one another.|團隊成員必須彼此和睦相處。|get on with=與…相處融洽||||
+go down the steps|Go down the steps to reach the lower-level entrance.|請走下台階，前往較低樓層的入口。|walk down the stairs=走下樓梯|go up the steps=走上台階|||
+key to success|Clear communication is the key to success on this project.|清楚的溝通是這項專案成功的關鍵。|||||
+lose one's temper|Managers must not lose their temper with customers.|經理不得對顧客發脾氣。|get angry=生氣|keep one's temper=忍住怒氣|||
+make a copy|Make a copy of the report for the finance team.|請為財務團隊影印一份報告。|copy=影印；複製|||make a copy of=複製一份|
+obsess about|Try not to obsess about minor details in the draft.|請盡量不要糾結於草稿中的小細節。|obsess over=對…過度在意||||
+overtime hours|Employees must record their overtime hours accurately.|員工必須準確記錄加班時數。||regular hours=正常工時|||
+personal effects|Please remove your personal effects from the locker.|請從置物櫃取走您的私人物品。|personal belongings=個人物品;possessions=所有物||||
+reunion|The former colleagues organized a reunion after ten years.|前同事們在十年後舉辦了一場聚會。|get-together=聚會||reunite=v. 重聚|a class reunion=同學會;a family reunion=家庭團聚|reunion with=與…重聚
+sales representative|A sales representative will contact you about pricing.|業務代表會與您聯絡，說明價格。|salesperson=業務員||||
+seamless|The new platform allows a seamless transition between systems.|新平台讓系統之間能順暢轉換。|smooth=順暢的||seamlessly=adv. 順暢地|a seamless transition=順利的轉換|
+submit A to B|Please submit the expense report to the finance department.|請將費用報告提交給財務部。|present A to B=將A呈交給B||||
+succeed in|The team hopes to succeed in reaching its monthly target.|團隊希望能成功達到每月目標。||fail in=在…方面失敗||succeed in business=事業成功|
+time-consuming|Manual data entry can be extremely time-consuming.|人工輸入資料可能極為耗時。||time-saving=省時的||a time-consuming process=耗時的過程|
+bookkeeping|Accurate bookkeeping is essential for a small business.|準確的記帳對小型企業至關重要。|||bookkeeper=n. 記帳員|bookkeeping software=記帳軟體|
+have one's hands full|The reception team has its hands full during registration.|報到期間，接待團隊忙得不可開交。|be very busy=非常忙碌|have time to spare=有空閒時間|||
+make an outside call|Dial nine to make an outside call from the office phone.|要從辦公室電話撥打外線，請先按九。|||||
+motivation|Recognition from management can improve staff motivation.|來自管理階層的肯定能提升員工的工作動力。|drive=幹勁;incentive=激勵|discouragement=氣餒|motivate=v. 激勵;motivational=adj. 激勵的;motivated=adj. 積極的|lack of motivation=缺乏動力|motivation for=…的動機;motivation behind=…背後的動機
+newly listed|The newly listed company issued its first annual report.|這家新上市公司發布了第一份年報。|||||
+prioritize|Please prioritize requests from customers with urgent issues.|請優先處理有緊急問題的顧客所提出的要求。|||priority=n. 優先事項;prioritization=n. 排定優先順序|prioritize tasks=排定工作的優先順序|prioritize A over B=將A置於B之前
+sit in alternate seats|For the examination, candidates must sit in alternate seats.|考試時，應試者必須間隔就座。|||||
+written authorization|Written authorization is required to access these records.|必須有書面授權才能取用這些紀錄。|written permission=書面許可|verbal authorization=口頭授權|||
+written consent|We cannot release the data without written consent.|未經書面同意，我們不能公開資料。|written permission=書面許可|verbal consent=口頭同意|||
+acquaintance|I met a business acquaintance at the industry conference.|我在產業會議上遇到一位生意上認識的人。|contact=人脈|stranger=陌生人|acquaint=v. 使熟悉;acquainted=adj. 熟悉的|a business acquaintance=生意上認識的人;make the acquaintance of=結識|acquaintance with=對…的了解
+dimension|The engineer checked the dimension of each component.|工程師檢查了每個零件的尺寸。|measurement=尺寸;aspect=方面||dimensional=adj. …維度的；尺寸的|a new dimension=新的面向|the dimensions of=…的尺寸
+directive|The new directive requires staff to update their passwords.|新指令要求員工更新密碼。|instruction=指示;order=命令||direct=v. 指導;direction=n. 指示|issue a directive=發布指令|directive on=關於…的指令
+discerning|Discerning customers often compare several suppliers.|有眼光的顧客往往會比較好幾家供應商。|discriminating=有鑑賞力的|undiscerning=沒有鑑別力的|discern=v. 辨別;discernment=n. 辨別力;discernible=adj. 可辨別的|a discerning customer=有眼光的顧客|
+elegantly|The designer elegantly solved the layout problem.|設計師巧妙俐落地解決了版面問題。|gracefully=優雅地;tastefully=有品味地|awkwardly=笨拙地|elegant=adj. 優雅的;elegance=n. 優雅|elegantly dressed=穿著優雅的|
+expectant|The expectant audience waited for the product announcement.|滿懷期待的觀眾等候產品發表。|hopeful=滿懷希望的;eager=期盼的||expect=v. 期待;expectation=n. 期望;expectantly=adv. 期待地|an expectant mother=孕婦|
+invaluable|Her experience proved invaluable during the negotiations.|談判期間，她的經驗非常寶貴。|priceless=無價的;extremely useful=極為有用的|worthless=毫無價值的|value=n./v. 價值；重視;valuable=adj. 有價值的|invaluable experience=寶貴的經驗|invaluable to=對…極為寶貴;invaluable for=對…極有幫助
+propel|The new investment could propel the company into new markets.|這項新投資可望推動公司進軍新市場。|drive=推動;push=推動|hold back=阻礙|propeller=n. 螺旋槳;propulsion=n. 推進力||propel A into B=推動A進入B
+realization|The realization of the plan depends on adequate funding.|計畫能否實現取決於資金是否充足。|fulfillment=實現;awareness=意識||realize=v. 實現；意識到;realizable=adj. 可實現的|come to the realization that=意識到…|realization of=…的實現
+recline|The passenger adjusted the seat to recline during the journey.|乘客調整座椅，好在途中斜躺休息。|lie back=向後躺;lean back=向後靠|sit up=坐直|recliner=n. 躺椅|a reclining chair=躺椅|recline on=斜躺在
+repository|The engineering team maintains a shared code repository.|工程團隊維護一個共用的程式碼儲存庫。|storehouse=倉庫;depository=存放處|||a data repository=資料儲存庫|repository of=…的寶庫;repository for=存放…的地方
+respective|The department heads returned to their respective offices.|各部門主管回到各自的辦公室。|individual=個別的;own=自己的|shared=共同的|respectively=adv. 分別地|their respective fields=他們各自的領域|
+spontaneously|Several employees spontaneously volunteered to help.|幾位員工自發地主動幫忙。|impulsively=憑一時衝動地|deliberately=刻意地|spontaneous=adj. 自發的;spontaneity=n. 自發性||
+trivial|The committee decided not to delay the project over trivial issues.|委員會決定不因小問題而延後專案。|minor=次要的;insignificant=無關緊要的|important=重要的;significant=重大的|trivially=adv. 瑣碎地;triviality=n. 瑣事;trivia=n. 瑣事；冷知識|a trivial matter=小事|
+turn in|Please turn in your reports before the office closes.|請在辦公室關門前繳交報告。|submit=提交;go to bed=就寢|get up=起床||turn in an assignment=交作業|
+ambiance|Soft lighting creates a welcoming ambiance in the lobby.|柔和的燈光為大廳營造出溫馨的氣氛。|atmosphere=氣氛;mood=氛圍|||a relaxing ambiance=輕鬆的氣氛|
+aspiration|Her aspiration is to become a regional manager.|她的志向是成為區域經理。|ambition=抱負;goal=目標||aspire=v. 渴望;aspiring=adj. 有志於…的|career aspirations=職涯抱負|aspiration for=對…的渴望
+creditable|The trainee delivered a creditable presentation despite limited preparation.|儘管準備時間有限，這名實習人員的簡報仍值得稱讚。|commendable=值得讚揚的;praiseworthy=值得稱讚的|discreditable=丟臉的|credit=n./v. 信用；歸功於;creditably=adv. 值得稱讚地|a creditable performance=值得稱讚的表現|
+eminent|An eminent researcher will speak at the conference.|一位傑出的研究人員將在會議上演講。|distinguished=傑出的;renowned=著名的|unknown=沒沒無聞的|eminence=n. 卓越;eminently=adv. 非常地|an eminent scholar=著名學者|eminent in=在…領域傑出
+endeavor|The company will endeavor to reduce delivery times.|公司將努力縮短交貨時間。|effort=努力;strive=努力;attempt=嘗試|||a joint endeavor=共同努力;endeavor to do=努力做…|
+entrust A with B|The director will entrust the new supervisor with the budget.|總監會把預算交給新主管負責。|||||
+on edge|Staff were on edge while waiting for the inspection results.|員工等候檢查結果時十分緊張。|nervous=緊張的;tense=緊繃的|at ease=放鬆的|||
+reach one's full potential|The mentoring program helps employees reach their full potential.|這項導師計畫幫助員工充分發揮潛力。|fulfill one's potential=發揮潛力||||
